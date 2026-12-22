@@ -1,1 +1,4 @@
 aquifer_id,name_en,name_ar,aquifer_type,country_code,unit_id,geometry_wkt,ref_id,ref_location,record_status,confidence,checked_against_source,checked_on,notes
+AQ001,Zone C aquifer,not known,aquifer,BHR,SU023,,REF028,p. E3,draft,high,yes,2026-12-22,Fresh-water zone in the Rus Formation.
+AQ002,Zone B aquifer,not known,aquifer,BHR,SU078,,REF028,p. E3,draft,high,yes,2026-12-22,In the Brown crystalline limestone member of the Dammam Formation.
+AQ003,Zone A aquifer,not known,aquifer,BHR,SU080,,REF028,p. E3-E4,draft,high,yes,2026-12-22,In the White limestone member of the Dammam Formation.
