@@ -1,0 +1,31 @@
+# Review: Lebanon
+
+Date: 2026-12-22. Status of all records: draft.
+
+## What was checked
+
+- Lebanon records added: references 1, structures 7 (7 data rows citing REF041).
+- Sources: REF041 Fedorik and others 2022, Scientific Reports (CC BY 4.0). The USGS Minerals Yearbook 2020-21 Lebanon chapter was also read. Each was read, read back against every value, and read again in the review for the values the second read did not cover.
+- Links between tables: all IDs resolve.
+- Duplicates: none.
+- Ages against lu_ics_timescale: every age as stated maps to its ics_period; Precambrian, Infracambrian and 'not known' ages carry no ics_period.
+- Coordinates: no Lebanon source read gives latitude/longitude, so no points were added.
+- Required text cells: none blank.
+
+## Result
+
+First review run: 0 problems. The read-back of REF041 found 3 records to correct. All 3 fixes below were applied and the review re-run: 0 problems.
+
+## Fixes
+
+| # | Table | Record | Action | Fix and source |
+|---|---|---|---|---|
+| 1 | structures | STR039 | fixed | description now as printed: bounds the Anti-Lebanon range to the southwest and, as a back-thrust, forms Mount Hermon; the first read's link to the Serghaya fault was not found in the text (REF041) |
+| 2 | structures | STR040 | fixed | description now as printed: filled with lacustrine and continental sediments, deepest in the central part; the first read's Early Miocene and Oligocene layers were not confirmed (REF041, Structural setting) |
+| 3 | structures | STR035;STR036 | fixed | note states that REF041 puts the Arabian-Sinai plate boundary at their intersection but does not say which part of Lebanon is on the Arabian Plate |
+
+## Still open
+
+- REF041 places the Arabian-Sinai plate boundary at the Yammouneh fault and Mount Lebanon thrust but does not say which part of Lebanon is on the Arabian Plate; the 7 structures are recorded under Lebanon.
+- The Minerals Yearbook lists 5 stone quarries (Mount Lebanon and Bekaa Governorates) but does not say which plate they lie on, so none were added; it reports no commercial gas in offshore Block 4 (Levant Basin).
+- No Lebanon stratigraphic units, igneous rocks, aquifers, ages, geohazards, geosites, coordinates or Arabic names; no PDFs or outlines (downloads blocked).

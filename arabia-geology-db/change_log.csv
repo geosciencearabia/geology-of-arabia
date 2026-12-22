@@ -179,3 +179,8 @@ CL177,2026-12-22,structures,STR033,fixed,1,Claude,page corrected from p. 48 to p
 CL178,2026-12-22,strat_units,SU147,fixed,1,Claude,"page of the contacts with the Derdere, Karaboğaz and Sayındere corrected from p. 50 to p. 49; members stay on p. 50 (REF040)"
 CL179,2026-12-22,strat_units,SU144;SU147,fixed,1,Claude,"lithology limestone removed: REF040 p. 46 and 49 say carbonate, not limestone"
 CL180,2026-12-22,petroleum_systems,PS011,fixed,1,Claude,"Derdere and Karabogaz Formations, possible sources in the South Turkey AU (REF038), linked as source units SU146 and SU148; Karabogaz added as a name variant of Karaboğaz"
+CL181,2026-12-22,references,new rows,added (Lebanon),1,Claude,"Lebanon records, draft"
+CL182,2026-12-22,structures,new rows,added (Lebanon),7,Claude,"Lebanon records, draft"
+CL183,2026-12-22,structures,STR039,fixed,1,Claude,"description now as printed: bounds the Anti-Lebanon range to the southwest and, as a back-thrust, forms Mount Hermon; the first read's link to the Serghaya fault was not found in the text (REF041)"
+CL184,2026-12-22,structures,STR040,fixed,1,Claude,"description now as printed: filled with lacustrine and continental sediments, deepest in the central part; the first read's Early Miocene and Oligocene layers were not confirmed (REF041, Structural setting)"
+CL185,2026-12-22,structures,STR035;STR036,fixed,1,Claude,note states that REF041 puts the Arabian-Sinai plate boundary at their intersection but does not say which part of Lebanon is on the Arabian Plate
