@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Arabia geology database</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="viewer.css">
+</head>
+<body>
+<header>
+ <h1>Arabia geology database: Arabian Plate countries</h1>
+ <div class="sub">All records are Draft until reviewed. Data are read from the CSV tables in this repository.</div>
+ <nav><a href="index.html" class="on">Data</a><a href="sources.html">Sources</a><a href="reviews.html">Review reports</a></nav>
+</header>
+<main>
+<section>
+ <h2>Browse records</h2>
+ <div class="controls">
+  <label>Country<select id="country"></select></label>
+  <label>Table<select id="table"></select></label>
+  <label>Search<input id="q" type="search" placeholder="Text in any column"></label>
+  <label>Column filter<select id="col"><option value="">Any column</option></select></label>
+ </div>
+ <p class="note" id="info"></p>
+ <div class="wrap"><table id="grid"></table></div>
+ <div class="pager"><button id="prev">Previous</button><span id="page"></span><button id="next">Next</button></div>
+</section>
+<section>
+ <h2>Map of records with coordinates</h2>
+ <div id="map"></div>
+ <p class="note" id="mapinfo"></p>
+</section>
+<section>
+ <h2>Record counts by country and table</h2>
+ <div class="wrap"><table id="counts"></table></div>
+ <p class="note">Rows with no country of their own are counted through their linked record (regional succession through its region, correlation through its unit, name variants through the named record). Map units carry no country. Lookup tables, references and the change log are not counted by country.</p>
+</section>
+</main>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="viewer.js"></script>
+<script>
+var D,IDC,CN={},PAGE=0,PER=100,cur=[],sortK=null,sortD=1;
+function el(id){return document.getElementById(id)}
+loadAll(TABLES).then(function(d){D=d;IDC=buildCountryIndex(D);
+ D.lu_countries.rows.forEach(function(r){CN[r.country_code]=r.name_en});
+ var cs=el("country");cs.innerHTML='<option value="">All countries</option>'+D.lu_countries.rows.map(function(r){return '<option value="'+esc(r.country_code)+'">'+esc(r.name_en)+(r.on_arabian_plate==="partly"?" (Arabian Plate part)":"")+'</option>'}).join("")+'<option value="not known">Country not known</option>';
+ fillTables();counts();
+ ["country","table","q","col"].forEach(function(id){el(id).addEventListener(id==="q"?"input":"change",function(){if(id!=="q"&&id!=="col")sortK=null;if(id==="country")fillTables();if(id==="table")fillCols();PAGE=0;render()})});
+ el("prev").onclick=function(){if(PAGE>0){PAGE--;render()}};el("next").onclick=function(){if((PAGE+1)*PER<cur.length){PAGE++;render()}};
+ fillCols();render();
+ try{drawMap()}catch(e){el("mapinfo").innerHTML='<span class="err">The map could not be drawn: '+esc(e.message)+'</span>'}
+}).catch(function(e){el("info").innerHTML='<span class="err">Could not load the data: '+esc(e.message)+'. Open this page through a web server (for example GitHub Pages), not as a local file.</span>'});
+function rowsFor(n,c){var p=D[n];return p.rows.filter(function(r){if(!c)return true;var k=rowCountry(n,r,D,IDC);return k===c})}
+function fillTables(){var c=el("country").value,ts=el("table"),old=ts.value;
+ ts.innerHTML=TABLES.filter(function(n){return !c||!LOOKUP[n]}).map(function(n){var k=rowsFor(n,c).length;return '<option value="'+n+'">'+n+' ('+k+')</option>'}).join("");
+ if([].some.call(ts.options,function(o){return o.value===old}))ts.value=old;fillCols()}
+function fillCols(){var p=D[el("table").value];el("col").innerHTML='<option value="">Any column</option>'+p.head.map(function(h){return '<option>'+esc(h)+'</option>'}).join("")}
+function cell(n,h,v){
+ if(h==="record_status")return statusBadge(v);
+ if(h==="ref_id")return v?('<a href="sources.html#'+encodeURIComponent(v)+'">'+esc(v)+'</a>'):"";
+ if(h==="url"){var u=safeUrl(v);return u?'<a href="'+esc(u)+'" rel="noopener" target="_blank">link</a>':esc(v)}
+ if(h==="doi"&&/^10\.\S+$/.test(v))return '<a href="https://doi.org/'+esc(v)+'" rel="noopener" target="_blank">'+esc(v)+'</a>';
+ if(h==="country_code"&&CN[v])return esc(v)+' <span class="note">'+esc(CN[v])+'</span>';
+ return esc(v)}
+function render(){var n=el("table").value,c=el("country").value,q=el("q").value.trim().toLowerCase(),col=el("col").value,p=D[n];
+ cur=rowsFor(n,c).filter(function(r){if(!q)return true;var vals=col?[r[col]]:p.head.map(function(h){return r[h]});return vals.some(function(v){return String(v).toLowerCase().indexOf(q)>=0})});
+ if(sortK)cur=cur.slice().sort(function(a,b){var x=a[sortK],y=b[sortK],nx=parseFloat(x),ny=parseFloat(y);if(!isNaN(nx)&&!isNaN(ny)&&String(nx)===x&&String(ny)===y)return (nx-ny)*sortD;return String(x).localeCompare(String(y))*sortD});
+ var start=PAGE*PER,show=cur.slice(start,start+PER);
+ var hasCountry=p.head.indexOf("country_code")>=0||["regional_stratigraphy","correlation","name_variants"].indexOf(n)>=0;
+ el("info").textContent=cur.length+" of "+p.rows.length+" rows in "+n+".csv"+(c&&!hasCountry&&!LOOKUP[n]?" (this table carries no country, so none match a country)":"")+".";
+ el("grid").innerHTML='<thead><tr>'+p.head.map(function(h){return '<th data-k="'+esc(h)+'">'+esc(h)+(sortK===h?(sortD>0?" ▲":" ▼"):"")+'</th>'}).join("")+'</tr></thead><tbody>'+show.map(function(r){return '<tr>'+p.head.map(function(h){return '<td>'+cell(n,h,r[h])+'</td>'}).join("")+'</tr>'}).join("")+'</tbody>';
+ [].forEach.call(el("grid").querySelectorAll("th"),function(th){th.onclick=function(){var k=th.getAttribute("data-k");if(sortK===k)sortD=-sortD;else{sortK=k;sortD=1}PAGE=0;render()}});
+ el("page").textContent=cur.length?("Rows "+(start+1)+"–"+Math.min(start+PER,cur.length)):"No rows";
+ el("prev").disabled=PAGE===0;el("next").disabled=(PAGE+1)*PER>=cur.length}
+function counts(){var data=TABLES.filter(function(n){return !LOOKUP[n]&&n!=="map_units"});
+ var cc=D.lu_countries.rows.map(function(r){return r.country_code}).concat(["not known"]);
+ var tot={};var h='<thead><tr><th>Table</th>'+cc.map(function(c){return '<th class="num">'+esc(c)+'</th>'}).join("")+'<th class="num">All</th></tr></thead><tbody>';
+ data.forEach(function(n){h+='<tr><td>'+n+'</td>';cc.forEach(function(c){var k=rowsFor(n,c).length;tot[c]=(tot[c]||0)+k;h+='<td class="num">'+(k||"")+'</td>'});h+='<td class="num">'+D[n].rows.length+'</td></tr>'});
+ h+='<tr><th>Total</th>'+cc.map(function(c){return '<th class="num">'+tot[c]+'</th>'}).join("")+'<th class="num">'+data.reduce(function(s,n){return s+D[n].rows.length},0)+'</th></tr></tbody>';
+ el("counts").innerHTML=h}
+function drawMap(){var map=L.map(el("map")).setView([26,45],4);
+ L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:18,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'}).addTo(map);
+ var n=0,b=[];TABLES.forEach(function(t){var p=D[t];if(p.head.indexOf("latitude")<0)return;p.rows.forEach(function(r){var la=parseFloat(r.latitude),lo=parseFloat(r.longitude);if(isNaN(la)||isNaN(lo))return;n++;b.push([la,lo]);
+  var nm=r.name_en||r.site_name_en||r.feature_name||r[p.head[1]]||"";
+  L.circleMarker([la,lo],{radius:5,weight:1,color:"#1f3b57",fillColor:"#f2b134",fillOpacity:.9}).addTo(map).bindPopup('<b>'+esc(nm)+'</b><br>'+esc(t)+': '+esc(r[p.head[0]])+'<br>'+esc(r.latitude)+', '+esc(r.longitude)+'<br>Source: <a href="sources.html#'+encodeURIComponent(r.ref_id)+'">'+esc(r.ref_id)+'</a> '+esc(r.ref_location||"")+'<br>'+statusBadge(r.record_status))})});
+ if(b.length)map.fitBounds(b,{padding:[20,20],maxZoom:7});
+ el("mapinfo").textContent=n+" records have coordinates given by their source. Map: Leaflet (BSD-2-Clause); tiles © OpenStreetMap contributors (ODbL)."}
+</script>
+</body>
+</html>

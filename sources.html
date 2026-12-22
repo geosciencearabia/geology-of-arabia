@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sources: Arabia geology database</title>
+<link rel="stylesheet" href="viewer.css">
+</head>
+<body>
+<header>
+ <h1>Arabia geology database: sources</h1>
+ <div class="sub">Every record cites one of these sources by ref_id, with the page, table or figure in ref_location.</div>
+ <nav><a href="index.html">Data</a><a href="sources.html" class="on">Sources</a><a href="reviews.html">Review reports</a></nav>
+</header>
+<main><section>
+ <div class="controls"><label>Search<input id="q" type="search" placeholder="Author, title, year"></label></div>
+ <p class="note" id="info"></p>
+ <div class="wrap"><table id="grid"></table></div>
+</section></main>
+<script src="viewer.js"></script>
+<script>
+var R,USE={};
+loadAll(TABLES).then(function(D){R=D.references.rows;
+ TABLES.forEach(function(n){if(n==="references")return;D[n].rows.forEach(function(r){if(r.ref_id)USE[r.ref_id]=(USE[r.ref_id]||0)+1})});
+ document.getElementById("q").addEventListener("input",show);show();
+ if(location.hash){var t=document.getElementById(decodeURIComponent(location.hash.slice(1)));if(t){t.scrollIntoView();t.style.background="#fff3d6"}}
+}).catch(function(e){document.getElementById("info").innerHTML='<span class="err">Could not load the data: '+esc(e.message)+'</span>'});
+function show(){var q=document.getElementById("q").value.trim().toLowerCase();
+ var rows=R.filter(function(r){return !q||Object.keys(r).some(function(k){return String(r[k]).toLowerCase().indexOf(q)>=0})});
+ document.getElementById("info").textContent=rows.length+" of "+R.length+" sources.";
+ document.getElementById("grid").innerHTML='<thead><tr><th>ref_id</th><th>Citation</th><th>Type</th><th>Licence</th><th>Link</th><th class="num">Records citing it</th><th>Notes</th></tr></thead><tbody>'+rows.map(function(r){var u=safeUrl(r.url);
+  return '<tr id="'+esc(r.ref_id)+'"><td>'+esc(r.ref_id)+'</td><td>'+esc(r.citation)+(/^10\.\S+$/.test(r.doi)?' <a href="https://doi.org/'+esc(r.doi)+'" rel="noopener" target="_blank">doi:'+esc(r.doi)+'</a>':'')+'</td><td>'+esc(r.source_type)+'</td><td>'+esc(r.licence)+'</td><td>'+(u?'<a href="'+esc(u)+'" rel="noopener" target="_blank">open</a>':esc(r.url))+'</td><td class="num">'+(USE[r.ref_id]||0)+'</td><td>'+esc(r.notes)+'</td></tr>'}).join("")+'</tbody>'}
+</script>
+</body>
+</html>
