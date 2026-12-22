@@ -108,3 +108,18 @@ CL106,2026-12-22,groundwater,new rows,added (Bahrain),3,Claude,"Bahrain records,
 CL107,2026-12-22,basins_petroleum,new rows,added (Bahrain),1,Claude,"Bahrain records, draft"
 CL108,2026-12-22,name_variants,new rows,added (Bahrain),1,Claude,"Bahrain records, draft"
 CL109,2026-12-22,review check,name_variants,fixed,1,Claude,"duplicate-name check now uses preferred and variant name, since Abu Sa'afah oilfield (FLD002) has two spellings: Abu Sa'fah (REF012) and Abu Saafa (REF029)"
+CL110,2026-12-22,references,new rows,added (Kuwait),2,Claude,"Kuwait records, draft"
+CL111,2026-12-22,regions,new rows,added (Kuwait),1,Claude,"Kuwait records, draft"
+CL112,2026-12-22,strat_units,new rows,added (Kuwait),13,Claude,"Kuwait records, draft"
+CL113,2026-12-22,regional_stratigraphy,new rows,added (Kuwait),12,Claude,"Kuwait records, draft"
+CL114,2026-12-22,correlation,new rows,added (Kuwait),2,Claude,"Kuwait records, draft"
+CL115,2026-12-22,structures,new rows,added (Kuwait),6,Claude,"Kuwait records, draft"
+CL116,2026-12-22,groundwater,new rows,added (Kuwait),2,Claude,"Kuwait records, draft"
+CL117,2026-12-22,minerals,new rows,added (Kuwait),1,Claude,"Kuwait records, draft"
+CL118,2026-12-22,basins_petroleum,new rows,added (Kuwait),21,Claude,"Kuwait records, draft"
+CL119,2026-12-22,name_variants,new rows,added (Kuwait),2,Claude,"Kuwait records, draft"
+CL120,2026-12-22,review check,strat_units,fixed,1,Claude,age check word list: Pleistocene and Holocene now map to Quaternary; SU093 Kuwait Group and SU094 Dibdibba Formation (REF030 p. F5-F6) were flagged only because these words were missing
+CL121,2026-12-22,review check,strat_units,fixed,1,Claude,"duplicate-name check now also uses country, so Recent deposits (Bahrain, Kuwait) and Hith Anhydrite (Saudi Arabia, Kuwait) are separate country records; the Kuwait Hith Anhydrite is linked to SU015 in correlation (REF030 p. F6)"
+CL122,2026-12-22,strat_units,Burgan Formation,fixed,1,Claude,"note added: the REF030 p. F2 correlation with the lower producing formation of Bahrain is said of middle Cretaceous sandstones in Bahra 1, not of the Burgan by name, so no correlation row was made"
+CL123,2026-12-22,basins_petroleum,Burgan Field,fixed,1,Claude,note says Burgan 1 found oil in 1938; REF030 p. F2 does not call this the field's discovery
+CL124,2026-12-22,strat_units,"Ratawi, Mauddud, Wara",fixed,1,Claude,notes say these are named in well results on p. F2 but not defined (REF030)

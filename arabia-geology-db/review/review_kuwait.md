@@ -1,0 +1,34 @@
+# Review: Kuwait
+
+Date: 2026-12-22. Status of all records: draft.
+
+## What was checked
+
+- Kuwait records added: basins_petroleum 21, correlation 2, groundwater 2, minerals 1, name_variants 2, references 2, regional_stratigraphy 12, regions 1, strat_units 13, structures 6 (60 data rows citing REF030, REF031).
+- Sources: REF030 PP 560-F (Milton 1967); REF031 Minerals Yearbook 2020-21 Kuwait (Szczesniak 2024). Each was read, read back against every value, and read again in the review for the values the second read did not cover.
+- Links between tables: all IDs resolve.
+- Duplicates: none.
+- Ages against lu_ics_timescale: every age as stated maps to its ics_period; Precambrian, Infracambrian and 'not known' ages carry no ics_period.
+- Coordinates: no Kuwait source read gives latitude/longitude, so no points were added.
+- Required text cells: none blank.
+
+## Result
+
+First review run: 2 age flags (Kuwait Group, Dibdibba Formation) caused by Pleistocene missing from the check's word list. The review re-read found 3 records whose notes said more than the source. All 5 fixes below were applied and the review re-run: 0 problems.
+
+## Fixes
+
+| # | Table | Record | Action | Fix and source |
+|---|---|---|---|---|
+| 1 | review check | strat_units | fixed | age check word list: Pleistocene and Holocene now map to Quaternary; SU093 Kuwait Group and SU094 Dibdibba Formation (REF030 p. F5-F6) were flagged only because these words were missing |
+| 2 | review check | strat_units | fixed | duplicate-name check now also uses country, so Recent deposits (Bahrain, Kuwait) and Hith Anhydrite (Saudi Arabia, Kuwait) are separate country records; the Kuwait Hith Anhydrite is linked to SU015 in correlation (REF030 p. F6) |
+| 3 | strat_units | Burgan Formation | fixed | note added: the REF030 p. F2 correlation with the lower producing formation of Bahrain is said of middle Cretaceous sandstones in Bahra 1, not of the Burgan by name, so no correlation row was made |
+| 4 | basins_petroleum | Burgan Field | fixed | note says Burgan 1 found oil in 1938; REF030 p. F2 does not call this the field's discovery |
+| 5 | strat_units | Ratawi, Mauddud, Wara | fixed | notes say these are named in well results on p. F2 but not defined (REF030) |
+
+## Still open
+
+- Khafji, South Fuwaris, South Umm Gudair and Wafra fields are in the Partitioned Neutral Zone; country_code left not known.
+- Kuwait fields are not linked to a petroleum system: no source read assigns them.
+- Ratawi, Mauddud and Wara Formations have no age in the source read.
+- No Kuwait igneous records, ages, geohazards, geosites, coordinates or Arabic names; no PDFs or outlines.

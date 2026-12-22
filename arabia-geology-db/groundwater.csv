@@ -2,3 +2,5 @@ aquifer_id,name_en,name_ar,aquifer_type,country_code,unit_id,geometry_wkt,ref_id
 AQ001,Zone C aquifer,not known,aquifer,BHR,SU023,,REF028,p. E3,draft,high,yes,2026-12-22,Fresh-water zone in the Rus Formation.
 AQ002,Zone B aquifer,not known,aquifer,BHR,SU078,,REF028,p. E3,draft,high,yes,2026-12-22,In the Brown crystalline limestone member of the Dammam Formation.
 AQ003,Zone A aquifer,not known,aquifer,BHR,SU080,,REF028,p. E3-E4,draft,high,yes,2026-12-22,In the White limestone member of the Dammam Formation.
+AQ004,Dammam Limestone aquifer,not known,aquifer,KWT,SU024,,REF030,p. F4-F5,draft,high,yes,2026-12-22,"Volumetrically the most important aquifer in Kuwait; usable water (under 5,000 ppm) in the southwest quarter, very saline elsewhere."
+AQ005,Dibdibba aquifer,not known,aquifer,KWT,SU094,,REF030,p. F4,draft,high,yes,2026-12-22,Potable water found at about 100 ft west of the Raudhatain field in 1960; reserves estimated at 100 billion gallons in 1961.
