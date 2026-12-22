@@ -120,6 +120,25 @@ CL118,2026-12-22,basins_petroleum,new rows,added (Kuwait),21,Claude,"Kuwait reco
 CL119,2026-12-22,name_variants,new rows,added (Kuwait),2,Claude,"Kuwait records, draft"
 CL120,2026-12-22,review check,strat_units,fixed,1,Claude,age check word list: Pleistocene and Holocene now map to Quaternary; SU093 Kuwait Group and SU094 Dibdibba Formation (REF030 p. F5-F6) were flagged only because these words were missing
 CL121,2026-12-22,review check,strat_units,fixed,1,Claude,"duplicate-name check now also uses country, so Recent deposits (Bahrain, Kuwait) and Hith Anhydrite (Saudi Arabia, Kuwait) are separate country records; the Kuwait Hith Anhydrite is linked to SU015 in correlation (REF030 p. F6)"
-CL122,2026-12-22,strat_units,Burgan Formation,fixed,1,Claude,"note added: the REF030 p. F2 correlation with the lower producing formation of Bahrain is said of middle Cretaceous sandstones in Bahra 1, not of the Burgan by name, so no correlation row was made"
-CL123,2026-12-22,basins_petroleum,Burgan Field,fixed,1,Claude,note says Burgan 1 found oil in 1938; REF030 p. F2 does not call this the field's discovery
-CL124,2026-12-22,strat_units,"Ratawi, Mauddud, Wara",fixed,1,Claude,notes say these are named in well results on p. F2 but not defined (REF030)
+CL122,2026-12-22,strat_units,SU089,fixed,1,Claude,"note added: the REF030 p. F2 correlation with the lower producing formation of Bahrain is said of middle Cretaceous sandstones in Bahra 1, not of the Burgan by name, so no correlation row was made"
+CL123,2026-12-22,basins_petroleum,FLD089,fixed,1,Claude,note says Burgan 1 found oil in 1938; REF030 p. F2 does not call this the field's discovery
+CL124,2026-12-22,strat_units,SU086;SU087;SU090,fixed,1,Claude,notes say these are named in well results on p. F2 but not defined (REF030)
+CL125,2026-12-22,references,new rows,added (Jordan),2,Claude,"Jordan records, draft"
+CL126,2026-12-22,lu_commodities,new rows,added (Jordan),7,Claude,"Jordan records, draft"
+CL127,2026-12-22,regions,new rows,added (Jordan),1,Claude,"Jordan records, draft"
+CL128,2026-12-22,strat_units,new rows,added (Jordan),34,Claude,"Jordan records, draft"
+CL129,2026-12-22,regional_stratigraphy,new rows,added (Jordan),32,Claude,"Jordan records, draft"
+CL130,2026-12-22,structures,new rows,added (Jordan),3,Claude,"Jordan records, draft"
+CL131,2026-12-22,igneous_metamorphic,new rows,added (Jordan),1,Claude,"Jordan records, draft"
+CL132,2026-12-22,minerals,new rows,added (Jordan),37,Claude,"Jordan records, draft"
+CL133,2026-12-22,basins_petroleum,new rows,added (Jordan),4,Claude,"Jordan records, draft"
+CL134,2026-12-22,name_variants,new rows,added (Jordan),3,Claude,"Jordan records, draft"
+CL135,2026-12-22,minerals,MIN094,fixed,1,Claude,"second operator Sufian Nusair Assoc. added (REF033 Table 2, p. 55.8)"
+CL136,2026-12-22,minerals,MIN107,fixed,1,Claude,"feldspar record added; the Qanasieh mine is listed under feldspar as well as kaolin (REF033 Table 2, p. 55.8)"
+CL137,2026-12-22,minerals,MIN111;MIN112,fixed,1,Claude,"split into two records: Jana Carbonate Co. at Al Qatranah area, Manaseer Carbonate Co. at Al Qatranah area, Karak (REF033 Table 2, p. 55.10)"
+CL138,2026-12-22,strat_units,SU098,fixed,1,Claude,page set to p. 115-116; the 350 m thickness is on p. 116 (REF032)
+CL139,2026-12-22,strat_units,SU101,fixed,1,Claude,note now gives the age basis as printed: Early Ordovician (Arenigian?) trace fossils in intercalated shale (REF032 p. 116)
+CL140,2026-12-22,strat_units,SU126,fixed,1,Claude,carnallite added to the lithology note (REF032 p. 121)
+CL141,2026-12-22,igneous,IGN022,fixed,1,Claude,"Djebel ed Drouz and Wadi Hauran names and 45,000 km2 area cited to p. 123 (REF032)"
+CL142,2026-12-22,correlation,COR002;COR003;COR004,fixed,1,Claude,"Quweira, Umm Sahm and Ram Sandstones linked to their Jordan records SU098, SU102, SU101 with equivalent_unit_id; country JOR from REF032"
+CL143,2026-12-22,review check,strat_units,fixed,1,Claude,"age check word list: Caradocian, Ashgillian, Llanvirnian, Llandoverian, Neocomian, Maestrichtian, Danian, Neogene; Upper Proterozoic carries no ics_period"

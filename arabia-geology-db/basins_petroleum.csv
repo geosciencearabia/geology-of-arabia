@@ -154,3 +154,7 @@ FLD106,Wafra Field,not known,oilfield,,COM06,onshore Partitioned Neutral Zone,no
 FLD107,South Rumaila Field,not known,oilfield,,COM06,Northern Kuwait,KWT,REF031,"Table 2, p. 56.6",draft,high,yes,2026-12-22,No coordinates in the source. Operator: Kuwait Oil Co. K.S.C. (KOC). Heavy crude; table prints 'Northrn Kuwait'.
 FLD108,Ahmadi field,not known,oilfield,,COM06,not known,KWT,REF030,p. F2,draft,high,yes,2026-12-22,No coordinates in the source. Discovery well Ahmadi 1.
 FLD109,Magwa field,not known,oilfield,,COM06,not known,KWT,REF030,p. F2,draft,high,yes,2026-12-22,No coordinates in the source. Discovery well Magwa 1.
+FLD110,Risha gasfield,not known,gasfield,,COM07,not known,JOR,REF033,"Table 2, p. 55.8",draft,high,yes,2026-12-22,No coordinates in the source. Operator: National Petroleum Co. (NPC).
+FLD111,Hamza oilfield,not known,oilfield,,COM06,not known,JOR,REF033,"Table 2, p. 55.8",draft,high,yes,2026-12-22,No coordinates in the source. Operator: National Petroleum Co. (NPC).
+BAS047,Al Jafr Basin,not known,sedimentary basin,,,not known,JOR,REF032,p. 14-15,draft,high,yes,2026-12-22,Outline not added.
+BAS048,Al Azraq-Wadi as Sirhan Basin,not known,sedimentary basin,,,not known,JOR,REF032,p. 14,draft,high,yes,2026-12-22,Outline not added.

@@ -22,9 +22,9 @@ First review run: 2 age flags (Kuwait Group, Dibdibba Formation) caused by Pleis
 |---|---|---|---|---|
 | 1 | review check | strat_units | fixed | age check word list: Pleistocene and Holocene now map to Quaternary; SU093 Kuwait Group and SU094 Dibdibba Formation (REF030 p. F5-F6) were flagged only because these words were missing |
 | 2 | review check | strat_units | fixed | duplicate-name check now also uses country, so Recent deposits (Bahrain, Kuwait) and Hith Anhydrite (Saudi Arabia, Kuwait) are separate country records; the Kuwait Hith Anhydrite is linked to SU015 in correlation (REF030 p. F6) |
-| 3 | strat_units | Burgan Formation | fixed | note added: the REF030 p. F2 correlation with the lower producing formation of Bahrain is said of middle Cretaceous sandstones in Bahra 1, not of the Burgan by name, so no correlation row was made |
-| 4 | basins_petroleum | Burgan Field | fixed | note says Burgan 1 found oil in 1938; REF030 p. F2 does not call this the field's discovery |
-| 5 | strat_units | Ratawi, Mauddud, Wara | fixed | notes say these are named in well results on p. F2 but not defined (REF030) |
+| 3 | strat_units | SU089 | fixed | note added: the REF030 p. F2 correlation with the lower producing formation of Bahrain is said of middle Cretaceous sandstones in Bahra 1, not of the Burgan by name, so no correlation row was made |
+| 4 | basins_petroleum | FLD089 | fixed | note says Burgan 1 found oil in 1938; REF030 p. F2 does not call this the field's discovery |
+| 5 | strat_units | SU086;SU087;SU090 | fixed | notes say these are named in well results on p. F2 but not defined (REF030) |
 
 ## Still open
 

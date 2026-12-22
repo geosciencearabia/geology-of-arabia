@@ -15,3 +15,6 @@ NV013,North Field,North Field (NFB),basins_petroleum,FLD079,REF026,"Table 2, p. 
 NV014,Abu Sa'afah oilfield,Abu Saafa,basins_petroleum,FLD002,REF029,"Table 2, p. 50.6",draft,high,yes,2026-12-22,
 NV015,Managish Field,Minagish,basins_petroleum,FLD101,REF030,p. F7,draft,high,yes,2026-12-22,
 NV016,Ahmadi structure,Ahmadi Ridge,structures,STR017,REF030,p. F2,draft,high,yes,2026-12-22,
+NV017,Burj Limestone Group,Wadi Nash Limestone,strat_units,SU099,REF032,p. 115,draft,high,yes,2026-12-22,
+NV018,Kurnub Sandstone,Wadi Hathira Sandstone,strat_units,SU110,REF032,p. 118,draft,high,yes,2026-12-22,
+NV019,Series of Grain Sabt,Ghor el Katar Series,strat_units,SU128,REF032,p. 121-122,draft,high,yes,2026-12-22,
