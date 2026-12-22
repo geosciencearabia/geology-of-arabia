@@ -122,3 +122,13 @@ FLD074,Falah field,not known,oilfield,,COM06,Dubai Emirate,ARE,REF021,"Table 2, 
 FLD075,Fateh field,not known,oilfield,,COM06,Dubai Emirate,ARE,REF021,"Table 2, p. 66.11",draft,high,yes,2026-12-22,No coordinates in the source. Operator: Dubai Petroleum Establishment.
 FLD076,Rashid field,not known,oilfield,,COM06,Dubai Emirate,ARE,REF021,"Table 2, p. 66.11",draft,high,yes,2026-12-22,No coordinates in the source. Operator: Dubai Petroleum Establishment.
 FLD077,S.W. Fateh field,not known,oilfield,,COM06,Dubai Emirate,ARE,REF021,"Table 2, p. 66.11",draft,high,yes,2026-12-22,No coordinates in the source. Operator: Dubai Petroleum Establishment.
+FLD078,Dukhan Field,not known,oilfield,,COM06,onshore,QAT,REF026,"Table 2, p. 62.7",draft,high,yes,2026-12-22,No coordinates in the source. Operator: Qatar Petroleum (QP). Also named in REF012 p. 23 as a supergiant Jurassic field of TPS 202102.
+FLD079,North Field,not known,gasfield,,COM07,offshore,QAT,REF026,"Table 2, p. 62.6",draft,high,yes,2026-12-22,"No coordinates in the source. Operator: Qatar Petroleum (QP); Dolphin Energy. Table entries: North Field (NFB), North Field-Alpha (NFA) and North Field-Dolphin."
+FLD080,Al Khaleej Field,not known,field,,COM07;COM06,offshore,QAT,REF026,"Table 2, p. 62.6-62.7",draft,high,yes,2026-12-22,No coordinates in the source. Operator: Qatar Petroleum (QP) (gas); Total E&P Qatar Ltd. (crude).
+FLD081,Al Shaheen Field,not known,oilfield,,COM06,offshore,QAT,REF026,"Table 2, p. 62.7",draft,high,yes,2026-12-22,No coordinates in the source. Operator: North Oil Co. (NOC).
+FLD082,Idd Al Shargi Field (North Dome and South Dome),not known,oilfield,,COM06,offshore,QAT,REF026,"Table 2, p. 62.7",draft,high,yes,2026-12-22,No coordinates in the source. Operator: Occidental Petroleum Corp..
+FLD083,Bul Hanine Field,not known,oilfield,,COM06,offshore,QAT,REF026,"Table 2, p. 62.7",draft,high,yes,2026-12-22,No coordinates in the source. Operator: Qatar Petroleum (QP).
+FLD084,Maydan Mahzam Field,not known,oilfield,,COM06,offshore,QAT,REF026,"Table 2, p. 62.7",draft,high,yes,2026-12-22,No coordinates in the source. Operator: Total E&P Qatar Ltd..
+FLD085,Al Rayyan Field,not known,oilfield,,COM06,offshore,QAT,REF026,"Table 2, p. 62.7",draft,high,yes,2026-12-22,No coordinates in the source. Operator: Occidental Petroleum Corp..
+FLD086,El Bunduq Field,not known,oilfield,,COM06,offshore,QAT,REF026,"Table 2, p. 62.7",draft,high,yes,2026-12-22,No coordinates in the source. Operator: United Petroleum Development Co. Ltd.. Footnote: royalties shared by the two Governments.
+FLD087,Al Karkara and A Structure Fields,not known,oilfield,,COM06,offshore,QAT,REF026,"Table 2, p. 62.7",draft,high,yes,2026-12-22,No coordinates in the source. Operator: Qatar Petroleum Development Co..

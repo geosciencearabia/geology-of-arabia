@@ -92,3 +92,9 @@ CL090,2026-12-22,minerals,MIN069,fixed,1,Claude,"admin_region set to not known: 
 CL091,2026-12-22,minerals,MIN070,fixed,1,Claude,"admin_region set to not known: REF021 Table 2 gives only the place, not the emirate; an emirate taken from an operator or place name was removed"
 CL092,2026-12-22,minerals,MIN071,fixed,1,Claude,"admin_region set to not known: REF021 Table 2 gives only the place, not the emirate; an emirate taken from an operator or place name was removed"
 CL093,2026-12-22,minerals,MIN072,fixed,1,Claude,"admin_region set to not known: REF021 Table 2 gives only the place, not the emirate; an emirate taken from an operator or place name was removed"
+CL094,2026-12-22,references,new rows,added (Qatar),2,Claude,"Qatar records, draft"
+CL095,2026-12-22,lu_commodities,new rows,added (Qatar),1,Claude,"Qatar records, draft"
+CL096,2026-12-22,minerals,new rows,added (Qatar),4,Claude,"Qatar records, draft"
+CL097,2026-12-22,basins_petroleum,new rows,added (Qatar),10,Claude,"Qatar records, draft"
+CL098,2026-12-22,name_variants,new rows,added (Qatar),1,Claude,"Qatar records, draft"
+CL099,2026-12-22,petroleum_systems,PS002,fixed,1,Claude,charged_field_ids: Dukhan Field (FLD078) linked; REF012 p. 23 names Dukhan among the fields of TPS 202102. Note about the missing Dukhan record removed.
