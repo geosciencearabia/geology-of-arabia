@@ -162,3 +162,9 @@ CL160,2026-12-22,basins_petroleum,new rows,added (Syria),31,Claude,"Syria record
 CL161,2026-12-22,structures,STR028;STR029;STR030;STR031,fixed,1,Claude,"notes now give the source's wording: deformation within Syria is divided into four zones, not 'four main tectonic zones' (REF036, Fig. 2)"
 CL162,2026-12-22,structures,STR032,fixed,1,Claude,location corrected: the Rutbah uplift sentence has no figure citation; Fig. 16 is the basement depth map cited in the sentence before (REF036)
 CL163,2026-12-22,minerals,MIN118;MIN119,fixed,1,Claude,"footnote 1 (production curtailed since 2014) is printed at the end of the asphalt location cell; noted on both sites as possibly applying to the whole row (REF037 Table 2, p. 64.5)"
+CL164,2026-12-22,references,new rows,added (Iran),1,Claude,"Iran records, draft"
+CL165,2026-12-22,strat_units,new rows,added (Iran),8,Claude,"Iran records, draft"
+CL166,2026-12-22,petroleum_systems,new rows,added (Iran),1,Claude,"Iran records, draft"
+CL167,2026-12-22,petroleum_systems,PS011,fixed,1,Claude,"reservoir and seal now say that the Asmari reservoirs and Gachsaran seal are stated for the Zagros Central Fold Belt AU only; trap adds the Late Cretaceous Neo-Tethys closure and limits Hormuz salt structures to the Fars AU (REF038, Zagros Central and Fars AU models)"
+CL168,2026-12-22,strat_units,SU143,fixed,1,Claude,note limits the seal role to the Zagros Central Fold Belt AU (REF038)
+CL169,2026-12-22,references,REF039,removed,1,Claude,OFR 97-470-G read but no record cites it: it names no fields in text and does not assign fields to provinces
