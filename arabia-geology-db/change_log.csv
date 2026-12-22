@@ -154,3 +154,11 @@ CL152,2026-12-22,strat_units,SU133,fixed,1,Claude,"page set to p. G18-G19: thick
 CL153,2026-12-22,strat_units,SU135,fixed,1,Claude,note adds the earlier Aquitanian dating and the erosional unconformity over the Mauddud and Nahr Umr (REF034 p. G21)
 CL154,2026-12-22,structures,STR026,fixed,1,Claude,"moved from basins_petroleum to structures: REF034 p. G1 describes an outcrop depression, not a sedimentary basin; description now as printed (oldest rocks, Lower Triassic?)"
 CL155,2026-12-22,basins_petroleum,FLD125,fixed,1,Claude,note adds that oil was struck in October 1927 (REF034 p. G1-G2)
+CL156,2026-12-22,references,new rows,added (Syria),2,Claude,"Syria records, draft"
+CL157,2026-12-22,lu_commodities,new rows,added (Syria),2,Claude,"Syria records, draft"
+CL158,2026-12-22,structures,new rows,added (Syria),5,Claude,"Syria records, draft"
+CL159,2026-12-22,minerals,new rows,added (Syria),15,Claude,"Syria records, draft"
+CL160,2026-12-22,basins_petroleum,new rows,added (Syria),31,Claude,"Syria records, draft"
+CL161,2026-12-22,structures,STR028;STR029;STR030;STR031,fixed,1,Claude,"notes now give the source's wording: deformation within Syria is divided into four zones, not 'four main tectonic zones' (REF036, Fig. 2)"
+CL162,2026-12-22,structures,STR032,fixed,1,Claude,location corrected: the Rutbah uplift sentence has no figure citation; Fig. 16 is the basement depth map cited in the sentence before (REF036)
+CL163,2026-12-22,minerals,MIN118;MIN119,fixed,1,Claude,"footnote 1 (production curtailed since 2014) is printed at the end of the asphalt location cell; noted on both sites as possibly applying to the whole row (REF037 Table 2, p. 64.5)"

@@ -26,25 +26,25 @@ Status: draft. Every record has record_status = draft until you review it.
 | lu_ics_timescale.csv | 43 | ICS chart v 2024/12: eons, eras, periods and epochs with base age (Ma), uncertainty (Ma) and an approximate flag (~). parent_ics_id builds the hierarchy. |
 | lu_lithology.csv | 14 | Rock terms used in the records, with the source that uses each term. |
 | lu_unit_ranks.csv | 9 | Rank vocabulary for strat_units.unit_rank (supergroup to bed). |
-| lu_commodities.csv | 28 | Commodity vocabulary for minerals and basins_petroleum. |
-| references.csv | 35 | Every source: citation, year, type, URL, DOI, licence, access (open access, abstract only, paywalled) and file_name of the downloaded PDF in references/. |
+| lu_commodities.csv | 30 | Commodity vocabulary for minerals and basins_petroleum. |
+| references.csv | 37 | Every source: citation, year, type, URL, DOI, licence, access (open access, abstract only, paywalled) and file_name of the downloaded PDF in references/. |
 | regions.csv | 10 | Areas that a stratigraphic succession or study belongs to. |
 | map_units.csv | 33 | Legend units of the USGS 1:2,000,000 Arabian Peninsula map (OFR 97-470B). geometry_wkt holds polygon outlines. |
 | strat_units.csv | 135 | Formations, members, groups and series of each country, from the sources in references.csv with age as stated, derived ICS period(s), lithology_id and strat_site_unit_id (the unit ID on the stratigraphic columns site). |
 | regional_stratigraphy.csv | 110 | Each region's units in order: region_id + unit_id + position (1 = oldest). |
 | correlation.csv | 17 | Units that a source calls equivalent to a unit in strat_units; equivalent_unit_id is filled when the equivalent is also in strat_units. |
 | terranes.csv | 9 | Arabian Shield terranes, provinces, island arcs and gneiss domains with ages as stated. |
-| structures.csv | 27 | Sutures, fault zones and fault systems. |
+| structures.csv | 32 | Sutures, fault zones and fault systems. |
 | igneous_metamorphic.csv | 22 | Ophiolites, harrats (Cenozoic volcanic fields) and volcanic map units. |
 | geochronology.csv | 25 | Dated samples, units and events. Samples with source coordinates carry UTM as printed plus converted latitude/longitude. linked_feature_id points to terranes, structures or igneous_metamorphic. |
-| basins_petroleum.csv | 177 | USGS geologic provinces (province_code) and oil and gas fields. |
-| minerals.csv | 117 | Mines and deposits with commodity, operator and administrative region. |
+| basins_petroleum.csv | 208 | USGS geologic provinces (province_code) and oil and gas fields. |
+| minerals.csv | 132 | Mines and deposits with commodity, operator and administrative region. |
 | groundwater.csv | 5 | Aquifers (empty in the pilot). |
 | geohazards.csv | 2 | Volcanic eruptions and unrest, and later other hazards. |
 | geosites.csv | 0 | Geosites (empty in the pilot). |
 | petroleum_systems.csv | 10 | USGS total petroleum systems: code, source rock, reservoir, seal, trap type, generation timing and charged fields, with links to strat_units, basins_petroleum (province and fields). |
 | name_variants.csv | 19 | Other spellings of a record's name found in the sources. |
-| change_log.csv | 155 | One row per change to the tables. |
+| change_log.csv | 163 | One row per change to the tables. |
 
 ## How tables link
 
