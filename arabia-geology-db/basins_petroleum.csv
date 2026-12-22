@@ -12,9 +12,9 @@ BAS010,Ghudun-Khasfeh Flank Province,not known,geologic province,2010,,not known
 BAS011,South Oman Salt Basin,not known,geologic province,2011,,not known,not known,REF003,province list,draft,high,yes,2026-12-22,Countries per province not stated in the source; boundaries defined from USGS-ARAMCO and UNESCO maps (onshore) and the 2000 m isobath (offshore).
 BAS012,East Flank Oman Sub-basin,not known,geologic province,2012,,not known,not known,REF003,province list,draft,high,yes,2026-12-22,Countries per province not stated in the source; boundaries defined from USGS-ARAMCO and UNESCO maps (onshore) and the 2000 m isobath (offshore).
 BAS013,Huqf-Haushi Uplift,not known,geologic province,2013,,not known,not known,REF003,province list,draft,high,yes,2026-12-22,Countries per province not stated in the source; boundaries defined from USGS-ARAMCO and UNESCO maps (onshore) and the 2000 m isobath (offshore).
-BAS014,Ghaba Salt Basin,not known,geologic province,2014,,not known,not known,REF003,province list,draft,high,yes,2026-12-22,Countries per province not stated in the source; boundaries defined from USGS-ARAMCO and UNESCO maps (onshore) and the 2000 m isobath (offshore).
+BAS014,Ghaba Salt Basin,not known,geologic province,2014,,not known,OMN,REF003,province list,draft,high,yes,2026-12-22,"Countries per province not stated in the source; boundaries defined from USGS-ARAMCO and UNESCO maps (onshore) and the 2000 m isobath (offshore). Ghaba Salt Basin Province, Oman (REF018 title, p. 10)."
 BAS015,Central Oman Platform,not known,geologic province,2015,,not known,not known,REF003,province list,draft,high,yes,2026-12-22,Countries per province not stated in the source; boundaries defined from USGS-ARAMCO and UNESCO maps (onshore) and the 2000 m isobath (offshore).
-BAS016,Fahud Salt Basin,not known,geologic province,2016,,not known,not known,REF003,province list,draft,high,yes,2026-12-22,Countries per province not stated in the source; boundaries defined from USGS-ARAMCO and UNESCO maps (onshore) and the 2000 m isobath (offshore).
+BAS016,Fahud Salt Basin,not known,geologic province,2016,,not known,OMN,REF003,province list,draft,high,yes,2026-12-22,"Countries per province not stated in the source; boundaries defined from USGS-ARAMCO and UNESCO maps (onshore) and the 2000 m isobath (offshore). Fahud Salt Basin Province, Oman (REF018 title, p. 14)."
 BAS017,Oman Mountains,not known,geologic province,2017,,not known,not known,REF003,province list,draft,high,yes,2026-12-22,Countries per province not stated in the source; boundaries defined from USGS-ARAMCO and UNESCO maps (onshore) and the 2000 m isobath (offshore).
 BAS018,Gulf of Oman Basin,not known,geologic province,2018,,not known,not known,REF003,province list,draft,high,yes,2026-12-22,Countries per province not stated in the source; boundaries defined from USGS-ARAMCO and UNESCO maps (onshore) and the 2000 m isobath (offshore).
 BAS019,Rub Al Khali Basin,not known,geologic province,2019,,not known,not known,REF003,province list,draft,high,yes,2026-12-22,Countries per province not stated in the source; boundaries defined from USGS-ARAMCO and UNESCO maps (onshore) and the 2000 m isobath (offshore).
@@ -72,3 +72,30 @@ FLD027,Habban Field (Block S2),not known,oilfield,,COM06,Shabwah Governorate,YEM
 BAS044,Sab'atayn Basin,not known,basin,,,not known,YEM,REF016,full text (Sab'atayn Basin Reservoirs AU),draft,high,yes,2026-12-22,Outline not added.
 BAS045,Say'un-Masila Basin,not known,basin,,,not known,YEM,REF016,full text (Say'un-Masila Basin Reservoirs AU),draft,high,yes,2026-12-22,Outline not added.
 BAS046,Jiza-Qamar Basin,not known,basin,,,not known,YEM,REF016,full text (Jiza-Qamar Basin Reservoirs AU),draft,high,yes,2026-12-22,Outline not added.
+FLD028,Khazzan-Makarem field,not known,field,,COM07;COM06,"onshore, Block 61",OMN,REF019,"Table 2, p. 61.11-61.12",draft,medium,yes,2026-12-22,"No coordinates in the source. Gas entry gives Az Zahirah Governorate, crude entry gives Al Buraymi Governorate; the source is inconsistent."
+FLD029,Ghazeer field,not known,gasfield,,COM07,"onshore, Block 61, Az Zahirah Governorate",OMN,REF019,"Table 2, p. 61.11",draft,high,yes,2026-12-22,No coordinates in the source.
+FLD030,Fushaigah field,not known,field,,COM07;COM06,"onshore, Block 62, Ad Dakhiliyah Governorate",OMN,REF019,"Table 2, p. 61.11-61.12",draft,high,yes,2026-12-22,No coordinates in the source.
+FLD031,Maradi Hurayma field,not known,field,,COM07;COM06,"onshore, Block 62, Ad Dakhiliyah Governorate",OMN,REF019,"Table 2, p. 61.11-61.12",draft,high,yes,2026-12-22,No coordinates in the source.
+FLD032,Abu Tabul field,not known,field,,COM07;COM06,"onshore, Block 60, Al Buraymi Governorate",OMN,REF019,"Table 2, p. 61.11-61.12",draft,high,yes,2026-12-22,No coordinates in the source.
+FLD033,Munhamir field,not known,oilfield,,COM06,"onshore, Block 44, Al Buraymi Governorate",OMN,REF019,"Table 2, p. 61.12",draft,high,yes,2026-12-22,No coordinates in the source.
+FLD034,Shams field,not known,oilfield,,COM06,"onshore, Block 44, Al Buraymi Governorate",OMN,REF019,"Table 2, p. 61.12",draft,high,yes,2026-12-22,No coordinates in the source.
+FLD035,Saiwan field,not known,oilfield,,COM06,"onshore, Blocks 3 and 4",OMN,REF019,"Table 2, p. 61.12",draft,high,yes,2026-12-22,No coordinates in the source.
+FLD036,Farha field,not known,oilfield,,COM06,"onshore, Blocks 3 and 4",OMN,REF019,"Table 2, p. 61.12",draft,high,yes,2026-12-22,No coordinates in the source.
+FLD037,Bushra field,not known,oilfield,,COM06,"onshore, Block 5, Al Buraymi Governorate",OMN,REF019,"Table 2, p. 61.12",draft,high,yes,2026-12-22,No coordinates in the source.
+FLD038,Daleel field,not known,oilfield,,COM06,"onshore, Block 5, Al Buraymi Governorate",OMN,REF019,"Table 2, p. 61.12",draft,high,yes,2026-12-22,"No coordinates in the source. Also listed for TPS 201601 in REF018 Table 2, p. 25."
+FLD039,Mezoon field,not known,oilfield,,COM06,"onshore, Block 5, Al Buraymi Governorate",OMN,REF019,"Table 2, p. 61.12",draft,high,yes,2026-12-22,No coordinates in the source.
+FLD040,Shadi field,not known,oilfield,,COM06,"onshore, Block 5, Al Buraymi Governorate",OMN,REF019,"Table 2, p. 61.12",draft,high,yes,2026-12-22,No coordinates in the source.
+FLD041,Rija field,not known,oilfield,,COM06,"onshore, Block 7, Al Wusta Governorate",OMN,REF019,"Table 2, p. 61.12",draft,high,yes,2026-12-22,No coordinates in the source.
+FLD042,Ramlat field,not known,oilfield,,COM06,"onshore, Block 7, Al Wusta Governorate",OMN,REF019,"Table 2, p. 61.12",draft,high,yes,2026-12-22,No coordinates in the source.
+FLD043,Sahmah field,not known,oilfield,,COM06,"onshore, Block 7, Al Wusta Governorate",OMN,REF019,"Table 2, p. 61.12",draft,high,yes,2026-12-22,No coordinates in the source.
+FLD044,Bukha field,not known,oilfield,,COM06,"offshore, Block 8, near Musandam Governorate",OMN,REF019,"Table 2, p. 61.12",draft,high,yes,2026-12-22,No coordinates in the source.
+FLD045,Mukhaizna field,not known,oilfield,,COM06,"onshore, Block 53, Al Wusta Governorate",OMN,REF019,"Table 2, p. 61.12",draft,high,yes,2026-12-22,No coordinates in the source.
+FLD046,Safah field,not known,oilfield,,COM06,"onshore, Blocks 9, 27 and 62",OMN,REF019,"Table 2, p. 61.12",draft,high,yes,2026-12-22,No coordinates in the source.
+FLD047,Al Sunienah field,not known,oilfield,,COM06,"onshore, Blocks 9, 27 and 62",OMN,REF019,"Table 2, p. 61.12",draft,high,yes,2026-12-22,No coordinates in the source.
+FLD048,Saih Rawl field,not known,field,,,not known,OMN,REF018,p. 12,draft,high,yes,2026-12-22,No coordinates in the source. Pure 'Q' oil end member.
+FLD049,Bahja field,not known,field,,,not known,OMN,REF018,p. 12,draft,high,yes,2026-12-22,No coordinates in the source. Pure 'Q' oil end member.
+FLD050,Barik field,not known,field,,,not known,OMN,REF018,p. 9-10,draft,high,yes,2026-12-22,No coordinates in the source.
+FLD051,Yibal field,not known,field,,,not known,OMN,REF018,"p. 4 (abstract), p. 14",draft,high,yes,2026-12-22,No coordinates in the source. About 50 percent of the Fahud Salt Basin production (abstract).
+FLD052,Al Huwaisah field,not known,field,,,not known,OMN,REF018,"p. 8, 18",draft,high,yes,2026-12-22,No coordinates in the source.
+FLD053,Fahud field,not known,field,,,not known,OMN,REF018,p. 18,draft,high,yes,2026-12-22,No coordinates in the source.
+FLD054,Natih field,not known,field,,,not known,OMN,REF018,p. 18,draft,high,yes,2026-12-22,No coordinates in the source.

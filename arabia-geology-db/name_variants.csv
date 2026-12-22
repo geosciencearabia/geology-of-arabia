@@ -8,3 +8,5 @@ NV006,Hemiar field,Heimar,basins_petroleum,FLD020,REF015,p. 19,draft,high,yes,20
 NV007,Camaal field,Qamaal,basins_petroleum,FLD021,REF015,"fig. 11, p. 16",draft,high,yes,2026-12-22,
 NV008,Naifa Formation,Nayfa Formation,strat_units,SU054,REF015,p. 21,draft,high,yes,2026-12-22,
 NV009,Amran Group,Amran Formation,strat_units,SU045,REF015,p. 19,draft,high,yes,2026-12-22,
+NV010,Shuaiba Formation,Shu'aiba,strat_units,SU071,REF018,p. 14 (system name),draft,high,yes,2026-12-22,
+NV011,Al Huwaisah field,Al Hawaisah,basins_petroleum,FLD052,REF018,p. 15,draft,high,yes,2026-12-22,

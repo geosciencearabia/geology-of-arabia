@@ -1,4 +1,4 @@
-# Arabia geology database: Saudi Arabia and the Arabian Shield (pilot), Yemen
+# Arabia geology database: Arabian Plate countries (draft)
 
 Status: draft. Every record has record_status = draft until you review it.
 
@@ -26,25 +26,25 @@ Status: draft. Every record has record_status = draft until you review it.
 | lu_ics_timescale.csv | 43 | ICS chart v 2024/12: eons, eras, periods and epochs with base age (Ma), uncertainty (Ma) and an approximate flag (~). parent_ics_id builds the hierarchy. |
 | lu_lithology.csv | 14 | Rock terms used in the records, with the source that uses each term. |
 | lu_unit_ranks.csv | 9 | Rank vocabulary for strat_units.unit_rank (supergroup to bed). |
-| lu_commodities.csv | 12 | Commodity vocabulary for minerals and basins_petroleum. |
-| references.csv | 17 | Every source: citation, year, type, URL, DOI, licence, access (open access, abstract only, paywalled) and file_name of the downloaded PDF in references/. |
-| regions.csv | 5 | Areas that a stratigraphic succession or study belongs to. |
+| lu_commodities.csv | 17 | Commodity vocabulary for minerals and basins_petroleum. |
+| references.csv | 20 | Every source: citation, year, type, URL, DOI, licence, access (open access, abstract only, paywalled) and file_name of the downloaded PDF in references/. |
+| regions.csv | 6 | Areas that a stratigraphic succession or study belongs to. |
 | map_units.csv | 33 | Legend units of the USGS 1:2,000,000 Arabian Peninsula map (OFR 97-470B). geometry_wkt holds polygon outlines. |
-| strat_units.csv | 57 | Formations, members, groups and series of Saudi Arabia (PP 560-D; Qalibah, Qusaiba and Unayzah from Bulletin 2202-H) and Yemen (PP 560-B, PP 560-C, Bulletin 2202-G, Fact Sheet 2025-3047) with age as stated, derived ICS period(s), lithology_id and strat_site_unit_id (the unit ID on the stratigraphic columns site). |
-| regional_stratigraphy.csv | 43 | Each region's units in order: region_id + unit_id + position (1 = oldest). |
+| strat_units.csv | 76 | Formations, members, groups and series of each country, from the sources in references.csv with age as stated, derived ICS period(s), lithology_id and strat_site_unit_id (the unit ID on the stratigraphic columns site). |
+| regional_stratigraphy.csv | 55 | Each region's units in order: region_id + unit_id + position (1 = oldest). |
 | correlation.csv | 8 | Units that a source calls equivalent to a unit in strat_units; equivalent_unit_id is filled when the equivalent is also in strat_units. |
 | terranes.csv | 9 | Arabian Shield terranes, provinces, island arcs and gneiss domains with ages as stated. |
-| structures.csv | 10 | Sutures, fault zones and fault systems. |
-| igneous_metamorphic.csv | 20 | Ophiolites, harrats (Cenozoic volcanic fields) and volcanic map units. |
-| geochronology.csv | 23 | Dated samples, units and events. Samples with source coordinates carry UTM as printed plus converted latitude/longitude. linked_feature_id points to terranes, structures or igneous_metamorphic. |
-| basins_petroleum.csv | 73 | USGS geologic provinces (province_code) and oil and gas fields. |
-| minerals.csv | 24 | Mines and deposits with commodity, operator and administrative region. |
+| structures.csv | 13 | Sutures, fault zones and fault systems. |
+| igneous_metamorphic.csv | 21 | Ophiolites, harrats (Cenozoic volcanic fields) and volcanic map units. |
+| geochronology.csv | 25 | Dated samples, units and events. Samples with source coordinates carry UTM as printed plus converted latitude/longitude. linked_feature_id points to terranes, structures or igneous_metamorphic. |
+| basins_petroleum.csv | 100 | USGS geologic provinces (province_code) and oil and gas fields. |
+| minerals.csv | 66 | Mines and deposits with commodity, operator and administrative region. |
 | groundwater.csv | 0 | Aquifers (empty in the pilot). |
 | geohazards.csv | 2 | Volcanic eruptions and unrest, and later other hazards. |
 | geosites.csv | 0 | Geosites (empty in the pilot). |
-| petroleum_systems.csv | 4 | USGS total petroleum systems: code, source rock, reservoir, seal, trap type, generation timing and charged fields, with links to strat_units, basins_petroleum (province and fields). |
-| name_variants.csv | 9 | Other spellings of a record's name found in the sources. |
-| change_log.csv | 63 | One row per change to the tables. |
+| petroleum_systems.csv | 7 | USGS total petroleum systems: code, source rock, reservoir, seal, trap type, generation timing and charged fields, with links to strat_units, basins_petroleum (province and fields). |
+| name_variants.csv | 11 | Other spellings of a record's name found in the sources. |
+| change_log.csv | 82 | One row per change to the tables. |
 
 ## How tables link
 
@@ -68,7 +68,7 @@ Each source was read online, then read a second time against each value entered.
 
 ## Reviews
 
-- review/review_saudi_arabia.md and review/review_yemen.md: review of each country's records, with each fix.
+- review/review_<country>.md: review of each country's records, with each fix.
 
 ## Other files
 

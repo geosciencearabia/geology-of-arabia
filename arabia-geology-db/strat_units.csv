@@ -56,3 +56,22 @@ SU054,Naifa Formation,not known,formation,,,Early Cretaceous; Berriasian,ICS_CRE
 SU055,Harshiyat Formation,not known,formation,,,Albian-Aptian,ICS_CRET,YEM,not known,REF015,p. 21,draft,high,yes,2026-12-22,ics_period derived from age as stated. Lithology not stated.
 SU056,Saar Formation,not known,formation,,,Berriasian,ICS_CRET,YEM,not known,REF015,p. 21,draft,high,yes,2026-12-22,ics_period derived from age as stated. Lithology not stated.
 SU057,Mukalla Formation,not known,formation,,,not known,,YEM,not known,REF016,full text (page not given),draft,high,yes,2026-12-22,Shales with mixed Type III and II organic matter; coal beds may be an important source of gas.
+SU058,Huqf Supergroup,not known,supergroup,,,Infracambrian,,OMN,not known,REF018,"p. 6, 8",draft,high,yes,2026-12-22,
+SU059,Shuram Formation,not known,formation,SU058,,not known,,OMN,not known,REF018,p. 11,draft,high,yes,2026-12-22,Primary source of Huqf oils.
+SU060,Buah Formation,not known,formation,,,Precambrian,,OMN,not known,REF018,p. 10,draft,high,yes,2026-12-22,Precambrian carbonates.
+SU061,Ara Formation,not known,formation,,LIT014,Cambrian,ICS_CAMB,OMN,not known,REF018,p. 6,draft,high,yes,2026-12-22,ics_period derived from age as stated. Salt up to 1000 m.
+SU062,Haima Supergroup,not known,supergroup,,,Middle Cambrian to Lower Ordovician (p. 4); Lower Cambrian to Lower Ordovician (p. 10),ICS_CAMB;ICS_ORDO,OMN,not known,REF018,"p. 4, 10",draft,medium,yes,2026-12-22,ics_period derived from age as stated. The source gives two ages.
+SU063,Miqrat Formation,not known,formation,SU062,,Lower Cambrian to Lower Ordovician,ICS_CAMB;ICS_ORDO,OMN,not known,REF018,p. 15,draft,high,yes,2026-12-22,ics_period derived from age as stated.
+SU064,Barik Sandstone Member,not known,member,SU062,LIT001,Upper Cambrian-Lower Ordovician,ICS_CAMB;ICS_ORDO,OMN,not known,REF018,"fig. 16 caption, p. 23",draft,high,yes,2026-12-22,ics_period derived from age as stated.
+SU065,Sahmah Formation,not known,formation,,,Lower Silurian,ICS_SILU,OMN,not known,REF018,p. 8,draft,high,yes,2026-12-22,ics_period derived from age as stated.
+SU066,Haushi Group,not known,group,,,Middle Carboniferous to Lower Permian,ICS_CARB;ICS_PERM,OMN,not known,REF018,p. 4,draft,high,yes,2026-12-22,ics_period derived from age as stated.
+SU067,Al Khlata Formation,not known,formation,SU066,,not known,,OMN,not known,REF018,p. 10,draft,high,yes,2026-12-22,Reservoir.
+SU068,Gharif Formation,not known,formation,SU066,,not known,,OMN,not known,REF018,p. 10,draft,high,yes,2026-12-22,Reservoir.
+SU069,Sahtan,not known,not known,,,Jurassic,ICS_JURA,OMN,not known,REF018,p. 7,draft,high,yes,2026-12-22,ics_period derived from age as stated. Rank not stated in the text read.
+SU070,Diyab,not known,not known,,,Upper Jurassic,ICS_JURA,OMN,not known,REF018,p. 8,draft,high,yes,2026-12-22,ics_period derived from age as stated. Rank not stated in the text read.
+SU071,Shuaiba Formation,not known,formation,,,"Lower Cretaceous, Early Aptian",ICS_CRET,OMN,not known,REF018,p. 15,draft,high,yes,2026-12-22,ics_period derived from age as stated.
+SU072,Nahr Umr Formation,not known,formation,,,not known,,OMN,not known,REF018,p. 15,draft,high,yes,2026-12-22,Seal of the Shuaiba reservoir.
+SU073,Natih Formation,not known,formation,,,latest Albian to Early Turonian,ICS_CRET,OMN,not known,REF018,p. 7,draft,high,yes,2026-12-22,ics_period derived from age as stated.
+SU074,Fiqa Formation,not known,formation,,,Santonian-Campanian,ICS_CRET,OMN,not known,REF018,p. 7-8,draft,high,yes,2026-12-22,ics_period derived from age as stated. Major regional seal of the Natih system (p. 17).
+SU075,Hawasina,not known,not known,,,Jurassic to mid-Cretaceous,ICS_JURA;ICS_CRET,OMN,not known,REF020,p. 14,draft,high,yes,2026-12-22,ics_period derived from age as stated. Allochthonous unit; with the Semail ophiolite rests above the Arabian Shelf carbonates (p. 9).
+SU076,Arabian Shelf carbonates,not known,informal unit,,,Permian to Cretaceous,ICS_PERM;ICS_TRIA;ICS_JURA;ICS_CRET,OMN,not known,REF020,p. 10,draft,high,yes,2026-12-22,ics_period derived from age as stated. Autochthonous carbonates.
