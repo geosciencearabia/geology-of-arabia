@@ -168,3 +168,14 @@ CL166,2026-12-22,petroleum_systems,new rows,added (Iran),1,Claude,"Iran records,
 CL167,2026-12-22,petroleum_systems,PS011,fixed,1,Claude,"reservoir and seal now say that the Asmari reservoirs and Gachsaran seal are stated for the Zagros Central Fold Belt AU only; trap adds the Late Cretaceous Neo-Tethys closure and limits Hormuz salt structures to the Fars AU (REF038, Zagros Central and Fars AU models)"
 CL168,2026-12-22,strat_units,SU143,fixed,1,Claude,note limits the seal role to the Zagros Central Fold Belt AU (REF038)
 CL169,2026-12-22,references,REF039,removed,1,Claude,OFR 97-470-G read but no record cites it: it names no fields in text and does not assign fields to provinces
+CL170,2026-12-22,references,new rows,added (Turkey),1,Claude,"Turkey records, draft"
+CL171,2026-12-22,regions,new rows,added (Turkey),1,Claude,"Turkey records, draft"
+CL172,2026-12-22,strat_units,new rows,added (Turkey),7,Claude,"Turkey records, draft"
+CL173,2026-12-22,regional_stratigraphy,new rows,added (Turkey),6,Claude,"Turkey records, draft"
+CL174,2026-12-22,structures,new rows,added (Turkey),2,Claude,"Turkey records, draft"
+CL175,2026-12-22,basins_petroleum,new rows,added (Turkey),1,Claude,"Turkey records, draft"
+CL176,2026-12-22,name_variants,new rows,added (Turkey),1,Claude,"Turkey records, draft"
+CL177,2026-12-22,structures,STR033,fixed,1,Claude,page corrected from p. 48 to p. 47 for 'a part of the Zagros fold thrust' (REF040)
+CL178,2026-12-22,strat_units,SU147,fixed,1,Claude,"page of the contacts with the Derdere, Karaboğaz and Sayındere corrected from p. 50 to p. 49; members stay on p. 50 (REF040)"
+CL179,2026-12-22,strat_units,SU144;SU147,fixed,1,Claude,"lithology limestone removed: REF040 p. 46 and 49 say carbonate, not limestone"
+CL180,2026-12-22,petroleum_systems,PS011,fixed,1,Claude,"Derdere and Karabogaz Formations, possible sources in the South Turkey AU (REF038), linked as source units SU146 and SU148; Karabogaz added as a name variant of Karaboğaz"
