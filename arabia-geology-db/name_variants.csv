@@ -3,3 +3,8 @@ NV001,Bulghah Mine,Bulghur,minerals,MIN010,REF010,Table 2 p. 59.9 vs narrative p
 NV002,Ghawar oilfield,Gawar Field,basins_petroleum,FLD004,REF010,Table 2 p. 59.11 (natural gas entry),draft,high,yes,2026-12-22,
 NV003,Abu Sa'afah oilfield,Abu Sa'fah,basins_petroleum,FLD002,REF012,"p. 21, 23",draft,high,yes,2026-12-22,
 NV004,Tuwaiq Mountain Limestone,Tuwaiq Mountain Formation,strat_units,SU011,REF012,p. 14,draft,high,yes,2026-12-22,
+NV005,Sunah field,Suna,basins_petroleum,FLD019,REF015,p. 19,draft,high,yes,2026-12-22,
+NV006,Hemiar field,Heimar,basins_petroleum,FLD020,REF015,p. 19,draft,high,yes,2026-12-22,
+NV007,Camaal field,Qamaal,basins_petroleum,FLD021,REF015,"fig. 11, p. 16",draft,high,yes,2026-12-22,
+NV008,Naifa Formation,Nayfa Formation,strat_units,SU054,REF015,p. 21,draft,high,yes,2026-12-22,
+NV009,Amran Group,Amran Formation,strat_units,SU045,REF015,p. 19,draft,high,yes,2026-12-22,

@@ -15,3 +15,11 @@ MIN013,Al Jalamid Mine,not known,COM04,phosphate rock,Ma'aden Phosphate Co. (MPC
 MIN014,Al Khabra Mine,not known,COM04,phosphate rock,Ma'aden Wa'ad Al-Shamal Phosphate Mining Co. (MWSPC),Northern Borders Region,SAU,,,REF010,"Table 2, p. 59.12",draft,medium,yes,2026-12-22,No coordinates in the source. Narrative uses 'Phosphate Co.' for MWSPC; the source is inconsistent.
 MIN015,Al Ghazalah Mine,not known,COM05,magnesite (crude ore),Ma'aden Industrial Minerals Co. (MIMC),Madinah Region,SAU,,,REF010,"Table 2, p. 59.10",draft,high,yes,2026-12-22,No coordinates in the source. 
 MIN016,Umm Wu'al deposit,not known,COM04,phosphate rock,not known,not known,SAU,,,REF010,p. 59.4 (narrative),draft,medium,yes,2026-12-22,No coordinates in the source. Named as a deposit only; not in Table 2.
+MIN017,Safir,not known,COM08,"salt (with a salt dome, fig. 6)",not known,not known,YEM,,,REF013,p. B12,draft,high,yes,2026-12-22,No coordinates in the source. Occurrence; not stated as a mine.
+MIN018,Safir,not known,COM09,gypsum,not known,not known,YEM,,,REF013,p. B12,draft,high,yes,2026-12-22,No coordinates in the source. Occurrence.
+MIN019,"Al Harf, southwest of Sa'dah",not known,COM09,gypsum lenses,not known,not known,YEM,,,REF013,p. B11,draft,high,yes,2026-12-22,No coordinates in the source. Occurrence.
+MIN020,"near Majd, about 30 km northwest of Sa'dah",not known,COM10,hematite,not known,not known,YEM,,,REF013,p. B21,draft,high,yes,2026-12-22,No coordinates in the source. Occurrence.
+MIN021,"Wadi Akwam basin, northeast of Sa'dah",not known,COM11,ilmenite,not known,not known,YEM,,,REF013,p. B21,draft,high,yes,2026-12-22,No coordinates in the source. Occurrence.
+MIN022,five salt mines near Salif,not known,COM08,"salt, crude (rock)",not known,not known,YEM,,,REF017,"Table 2, p. 67.5",draft,high,yes,2026-12-22,No coordinates in the source. 
+MIN023,Al-Ma'abir quarries,not known,COM12,limestone,Naine Minerals and Resources Pte. Ltd.,Hadramawt Governorate,YEM,,,REF017,"Table 2, p. 67.5",draft,high,yes,2026-12-22,No coordinates in the source. 
+MIN024,Yathmoon quarries,not known,COM12,limestone,Naine Minerals and Resources Pte. Ltd.,Hadramawt Governorate,YEM,,,REF017,"Table 2, p. 67.5",draft,high,yes,2026-12-22,No coordinates in the source. 

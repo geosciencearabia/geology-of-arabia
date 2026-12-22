@@ -2,3 +2,5 @@ region_id,name_en,name_ar,region_type,country_code,geometry_wkt,ref_id,ref_locat
 REG001,"Saudi Arabia, sedimentary rocks (as described in PP 560-D)",not known,country succession,SAU,,REF004,contents,draft,high,yes,2026-12-22,"Regional splits (central, northern and so on) not yet sourced."
 REG002,Arabian Shield,not known,geologic province (code 2101),not known,,REF003,province list,draft,high,yes,2026-12-22,Outline not added: digital map download blocked in this workspace. Countries not stated in the source.
 REG003,northern Harrat Rahat,not known,volcanic field (study area),SAU,,REF008,p. 1,draft,high,yes,2026-12-22,
+REG004,Yemen Arab Republic (as described in PP 560-B),not known,country succession,YEM,,REF013,p. B5-B16,draft,high,yes,2026-12-22,
+REG005,Aden Protectorate (as described in PP 560-C),not known,country succession,YEM,,REF014,contents; Table 1,draft,high,yes,2026-12-22,

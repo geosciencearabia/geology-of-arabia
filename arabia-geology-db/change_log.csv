@@ -42,3 +42,23 @@ CL040,2026-12-22,lu_unit_ranks,RNK01-RNK06,fixed,1,Claude,blank ref_location set
 CL041,2026-12-22,references,"REF002,REF011",fixed,1,Claude,"blank year, url, licence, access set to not known or not applicable"
 CL042,2026-12-22,terranes,TER001,fixed,1,Claude,"age now gives both values in REF005: >950 to 690 Ma (p. 1) and 950+ to 680 Ma (p. 38, 40); confidence medium"
 CL043,2026-12-22,igneous_metamorphic,IGN001,fixed,1,Claude,description marked as the authors' interpretation (REF006 abstract)
+CL044,2026-12-22,references,new rows,added (Yemen),5,Claude,"Yemen records, draft"
+CL045,2026-12-22,lu_unit_ranks,new rows,added (Yemen),3,Claude,"Yemen records, draft"
+CL046,2026-12-22,lu_lithology,new rows,added (Yemen),1,Claude,"Yemen records, draft"
+CL047,2026-12-22,lu_commodities,new rows,added (Yemen),5,Claude,"Yemen records, draft"
+CL048,2026-12-22,regions,new rows,added (Yemen),2,Claude,"Yemen records, draft"
+CL049,2026-12-22,strat_units,new rows,added (Yemen),26,Claude,"Yemen records, draft"
+CL050,2026-12-22,regional_stratigraphy,new rows,added (Yemen),15,Claude,"Yemen records, draft"
+CL051,2026-12-22,correlation,new rows,added (Yemen),4,Claude,"Yemen records, draft"
+CL052,2026-12-22,igneous_metamorphic,new rows,added (Yemen),3,Claude,"Yemen records, draft"
+CL053,2026-12-22,structures,new rows,added (Yemen),5,Claude,"Yemen records, draft"
+CL054,2026-12-22,minerals,new rows,added (Yemen),8,Claude,"Yemen records, draft"
+CL055,2026-12-22,basins_petroleum,new rows,added (Yemen),15,Claude,"Yemen records, draft"
+CL056,2026-12-22,petroleum_systems,new rows,added (Yemen),2,Claude,"Yemen records, draft"
+CL057,2026-12-22,name_variants,new rows,added (Yemen),5,Claude,"Yemen records, draft"
+CL058,2026-12-22,basins_petroleum,BAS004;BAS006;BAS009,fixed,3,Claude,country_code set to YEM from REF015 p. 2
+CL059,2026-12-22,basins_petroleum,FLD021,fixed,1,Claude,"Qamaal spelling located in the fig. 11 diagram labels, not the caption (REF015 p. 16)"
+CL060,2026-12-22,strat_units,SU035,fixed,1,Claude,"Tawilah Group: lava flows on p. B13 (REF013); REF015 pages for Late Cretaceous (p. 18), post-rift (p. 21), non-petroleum-bearing (p. 15)"
+CL061,2026-12-22,strat_units,SU047,fixed,1,Claude,Meem Member is also a reservoir in the western basin (REF015 p. 15)
+CL062,2026-12-22,basins_petroleum,FLD016,fixed,1,Claude,"Alif: first petroleum discovery in 1984, located on p. 2 (REF015)"
+CL063,2026-12-22,review check,minerals,fixed,1,Claude,"duplicate-name check now uses site and commodity, since Safir holds salt (MIN017) and gypsum (MIN018) in REF013 p. B12"

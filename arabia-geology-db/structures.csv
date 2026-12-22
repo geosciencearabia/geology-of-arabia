@@ -4,3 +4,8 @@ STR002,Najd fault system,not known,left-lateral wrench-fault system,SAU,one of t
 STR003,Al Amar fault zone,not known,fault zone,SAU,separates Ar Rayn terrane (east) from Ad Dawadimi terrane (west),,REF007,abstract,draft,high,yes,2026-12-22,Authors suggest it is not an ophiolitic suture zone but originated as a major intra-arc fault (their inference).
 STR004,Yanbu suture,not known,suture (ophiolite belt),SAU,ophiolite model ages 740-780 Ma,,REF006,abstract,draft,high,yes,2026-12-22,Ophiolites occur in linear belts as much as 900 km long.
 STR005,Bir Umq-Port Sudan suture,not known,suture (ophiolite belt),SAU,"gabbro zircons 820-870 Ma, older zircons >=1,250 Ma",,REF006,abstract,draft,high,yes,2026-12-22,"Source places it in the west-central Shield; the name refers to Port Sudan, outside Saudi Arabia."
+STR006,Red Sea graben,not known,graben,not known,named,,REF013,"p. B2, B19",draft,high,yes,2026-12-22,
+STR007,'Amran graben,not known,graben,YEM,shown in figure 14,,REF013,p. B19,draft,high,yes,2026-12-22,
+STR008,Sa'dah graben,not known,graben,YEM,named,,REF013,p. B6,draft,high,yes,2026-12-22,
+STR009,Al Jawf depression,not known,graben,YEM,described as a graben,,REF013,p. B19,draft,high,yes,2026-12-22,
+STR010,Kawkaban fault,not known,fault,YEM,named,,REF013,p. B21,draft,high,yes,2026-12-22,

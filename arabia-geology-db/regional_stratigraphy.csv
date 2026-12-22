@@ -27,3 +27,18 @@ RS025,REG001,SU025,25,REF004,contents,draft,high,yes,2026-12-22,Order oldest (1)
 RS026,REG001,SU026,25,REF004,contents,draft,high,yes,2026-12-22,Order oldest (1) to youngest. Position 25 is one contents entry for four formations.
 RS027,REG001,SU027,25,REF004,contents,draft,high,yes,2026-12-22,Order oldest (1) to youngest. Position 25 is one contents entry for four formations.
 RS028,REG001,SU028,25,REF004,contents,draft,high,yes,2026-12-22,Order oldest (1) to youngest. Position 25 is one contents entry for four formations.
+RS029,REG004,SU032,1,REF013,p. B5,draft,high,yes,2026-12-22,"Order oldest (1) to youngest, from the ages the source states."
+RS030,REG004,SU004,2,REF013,p. B6,draft,high,yes,2026-12-22,"Order oldest (1) to youngest, from the ages the source states. Wajid Sandstone mapped as Permian or older near the Saudi frontier."
+RS031,REG004,SU033,3,REF013,p. B6,draft,high,yes,2026-12-22,"Order oldest (1) to youngest, from the ages the source states."
+RS032,REG004,SU034,4,REF013,p. B8,draft,high,yes,2026-12-22,"Order oldest (1) to youngest, from the ages the source states."
+RS033,REG004,SU035,5,REF013,p. B12,draft,high,yes,2026-12-22,"Order oldest (1) to youngest, from the ages the source states."
+RS034,REG004,SU036,6,REF013,p. B13,draft,high,yes,2026-12-22,"Order oldest (1) to youngest, from the ages the source states."
+RS035,REG004,SU037,7,REF013,p. B15,draft,high,yes,2026-12-22,"Order oldest (1) to youngest, from the ages the source states. Trap Series spans Upper Cretaceous and Tertiary and overlaps the Medj-zir Series in age."
+RS036,REG004,SU038,7,REF013,p. B15,draft,high,yes,2026-12-22,"Order oldest (1) to youngest, from the ages the source states. Interbedded with the Trap Series."
+RS037,REG005,SU039,1,REF014,p. C14,draft,high,yes,2026-12-22,"Order oldest (1) to youngest, from the ages the source states. Older gneiss and Aden Metamorphic Group are both Precambrian; their relative order not read."
+RS038,REG005,SU040,1,REF014,p. C14,draft,high,yes,2026-12-22,"Order oldest (1) to youngest, from the ages the source states. As above."
+RS039,REG005,SU041,2,REF014,p. C31,draft,high,yes,2026-12-22,"Order oldest (1) to youngest, from the ages the source states. Thought to be the uppermost basement rocks."
+RS040,REG005,SU042,3,REF014,Table 1,draft,high,yes,2026-12-22,"Order oldest (1) to youngest, from the ages the source states. Kohlan Formation and Amran Group share one Table 1 entry (Jurassic); order not read."
+RS041,REG005,SU045,3,REF014,p. C51; Table 1,draft,high,yes,2026-12-22,"Order oldest (1) to youngest, from the ages the source states. As above."
+RS042,REG005,SU043,4,REF014,abstract,draft,high,yes,2026-12-22,"Order oldest (1) to youngest, from the ages the source states."
+RS043,REG005,SU044,5,REF014,abstract,draft,high,yes,2026-12-22,"Order oldest (1) to youngest, from the ages the source states."

@@ -1,5 +1,9 @@
-corr_id,unit_id,equivalent_unit_name,equivalent_country_code,relation,ref_id,ref_location,record_status,confidence,checked_against_source,checked_on,notes
-COR001,SU001,Siq Sandstone,not known,equivalent,REF004,p. D20 (contents),draft,high,yes,2026-12-22,Country of the equivalent unit not stated in the text read.
-COR002,SU001,Quweira Sandstone,not known,equivalent,REF004,p. D20 (contents),draft,high,yes,2026-12-22,Country of the equivalent unit not stated in the text read.
-COR003,SU001,Umm Sahm Sandstone,not known,equivalent,REF004,p. D20 (contents),draft,high,yes,2026-12-22,Country of the equivalent unit not stated in the text read.
-COR004,SU001,Ram Sandstone,not known,equivalent,REF004,p. D20 (contents),draft,high,yes,2026-12-22,Country of the equivalent unit not stated in the text read.
+corr_id,unit_id,equivalent_unit_name,equivalent_unit_id,equivalent_country_code,relation,ref_id,ref_location,record_status,confidence,checked_against_source,checked_on,notes
+COR001,SU001,Siq Sandstone,,not known,equivalent,REF004,p. D20 (contents),draft,high,yes,2026-12-22,Country of the equivalent unit not stated in the text read.
+COR002,SU001,Quweira Sandstone,,not known,equivalent,REF004,p. D20 (contents),draft,high,yes,2026-12-22,Country of the equivalent unit not stated in the text read.
+COR003,SU001,Umm Sahm Sandstone,,not known,equivalent,REF004,p. D20 (contents),draft,high,yes,2026-12-22,Country of the equivalent unit not stated in the text read.
+COR004,SU001,Ram Sandstone,,not known,equivalent,REF004,p. D20 (contents),draft,high,yes,2026-12-22,Country of the equivalent unit not stated in the text read.
+COR005,SU032,oldest formations grouped in the Hali Schist,,SAU,equivalent (tentative: 'would be'),REF013,p. B6,draft,high,yes,2026-12-22,
+COR006,SU040,main part of the Medina Series,,SAU,tentatively correlated,REF014,abstract,draft,high,yes,2026-12-22,
+COR007,SU041,Fatima Series,,SAU,correlated,REF014,abstract,draft,high,yes,2026-12-22,
+COR008,SU030,Qusaiba strata in the Qinab-1 well,,YEM,may occur in Yemen,REF015,p. 21,draft,high,yes,2026-12-22,The source hedges with 'may'.
