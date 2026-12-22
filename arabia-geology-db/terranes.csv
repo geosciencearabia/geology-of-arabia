@@ -1,0 +1,10 @@
+terrane_id,name_en,name_ar,terrane_type,country_code,age_as_stated,geometry_wkt,ref_id,ref_location,record_status,confidence,checked_against_source,checked_on,notes
+TER001,Hijaz-Asir province,not known,province (western plate),SAU,"island-arc assemblage formed >950 to 690 Ma (p. 1); 950+ to 680 Ma (p. 38, 40)",,REF005,"p. 1, 38, 40",draft,medium,yes,2026-12-22,Stoeser and others (1985) call these provinces. The abstract and body give different end dates.
+TER002,Afif province,not known,province (eastern plate),SAU,bulk of rocks formed 730 to 660 Ma,,REF005,p. 42,draft,high,yes,2026-12-22,
+TER003,Ar Rayn province,not known,province,SAU,abundant 660- to 635-Ma intermediate felsic and plutonic rocks,,REF005,p. 44,draft,high,yes,2026-12-22,Same name as Ar Rayn terrane (TER008); equivalence not checked.
+TER004,Hulayfah island arc,not known,island arc,SAU,approximately 785 to 680 Ma,,REF005,p. 24,draft,medium,yes,2026-12-22,p. 26 gives 785 to 720 Ma for arc formation; the source gives two ranges.
+TER005,Khamis Mushayt gneiss domain,not known,gneiss domain,SAU,"see geochronology GEO001, GEO002",,REF005,p. 33,draft,high,yes,2026-12-22,
+TER006,Malahah domain,not known,gneiss domain,SAU,see geochronology GEO003,,REF005,p. 33,draft,high,yes,2026-12-22,
+TER007,Al Qa'ah gneiss domain,not known,gneiss domain,SAU,older than 635±15 Ma (cut by Tindahah monzogranite),,REF005,p. 33,draft,medium,yes,2026-12-22,"Source: no geochronologic data for the Al Qa'ah gneiss; age bound is from cross-cutting. Text calls 635±15 a model-1 age, Table 2 lists it under model 3."
+TER008,Ar Rayn terrane,not known,terrane,SAU,Al Amar group >689 Ma to ~625 Ma; alkali granite 607-583 Ma,,REF007,abstract,draft,high,yes,2026-12-22,Bounded on the west by the Ad Dawadimi terrane across the Al Amar fault zone.
+TER009,Ad Dawadimi terrane,not known,terrane,SAU,not known,,REF007,abstract,draft,high,yes,2026-12-22,Named as the western neighbour of the Ar Rayn terrane.

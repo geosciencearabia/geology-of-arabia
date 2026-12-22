@@ -1,0 +1,4 @@
+region_id,name_en,name_ar,region_type,country_code,geometry_wkt,ref_id,ref_location,record_status,confidence,checked_against_source,checked_on,notes
+REG001,"Saudi Arabia, sedimentary rocks (as described in PP 560-D)",not known,country succession,SAU,,REF004,contents,draft,high,yes,2026-12-22,"Regional splits (central, northern and so on) not yet sourced."
+REG002,Arabian Shield,not known,geologic province (code 2101),not known,,REF003,province list,draft,high,yes,2026-12-22,Outline not added: digital map download blocked in this workspace. Countries not stated in the source.
+REG003,northern Harrat Rahat,not known,volcanic field (study area),SAU,,REF008,p. 1,draft,high,yes,2026-12-22,

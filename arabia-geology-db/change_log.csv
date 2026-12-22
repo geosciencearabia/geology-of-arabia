@@ -1,0 +1,44 @@
+change_id,date,table_name,record_id,action,record_count,by,notes
+CL001,2026-12-22,lu_countries,all,created,13,Claude,"Pilot build, draft records"
+CL002,2026-12-22,lu_ics_timescale,all,created,43,Claude,"Pilot build, draft records"
+CL003,2026-12-22,lu_lithology,all,created,13,Claude,"Pilot build, draft records"
+CL004,2026-12-22,lu_unit_ranks,all,created,6,Claude,"Pilot build, draft records"
+CL005,2026-12-22,lu_commodities,all,created,7,Claude,"Pilot build, draft records"
+CL006,2026-12-22,references,all,created,11,Claude,"Pilot build, draft records"
+CL007,2026-12-22,regions,all,created,3,Claude,"Pilot build, draft records"
+CL008,2026-12-22,map_units,all,created,33,Claude,"Pilot build, draft records"
+CL009,2026-12-22,strat_units,all,created,31,Claude,"Pilot build, draft records"
+CL010,2026-12-22,regional_stratigraphy,all,created,28,Claude,"Pilot build, draft records"
+CL011,2026-12-22,correlation,all,created,4,Claude,"Pilot build, draft records"
+CL012,2026-12-22,terranes,all,created,9,Claude,"Pilot build, draft records"
+CL013,2026-12-22,structures,all,created,5,Claude,"Pilot build, draft records"
+CL014,2026-12-22,igneous_metamorphic,all,created,17,Claude,"Pilot build, draft records"
+CL015,2026-12-22,geochronology,all,created,23,Claude,"Pilot build, draft records"
+CL016,2026-12-22,basins_petroleum,all,created,58,Claude,"Pilot build, draft records"
+CL017,2026-12-22,minerals,all,created,16,Claude,"Pilot build, draft records"
+CL018,2026-12-22,groundwater,all,created,0,Claude,"Pilot build, draft records"
+CL019,2026-12-22,geohazards,all,created,2,Claude,"Pilot build, draft records"
+CL020,2026-12-22,geosites,all,created,0,Claude,"Pilot build, draft records"
+CL021,2026-12-22,name_variants,all,created,2,Claude,"Pilot build, draft records"
+CL022,2026-12-22,petroleum_systems,all,created,2,Claude,"Petroleum systems added, draft records"
+CL023,2026-12-22,references,new rows,added,1,Claude,REF012 added
+CL024,2026-12-22,name_variants,new rows,added,2,Claude,Spellings from REF012
+CL025,2026-12-22,minerals,MIN002,fixed,1,Claude,"operator added: Ma'aden Industrial Minerals Co. (MIMC), REF010 Table 2 p. 59.8 (printed Ma'dden)"
+CL026,2026-12-22,minerals,MIN015,fixed,1,Claude,"operator added: Ma'aden Industrial Minerals Co. (MIMC), REF010 Table 2 p. 59.10"
+CL027,2026-12-22,petroleum_systems,PS002,fixed,1,Claude,trap_type now from REF012 abstract p. 3 (said of both systems) plus assessment unit names p. 4
+CL028,2026-12-22,strat_units,SU029,added,1,Claude,"Qalibah Formation, Early Silurian, REF012 p. 11"
+CL029,2026-12-22,strat_units,SU030,added,1,Claude,"Qusaiba Member of the Qalibah Formation, Lower Silurian, shale, REF012 p. 11, 16"
+CL030,2026-12-22,strat_units,SU031,added,1,Claude,"Unayzah Formation, two ages in source, REF012 p. 12, 19, 20"
+CL031,2026-12-22,strat_units,all,fixed,1,Claude,parent_unit_id column added (Qusaiba Member -> Qalibah Formation); strat_site_unit_id set to not known
+CL032,2026-12-22,petroleum_systems,PS001,fixed,1,Claude,"source_unit_ids -> SU030; reservoir_unit_ids add SU031 (REF012 p. 16, 19)"
+CL033,2026-12-22,igneous_metamorphic,IGN010-IGN014,fixed,1,Claude,"ref_location set to printed pages in REF009: bla p. 2, trg p. 22, bdu p. 6, bms and han3 fig. 7 legend p. 22"
+CL034,2026-12-22,map_units,all,fixed,1,Claude,"map_scale: northern areas from 1:5,000,000 UNESCO map, REF003 text"
+CL035,2026-12-22,references,REF003,fixed,1,Claude,notes: compilation sources and scales from REF003 text
+CL036,2026-12-22,basins_petroleum,BAS001-BAS043,fixed,1,Claude,blank country_code set to not known (REF003 gives no countries per province)
+CL037,2026-12-22,regions,REG002,fixed,1,Claude,blank country_code set to not known
+CL038,2026-12-22,correlation,COR001-COR004,fixed,1,Claude,blank equivalent_country_code set to not known
+CL039,2026-12-22,geochronology,"GEO006,GEO007,GEO010,GEO011,GEO012",fixed,1,Claude,"blank rock_type and uncertainty_basis set to not applicable, not known or not stated"
+CL040,2026-12-22,lu_unit_ranks,RNK01-RNK06,fixed,1,Claude,blank ref_location set to not applicable
+CL041,2026-12-22,references,"REF002,REF011",fixed,1,Claude,"blank year, url, licence, access set to not known or not applicable"
+CL042,2026-12-22,terranes,TER001,fixed,1,Claude,"age now gives both values in REF005: >950 to 690 Ma (p. 1) and 950+ to 680 Ma (p. 38, 40); confidence medium"
+CL043,2026-12-22,igneous_metamorphic,IGN001,fixed,1,Claude,description marked as the authors' interpretation (REF006 abstract)

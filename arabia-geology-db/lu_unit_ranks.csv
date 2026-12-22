@@ -1,0 +1,7 @@
+rank_id,rank_en,rank_ar,rank_order,ref_id,ref_location,record_status,confidence,checked_against_source,checked_on,notes
+RNK01,supergroup,not known,1,,not applicable,draft,vocabulary,not applicable,2026-12-22,Controlled vocabulary for unit_rank; not taken from a source
+RNK02,group,not known,2,,not applicable,draft,vocabulary,not applicable,2026-12-22,Controlled vocabulary for unit_rank; not taken from a source
+RNK03,subgroup,not known,3,,not applicable,draft,vocabulary,not applicable,2026-12-22,Controlled vocabulary for unit_rank; not taken from a source
+RNK04,formation,not known,4,,not applicable,draft,vocabulary,not applicable,2026-12-22,Controlled vocabulary for unit_rank; not taken from a source
+RNK05,member,not known,5,,not applicable,draft,vocabulary,not applicable,2026-12-22,Controlled vocabulary for unit_rank; not taken from a source
+RNK06,bed,not known,6,,not applicable,draft,vocabulary,not applicable,2026-12-22,Controlled vocabulary for unit_rank; not taken from a source

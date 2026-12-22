@@ -1,0 +1,29 @@
+rs_id,region_id,unit_id,position_oldest_first,ref_id,ref_location,record_status,confidence,checked_against_source,checked_on,notes
+RS001,REG001,SU001,1,REF004,contents,draft,high,yes,2026-12-22,Order oldest (1) to youngest.
+RS002,REG001,SU002,2,REF004,contents,draft,high,yes,2026-12-22,Order oldest (1) to youngest.
+RS003,REG001,SU003,3,REF004,contents,draft,high,yes,2026-12-22,Order oldest (1) to youngest.
+RS004,REG001,SU004,4,REF004,contents,draft,high,yes,2026-12-22,Order oldest (1) to youngest.
+RS005,REG001,SU005,5,REF004,contents,draft,high,yes,2026-12-22,Order oldest (1) to youngest.
+RS006,REG001,SU006,6,REF004,contents,draft,high,yes,2026-12-22,Order oldest (1) to youngest.
+RS007,REG001,SU007,7,REF004,contents,draft,high,yes,2026-12-22,Order oldest (1) to youngest.
+RS008,REG001,SU008,8,REF004,contents,draft,high,yes,2026-12-22,Order oldest (1) to youngest.
+RS009,REG001,SU009,9,REF004,contents,draft,high,yes,2026-12-22,Order oldest (1) to youngest.
+RS010,REG001,SU010,10,REF004,contents,draft,high,yes,2026-12-22,Order oldest (1) to youngest.
+RS011,REG001,SU011,11,REF004,contents,draft,high,yes,2026-12-22,Order oldest (1) to youngest.
+RS012,REG001,SU012,12,REF004,contents,draft,high,yes,2026-12-22,Order oldest (1) to youngest.
+RS013,REG001,SU013,13,REF004,contents,draft,high,yes,2026-12-22,Order oldest (1) to youngest.
+RS014,REG001,SU014,14,REF004,contents,draft,high,yes,2026-12-22,Order oldest (1) to youngest.
+RS015,REG001,SU015,15,REF004,contents,draft,high,yes,2026-12-22,Order oldest (1) to youngest.
+RS016,REG001,SU016,16,REF004,contents,draft,high,yes,2026-12-22,Order oldest (1) to youngest.
+RS017,REG001,SU017,17,REF004,contents,draft,high,yes,2026-12-22,Order oldest (1) to youngest.
+RS018,REG001,SU018,18,REF004,contents,draft,high,yes,2026-12-22,Order oldest (1) to youngest.
+RS019,REG001,SU019,19,REF004,contents,draft,high,yes,2026-12-22,Order oldest (1) to youngest.
+RS020,REG001,SU020,20,REF004,contents,draft,high,yes,2026-12-22,Order oldest (1) to youngest.
+RS021,REG001,SU021,21,REF004,contents,draft,high,yes,2026-12-22,Order oldest (1) to youngest.
+RS022,REG001,SU022,22,REF004,contents,draft,high,yes,2026-12-22,Order oldest (1) to youngest.
+RS023,REG001,SU023,23,REF004,contents,draft,high,yes,2026-12-22,Order oldest (1) to youngest.
+RS024,REG001,SU024,24,REF004,contents,draft,high,yes,2026-12-22,Order oldest (1) to youngest.
+RS025,REG001,SU025,25,REF004,contents,draft,high,yes,2026-12-22,Order oldest (1) to youngest. Position 25 is one contents entry for four formations.
+RS026,REG001,SU026,25,REF004,contents,draft,high,yes,2026-12-22,Order oldest (1) to youngest. Position 25 is one contents entry for four formations.
+RS027,REG001,SU027,25,REF004,contents,draft,high,yes,2026-12-22,Order oldest (1) to youngest. Position 25 is one contents entry for four formations.
+RS028,REG001,SU028,25,REF004,contents,draft,high,yes,2026-12-22,Order oldest (1) to youngest. Position 25 is one contents entry for four formations.

@@ -1,0 +1,14 @@
+lithology_id,term_en,term_ar,ref_id,ref_location,record_status,confidence,checked_against_source,checked_on,notes
+LIT001,sandstone,not known,REF004,term as used in source,draft,high,yes,2026-12-22,definition not recorded
+LIT002,shale,not known,REF004,term as used in source,draft,high,yes,2026-12-22,definition not recorded
+LIT003,limestone,not known,REF004,term as used in source,draft,high,yes,2026-12-22,definition not recorded
+LIT004,anhydrite,not known,REF004,term as used in source,draft,high,yes,2026-12-22,definition not recorded
+LIT005,quartz diorite,not known,REF005,term as used in source,draft,high,yes,2026-12-22,definition not recorded
+LIT006,leucogranodiorite,not known,REF005,term as used in source,draft,high,yes,2026-12-22,definition not recorded
+LIT007,gneiss,not known,REF005,term as used in source,draft,high,yes,2026-12-22,definition not recorded
+LIT008,plagiogranite,not known,REF006,term as used in source,draft,high,yes,2026-12-22,definition not recorded
+LIT009,gabbro,not known,REF006,term as used in source,draft,high,yes,2026-12-22,definition not recorded
+LIT010,alkali granite,not known,REF007,term as used in source,draft,high,yes,2026-12-22,definition not recorded
+LIT011,basalt,not known,REF009,term as used in source,draft,high,yes,2026-12-22,definition not recorded
+LIT012,trachyte,not known,REF009,term as used in source,draft,high,yes,2026-12-22,definition not recorded
+LIT013,hawaiite,not known,REF009,term as used in source,draft,high,yes,2026-12-22,definition not recorded

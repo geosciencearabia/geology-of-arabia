@@ -1,0 +1,18 @@
+feature_id,name_en,name_ar,feature_type,country_code,description,latitude,longitude,geometry_wkt,ref_id,ref_location,record_status,confidence,checked_against_source,checked_on,notes
+IGN001,Jabal al Wask complex,not known,ophiolite,SAU,interpreted by the authors as a fragment of back-arc oceanic lithosphere; Yanbu suture,,,,REF006,abstract,draft,high,yes,2026-12-22,
+IGN002,Bir Tuluhah complex,not known,ophiolite,SAU,plagiogranite dated by zircon U-Pb at approximately 830 Ma; northern Nabitah belt,,,,REF006,abstract,draft,high,yes,2026-12-22,
+IGN003,Thurwah ophiolite,not known,ophiolite,SAU,named in the feldspar lead-isotope summary,,,,REF006,abstract,draft,high,yes,2026-12-22,
+IGN004,Urd ophiolite,not known,ophiolite,SAU,named in the feldspar lead-isotope summary,,,,REF006,abstract,draft,high,yes,2026-12-22,
+IGN005,Harrat Rahat,not known,Cenozoic volcanic field (harrat),SAU,spans about 310 km from near Makkah al Mukarramah in the south; most recent eruption 1256 C.E.,,,,REF008,p. 1,draft,high,yes,2026-12-22,"Area of about 20,000 km2 is given only in the unnumbered Arabic summary, not the English text."
+IGN006,Harrat Kuramāʻ,not known,Cenozoic volcanic field (harrat),SAU,"adjacent, generally older than Harrat Rahat",,,,REF008,p. 3 (fig. 2 caption),draft,high,yes,2026-12-22,Figure 2 label prints Kuramā‘ with a different apostrophe.
+IGN007,Harrat Khaybar,not known,Cenozoic volcanic field (harrat),SAU,named (Jabal Qidr and Habir at Harrat Khaybar),,,,REF008,p. 6,draft,high,yes,2026-12-22,
+IGN008,Harrat Lunayyir,not known,Cenozoic volcanic field (harrat),SAU,failed eruption of 2009 that ruptured the ground,,,,REF008,"p. 4-5, 10",draft,high,yes,2026-12-22,
+IGN009,Harrat Hadan,not known,Cenozoic volcanic field (harrat),SAU,named,,,,REF008,p. 9,draft,high,yes,2026-12-22,
+IGN010,basalt of Al Labah (bla),not known,volcanic map unit,SAU,product of the 1256 C.E. eruption,,,,REF009,"p. 2; Table 2, p. 18",draft,high,yes,2026-12-22,"Unit symbols come from Downs and others (2019), not read."
+IGN011,trachyte of Um Rgaibah (trg),not known,volcanic map unit,SAU,not known,,,,REF009,p. 22,draft,high,yes,2026-12-22,
+IGN012,basalt of Al Du'aythah (bdu),not known,volcanic map unit,SAU,not known,,,,REF009,p. 6,draft,high,yes,2026-12-22,
+IGN013,basalt of Musawda'ah (bms),not known,volcanic map unit,SAU,not known,,,,REF009,"fig. 7 legend, p. 22",draft,high,yes,2026-12-22,
+IGN014,hawaiite of Al Anahi 3 (han3),not known,volcanic map unit,SAU,not known,,,,REF009,"fig. 7 legend, p. 22",draft,high,yes,2026-12-22,
+IGN015,unit bsof,not known,volcanic map unit,SAU,name not given in the text read,,,,REF009,"Table 2, p. 18",draft,high,yes,2026-12-22,
+IGN016,unit bnof,not known,volcanic map unit,SAU,name not given in the text read,,,,REF009,"Table 2, p. 18",draft,high,yes,2026-12-22,
+IGN017,unit bcef,not known,volcanic map unit,SAU,name not given in the text read,,,,REF009,"Table 2, p. 18",draft,high,yes,2026-12-22,

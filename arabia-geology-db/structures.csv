@@ -1,0 +1,6 @@
+structure_id,name_en,name_ar,structure_type,country_code,description,geometry_wkt,ref_id,ref_location,record_status,confidence,checked_against_source,checked_on,notes
+STR001,Nabitah mobile belt,not known,suture zone (mobile belt),SAU,Nabitah orogeny 680 to 640 Ma,,REF005,p. 24,draft,high,yes,2026-12-22,
+STR002,Najd fault system,not known,left-lateral wrench-fault system,SAU,one of the most prominent structural features,,REF005,p. 34-35,draft,high,yes,2026-12-22,
+STR003,Al Amar fault zone,not known,fault zone,SAU,separates Ar Rayn terrane (east) from Ad Dawadimi terrane (west),,REF007,abstract,draft,high,yes,2026-12-22,Authors suggest it is not an ophiolitic suture zone but originated as a major intra-arc fault (their inference).
+STR004,Yanbu suture,not known,suture (ophiolite belt),SAU,ophiolite model ages 740-780 Ma,,REF006,abstract,draft,high,yes,2026-12-22,Ophiolites occur in linear belts as much as 900 km long.
+STR005,Bir Umq-Port Sudan suture,not known,suture (ophiolite belt),SAU,"gabbro zircons 820-870 Ma, older zircons >=1,250 Ma",,REF006,abstract,draft,high,yes,2026-12-22,"Source places it in the west-central Shield; the name refers to Port Sudan, outside Saudi Arabia."

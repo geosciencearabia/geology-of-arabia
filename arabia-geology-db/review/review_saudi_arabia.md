@@ -1,0 +1,51 @@
+# Review: Saudi Arabia and the Arabian Shield
+
+Date: 2026-12-22. Status of all records: draft.
+
+## What was checked
+
+- 235 data records in 16 tables, 82 lookup rows in 5 tables, and 12 references.
+- Every source was read online again and each value checked against it: REF001 ICS chart, REF002 UN M49, REF003 OFR 97-470B, REF004 PP 560-D, REF005 OFR 85-239, REF006 OFR 88-606 (abstract), REF007 Doebrich and others 2007 (abstract), REF008 PP 1862-A, REF009 PP 1862-D, REF010 Minerals Yearbook 2022, REF012 Bulletin 2202-H. REF011 is the project's working country list.
+- Links between tables: every ID in a link column points to an existing record.
+- Duplicates: no repeated IDs and no repeated names within a table.
+- Ages against lu_ics_timescale: every strat_units age as stated maps to its ics_period; every dated age in geochronology falls inside the ICS range (Tonian to Ediacaran for the Shield, Quaternary for Harrat Rahat).
+- Coordinates: 11 points (geochronology GEO013-GEO023), all from REF009 Table 2 (WGS 1984 UTM zone 37N), converted and checked by a reverse conversion (within 0.05 m). All lie at 24.09-24.42 N, 39.50-39.96 E, the northern Harrat Rahat area near Al Madinah that the source describes in Saudi Arabia. A check against a Saudi Arabia boundary file was not possible: no boundary data can be downloaded here.
+- Required text cells: none left blank; values the source does not give are 'not known', fields that do not apply are 'not applicable'.
+- PP 560-D page numbers: the contents text is garbled; pages were confirmed by aligning the printed page list with the contents entries from the last entry (Dhruma Formation, D42) backward.
+
+## Result
+
+First run: 66 blank text cells, 0 broken links, 0 duplicates, 0 age conflicts, 0 coordinate problems. Re-reading the sources found missing operators, page locations, scale and age details, and the three missing units. All 19 fixes below were applied and the review re-run: 0 problems.
+
+## Fixes
+
+| # | Table | Record | Action | Fix and source |
+|---|---|---|---|---|
+| 1 | minerals | MIN002 | fixed | operator added: Ma'aden Industrial Minerals Co. (MIMC), REF010 Table 2 p. 59.8 (printed Ma'dden) |
+| 2 | minerals | MIN015 | fixed | operator added: Ma'aden Industrial Minerals Co. (MIMC), REF010 Table 2 p. 59.10 |
+| 3 | petroleum_systems | PS002 | fixed | trap_type now from REF012 abstract p. 3 (said of both systems) plus assessment unit names p. 4 |
+| 4 | strat_units | SU029 | added | Qalibah Formation, Early Silurian, REF012 p. 11 |
+| 5 | strat_units | SU030 | added | Qusaiba Member of the Qalibah Formation, Lower Silurian, shale, REF012 p. 11, 16 |
+| 6 | strat_units | SU031 | added | Unayzah Formation, two ages in source, REF012 p. 12, 19, 20 |
+| 7 | strat_units | all | fixed | parent_unit_id column added (Qusaiba Member -> Qalibah Formation); strat_site_unit_id set to not known |
+| 8 | petroleum_systems | PS001 | fixed | source_unit_ids -> SU030; reservoir_unit_ids add SU031 (REF012 p. 16, 19) |
+| 9 | igneous_metamorphic | IGN010-IGN014 | fixed | ref_location set to printed pages in REF009: bla p. 2, trg p. 22, bdu p. 6, bms and han3 fig. 7 legend p. 22 |
+| 10 | map_units | all | fixed | map_scale: northern areas from 1:5,000,000 UNESCO map, REF003 text |
+| 11 | references | REF003 | fixed | notes: compilation sources and scales from REF003 text |
+| 12 | basins_petroleum | BAS001-BAS043 | fixed | blank country_code set to not known (REF003 gives no countries per province) |
+| 13 | regions | REG002 | fixed | blank country_code set to not known |
+| 14 | correlation | COR001-COR004 | fixed | blank equivalent_country_code set to not known |
+| 15 | geochronology | GEO006,GEO007,GEO010,GEO011,GEO012 | fixed | blank rock_type and uncertainty_basis set to not applicable, not known or not stated |
+| 16 | lu_unit_ranks | RNK01-RNK06 | fixed | blank ref_location set to not applicable |
+| 17 | references | REF002,REF011 | fixed | blank year, url, licence, access set to not known or not applicable |
+| 18 | terranes | TER001 | fixed | age now gives both values in REF005: >950 to 690 Ma (p. 1) and 950+ to 680 Ma (p. 38, 40); confidence medium |
+| 19 | igneous_metamorphic | IGN001 | fixed | description marked as the authors' interpretation (REF006 abstract) |
+
+## Still open
+
+- PDFs in references/ and map outlines: downloads blocked in this workspace (pubs.usgs.gov, sciencebase.gov, stratigraphy.org).
+- Dukhan field (in PS002 charged_fields text, no field record): left for Qatar.
+- Hazmiyah and Dammam: named as Khuff reservoirs in REF012 but not tied to a petroleum system; not linked.
+- Other Saudi petroleum systems (e.g. Widyan Basin-Interior Platform) not yet added.
+- groundwater and geosites: no records. Arabic names only in lu_countries. strat_site_unit_id not known. Central and northern regional splits not sourced.
+- Records with medium confidence keep the source's own inconsistency in notes (e.g. Unayzah age, Kharj age, Hijaz-Asir end date, Manifa onshore/offshore).

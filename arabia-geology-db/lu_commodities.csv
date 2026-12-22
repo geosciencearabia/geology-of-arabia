@@ -1,0 +1,8 @@
+commodity_id,commodity_en,commodity_ar,ref_id,ref_location,record_status,confidence,checked_against_source,checked_on,notes
+COM01,bauxite,not known,REF010,Table 2,draft,high,yes,2026-12-22,
+COM02,copper,not known,REF010,Table 2,draft,high,yes,2026-12-22,
+COM03,gold,not known,REF010,Table 2,draft,high,yes,2026-12-22,
+COM04,phosphate rock,not known,REF010,Table 2,draft,high,yes,2026-12-22,
+COM05,magnesite,not known,REF010,Table 2,draft,high,yes,2026-12-22,
+COM06,crude petroleum,not known,REF010,Table 2,draft,high,yes,2026-12-22,
+COM07,natural gas,not known,REF010,Table 2,draft,high,yes,2026-12-22,
