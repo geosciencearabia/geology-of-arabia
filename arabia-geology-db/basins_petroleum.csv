@@ -99,3 +99,26 @@ FLD051,Yibal field,not known,field,,,not known,OMN,REF018,"p. 4 (abstract), p. 1
 FLD052,Al Huwaisah field,not known,field,,,not known,OMN,REF018,"p. 8, 18",draft,high,yes,2026-12-22,No coordinates in the source.
 FLD053,Fahud field,not known,field,,,not known,OMN,REF018,p. 18,draft,high,yes,2026-12-22,No coordinates in the source.
 FLD054,Natih field,not known,field,,,not known,OMN,REF018,p. 18,draft,high,yes,2026-12-22,No coordinates in the source.
+FLD055,Abu Al Bukhoosh field,not known,oilfield,,COM06,onshore Abu Dhabi Emirate (as printed),ARE,REF021,"Table 2, p. 66.11",draft,high,yes,2026-12-22,No coordinates in the source. Operator: ADNOC Onshore. Listed under the onshore entry.
+FLD056,Arzanah field,not known,oilfield,,COM06,onshore Abu Dhabi Emirate (as printed),ARE,REF021,"Table 2, p. 66.11",draft,high,yes,2026-12-22,No coordinates in the source. Operator: ADNOC Onshore. Listed under the onshore entry.
+FLD057,Asab field,not known,oilfield,,COM06,onshore Abu Dhabi Emirate (as printed),ARE,REF021,"Table 2, p. 66.11",draft,high,yes,2026-12-22,No coordinates in the source. Operator: ADNOC Onshore.
+FLD058,Bab field,not known,oilfield,,COM06,onshore Abu Dhabi Emirate (as printed),ARE,REF021,"Table 2, p. 66.11",draft,high,yes,2026-12-22,No coordinates in the source. Operator: ADNOC Onshore.
+FLD059,Bu Hasa field,not known,oilfield,,COM06,onshore Abu Dhabi Emirate (as printed),ARE,REF021,"Table 2, p. 66.11",draft,high,yes,2026-12-22,No coordinates in the source. Operator: ADNOC Onshore.
+FLD060,Jarn Yaphour field,not known,oilfield,,COM06,onshore Abu Dhabi Emirate (as printed),ARE,REF021,"Table 2, p. 66.11",draft,high,yes,2026-12-22,No coordinates in the source. Operator: ADNOC Onshore.
+FLD061,Sahil field,not known,oilfield,,COM06,onshore Abu Dhabi Emirate (as printed),ARE,REF021,"Table 2, p. 66.11",draft,high,yes,2026-12-22,No coordinates in the source. Operator: ADNOC Onshore.
+FLD062,Shah field,not known,field,,COM06;COM07,onshore Abu Dhabi Emirate (as printed); 180 km southwest of the city of Abu Dhabi,ARE,REF021,"Table 2, p. 66.10-66.11",draft,high,yes,2026-12-22,"No coordinates in the source. Operators: ADNOC Onshore (crude); Abu Dhabi Gas Development Co. Ltd. (Al Hosn Gas), Shah sour gas field."
+FLD063,Lower Zakum field,not known,oilfield,,COM06,offshore Abu Dhabi Emirate,ARE,REF021,"Table 2, p. 66.11",draft,high,yes,2026-12-22,No coordinates in the source. Operator: ADNOC Offshore.
+FLD064,Nasr field,not known,oilfield,,COM06,offshore Abu Dhabi Emirate,ARE,REF021,"Table 2, p. 66.11",draft,high,yes,2026-12-22,No coordinates in the source. Operator: ADNOC Offshore.
+FLD065,Umm Sharif field,not known,oilfield,,COM06,offshore Abu Dhabi Emirate,ARE,REF021,"Table 2, p. 66.11",draft,high,yes,2026-12-22,No coordinates in the source. Operator: ADNOC Offshore.
+FLD066,Satah field,not known,oilfield,,COM06,offshore Abu Dhabi Emirate,ARE,REF021,"Table 2, p. 66.11",draft,high,yes,2026-12-22,No coordinates in the source. Operator: Zakum Development Co. (ZADCO).
+FLD067,Umm Al-Dalkh field,not known,oilfield,,COM06,offshore Abu Dhabi Emirate,ARE,REF021,"Table 2, p. 66.11",draft,high,yes,2026-12-22,No coordinates in the source. Operator: Zakum Development Co. (ZADCO).
+FLD068,Upper Zakum field,not known,oilfield,,COM06,offshore Abu Dhabi Emirate,ARE,REF021,"Table 2, p. 66.11",draft,high,yes,2026-12-22,No coordinates in the source. Operator: Zakum Development Co. (ZADCO).
+FLD069,Kahaif field,not known,oilfield,,COM06,Sharjah Emirate,ARE,REF021,"Table 2, p. 66.11",draft,high,yes,2026-12-22,No coordinates in the source. Operator: BP p.l.c. and Crescent Petroleum Co. Inc..
+FLD070,Saja field,not known,oilfield,,COM06,Sharjah Emirate,ARE,REF021,"Table 2, p. 66.11",draft,high,yes,2026-12-22,No coordinates in the source. Operator: BP p.l.c. and Crescent Petroleum Co. Inc..
+FLD071,Moveyid field,not known,oilfield,,COM06,Sharjah Emirate,ARE,REF021,"Table 2, p. 66.11",draft,high,yes,2026-12-22,No coordinates in the source. Operator: BP p.l.c. and Crescent Petroleum Co. Inc..
+FLD072,Mubarek field,not known,oilfield,,COM06,Sharjah Emirate,ARE,REF021,"Table 2, p. 66.11",draft,high,yes,2026-12-22,No coordinates in the source. Operator: BP p.l.c. and Crescent Petroleum Co. Inc..
+FLD073,Margham field,not known,oilfield,,COM06,Dubai Emirate,ARE,REF021,"Table 2, p. 66.11",draft,high,yes,2026-12-22,No coordinates in the source. Operator: Dubai Petroleum Establishment.
+FLD074,Falah field,not known,oilfield,,COM06,Dubai Emirate,ARE,REF021,"Table 2, p. 66.11",draft,high,yes,2026-12-22,No coordinates in the source. Operator: Dubai Petroleum Establishment.
+FLD075,Fateh field,not known,oilfield,,COM06,Dubai Emirate,ARE,REF021,"Table 2, p. 66.11",draft,high,yes,2026-12-22,No coordinates in the source. Operator: Dubai Petroleum Establishment.
+FLD076,Rashid field,not known,oilfield,,COM06,Dubai Emirate,ARE,REF021,"Table 2, p. 66.11",draft,high,yes,2026-12-22,No coordinates in the source. Operator: Dubai Petroleum Establishment.
+FLD077,S.W. Fateh field,not known,oilfield,,COM06,Dubai Emirate,ARE,REF021,"Table 2, p. 66.11",draft,high,yes,2026-12-22,No coordinates in the source. Operator: Dubai Petroleum Establishment.
