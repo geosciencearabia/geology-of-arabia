@@ -142,3 +142,15 @@ CL140,2026-12-22,strat_units,SU126,fixed,1,Claude,carnallite added to the lithol
 CL141,2026-12-22,igneous,IGN022,fixed,1,Claude,"Djebel ed Drouz and Wadi Hauran names and 45,000 km2 area cited to p. 123 (REF032)"
 CL142,2026-12-22,correlation,COR002;COR003;COR004,fixed,1,Claude,"Quweira, Umm Sahm and Ram Sandstones linked to their Jordan records SU098, SU102, SU101 with equivalent_unit_id; country JOR from REF032"
 CL143,2026-12-22,review check,strat_units,fixed,1,Claude,"age check word list: Caradocian, Ashgillian, Llanvirnian, Llandoverian, Neocomian, Maestrichtian, Danian, Neogene; Upper Proterozoic carries no ics_period"
+CL144,2026-12-22,references,new rows,added (Iraq),2,Claude,"Iraq records, draft"
+CL145,2026-12-22,lu_commodities,new rows,added (Iraq),1,Claude,"Iraq records, draft"
+CL146,2026-12-22,regions,new rows,added (Iraq),1,Claude,"Iraq records, draft"
+CL147,2026-12-22,strat_units,new rows,added (Iraq),6,Claude,"Iraq records, draft"
+CL148,2026-12-22,regional_stratigraphy,new rows,added (Iraq),6,Claude,"Iraq records, draft"
+CL149,2026-12-22,structures,new rows,added (Iraq),4,Claude,"Iraq records, draft"
+CL150,2026-12-22,minerals,new rows,added (Iraq),3,Claude,"Iraq records, draft"
+CL151,2026-12-22,basins_petroleum,new rows,added (Iraq),18,Claude,"Iraq records, draft"
+CL152,2026-12-22,strat_units,SU133,fixed,1,Claude,"page set to p. G18-G19: thickness on G18, age on G19 (REF034)"
+CL153,2026-12-22,strat_units,SU135,fixed,1,Claude,note adds the earlier Aquitanian dating and the erosional unconformity over the Mauddud and Nahr Umr (REF034 p. G21)
+CL154,2026-12-22,structures,STR026,fixed,1,Claude,"moved from basins_petroleum to structures: REF034 p. G1 describes an outcrop depression, not a sedimentary basin; description now as printed (oldest rocks, Lower Triassic?)"
+CL155,2026-12-22,basins_petroleum,FLD125,fixed,1,Claude,note adds that oil was struck in October 1927 (REF034 p. G1-G2)
