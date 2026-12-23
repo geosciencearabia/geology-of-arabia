@@ -1,6 +1,6 @@
 // Arabia geology database viewer. Reads the CSV tables in arabia-geology-db/ at load.
 var DB="arabia-geology-db/";
-var TABLES=["strat_units","regional_stratigraphy","regions","correlation","name_variants","map_units","terranes","structures","igneous_metamorphic","geochronology","basins_petroleum","petroleum_systems","sequence_stratigraphy","biozones","fossils","geochemistry","reservoir_properties","minerals","groundwater","geohazards","geosites","references","lu_countries","lu_ics_timescale","lu_lithology","lu_unit_ranks","lu_commodities","change_log"];
+var TABLES=["strat_units","regional_stratigraphy","regions","correlation","name_variants","map_units","terranes","structures","igneous_metamorphic","geochronology","basins_petroleum","petroleum_systems","sequence_stratigraphy","biozones","fossils","geochemistry","reservoir_properties","palaeomagnetism","minerals","groundwater","geohazards","geosites","references","lu_countries","lu_ics_timescale","lu_lithology","lu_unit_ranks","lu_commodities","change_log"];
 var LOOKUP={references:1,lu_countries:1,lu_ics_timescale:1,lu_lithology:1,lu_unit_ranks:1,lu_commodities:1,change_log:1};
 function parseCSV(t){var rows=[],row=[],f="",q=false,i=0,c;if(t.charCodeAt(0)===0xFEFF)t=t.slice(1);
  for(;i<t.length;i++){c=t[i];

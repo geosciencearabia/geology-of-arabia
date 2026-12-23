@@ -62,3 +62,9 @@ Draft records. Each row was read against its paper; page, table or figure is in 
 
 ### Fixes
 - A deep-gas Unayzah value from a paper set aside earlier as technique-only (azimuthal VSP imaging) was dropped, so the table uses only the cited papers.
+
+## palaeomagnetism
+
+- Rows: see README. Source: REF172 (Mahatta Humaid Group, Al-Huqf, Oman), the one cited paper with palaeomagnetic results from the Arabian Plate.
+- Rows hold the paper's mean directions and its poles; the per-sample directions of Table 1 were not copied. Poles recomputed in the paper from earlier published data are marked medium confidence and interpreted.
+- Checks run: links to strat_units and references; values read against Table 1 (p. 75) and the text (p. 79, 84, 88).
