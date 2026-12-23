@@ -43,11 +43,11 @@ Status: draft. Every record has record_status = draft until you review it.
 | geohazards.csv | 4 | Volcanic eruptions and unrest, earthquakes, and karst and sinkholes. |
 | geosites.csv | 81 | Type and reference sections, measured sections, outcrops and reference wells that a source singles out, with the coordinates the source prints (blank where it prints none). |
 | petroleum_systems.csv | 28 | USGS total petroleum systems: code, source rock, reservoir, seal, trap type, generation timing and charged fields, with links to strat_units, basins_petroleum (province and fields). |
-| sequence_stratigraphy.csv | 607 | Sequences, sequence boundaries and maximum flooding surfaces (MFS) from the papers, with the naming scheme, stated age, model age in Ma where given, host unit and value_type (stated, interpreted, tentative or model age). |
+| sequence_stratigraphy.csv | 660 | Sequences, sequence boundaries and maximum flooding surfaces (MFS) from the papers, with the naming scheme, stated age, model age in Ma where given, host unit and value_type (stated, interpreted, tentative or model age). |
 | biozones.csv | 144 | Biozones and palynozones (zone, fossil group, stated age, host unit). |
-| fossils.csv | 236 | Fossil taxa described from Arabian units, with taxon status (new species or genus, described, recorded). |
-| geochemistry.csv | 122 | Organic and isotope geochemistry values (TOC, HI, Tmax, vitrinite reflectance, carbon, oxygen and strontium isotopes and others) with material, statistic and method. |
-| reservoir_properties.csv | 79 | Reservoir porosity, permeability and similar properties by field and unit. |
+| fossils.csv | 249 | Fossil taxa described from Arabian units, with taxon status (new species or genus, described, recorded). |
+| geochemistry.csv | 168 | Organic and isotope geochemistry values (TOC, HI, Tmax, vitrinite reflectance, carbon, oxygen and strontium isotopes and others) with material, statistic and method. |
+| reservoir_properties.csv | 105 | Reservoir porosity, permeability and similar properties by field and unit. |
 | palaeomagnetism.csv | 5 | Palaeomagnetic directions, poles and palaeolatitudes by unit. |
 | name_variants.csv | 57 | Other spellings of a record's name found in the sources. |
 | change_log.csv | 438 | One row per change to the tables. |
