@@ -49,3 +49,21 @@ First run: 66 blank text cells, 0 broken links, 0 duplicates, 0 age conflicts, 0
 - Other Saudi petroleum systems (e.g. Widyan Basin-Interior Platform) not yet added.
 - groundwater and geosites: no records. Arabic names only in lu_countries. strat_site_unit_id not known. Central and northern regional splits not sourced.
 - Records with medium confidence keep the source's own inconsistency in notes (e.g. Unayzah age, Kharj age, Hijaz-Asir end date, Manifa onshore/offshore).
+
+## Second pass, 2026-12-23: full-text audit and GeoArabia papers
+
+- Records added from GeoArabia papers: basins_petroleum 4, geochronology 28, igneous_metamorphic 9, name_variants 8, structures 9, terranes 8 (66 rows).
+- Sources: REF043 (Ramon J.H. Loosveld, 1996); REF115 (Pierre Nehlig, 2002). Each paper's text was read and each value read back against the cited page; a script then checked that every record's name occurs on the pages it cites, and each flag was checked by hand.
+- Full-text audit: REF006 (Pallister et al. 1988) and REF007 (Doebrich et al. 2007) are abstract-only and were removed. Re-sourced from REF115 (Nehlig, Genna and Asfirane 2002): TER008, TER009, STR003, STR004, STR005, IGN001, IGN003, LIT008, LIT009, LIT010. Removed, as no full-text source read supports them: IGN002 (Bir Tuluhah complex), IGN004 (Urd ophiolite), GEO008-GEO012. Each change is in change_log.csv.
+- STR004 renamed Yanbu suture zone and STR005 renamed Bi'r Umq suture zone, the names used in REF115; IGN001 renamed Jabal al Wask ophiolite. The old names are kept as name variants where a full-text source uses them.
+- Review re-run on the whole database: links, duplicates, ages against lu_ics_timescale, blank text cells, record control: 0 problems.
+- Coordinates: none added unless the source prints them.
+
+### Fixes
+
+No fixes were needed after the read-back.
+
+### Still open
+
+- Afif terrane (new, REF115) and TER002 Afif province (REF005) may cover the same area; not merged.
+- Other Saudi GeoArabia papers are cited but not yet used for records.

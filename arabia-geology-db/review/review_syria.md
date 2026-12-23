@@ -31,3 +31,21 @@ First review run: 0 problems. The read-back of both sources found 3 sets of reco
 - Attala North Jafra and Khurbet East Maleh-Azraq oilfields may each be two fields; kept as printed.
 - The Rutbah uplift is recorded under Syria only, where REF036 describes it.
 - Syria fields are not linked to a petroleum system; no aquifers, ages, geohazards, geosites, coordinates or Arabic names; no PDFs or outlines (downloads blocked).
+
+## Second pass, 2026-12-23: full-text audit and GeoArabia papers
+
+- Records added from GeoArabia papers: basins_petroleum 3, correlation 11, geohazards 1, igneous_metamorphic 1, name_variants 8, petroleum_systems 2, regional_stratigraphy 22, regions 3, strat_units 27, structures 15 (93 rows).
+- Sources: REF065 (W. Norman Kent, 1997); REF110 (Graham Brew, 2001); REF149 (Cécile Caron, 2007); REF185 (Mikhail Mouty, 2010); REF205 (Steven A. Bowman, 2011); REF214 (Hussam Ghanem, 2012); REF250 (Amer Ghabra, 2014). Each paper's text was read and each value read back against the cited page; a script then checked that every record's name occurs on the pages it cites, and each flag was checked by hand.
+- The first-pass gaps on Syria units, ages and petroleum systems are now partly filled: the 2001 GeoArabia synthesis by Brew et al. (REF110) and the Triassic subdivision by Mouty and Gout (REF185) are used.
+- Review re-run on the whole database: links, duplicates, ages against lu_ics_timescale, blank text cells, record control: 0 problems.
+- Coordinates: none added unless the source prints them.
+
+### Fixes
+
+No fixes were needed after the read-back.
+
+### Still open
+
+- Fields are not linked to the two petroleum systems: the papers do not name the fields each system charges.
+- The Coastal Range Aptian-Lower Turonian units (REF238) and the Kurrachine Dolomite diagenesis paper (REF150) are cited only.
+- No coordinates: the papers give locations by description or figure only.

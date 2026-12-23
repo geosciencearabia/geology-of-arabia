@@ -184,3 +184,40 @@ CL182,2026-12-22,structures,new rows,added (Lebanon),7,Claude,"Lebanon records, 
 CL183,2026-12-22,structures,STR039,fixed,1,Claude,"description now as printed: bounds the Anti-Lebanon range to the southwest and, as a back-thrust, forms Mount Hermon; the first read's link to the Serghaya fault was not found in the text (REF041)"
 CL184,2026-12-22,structures,STR040,fixed,1,Claude,"description now as printed: filled with lacustrine and continental sediments, deepest in the central part; the first read's Early Miocene and Oligocene layers were not confirmed (REF041, Structural setting)"
 CL185,2026-12-22,structures,STR035;STR036,fixed,1,Claude,note states that REF041 puts the Arabian-Sinai plate boundary at their intersection but does not say which part of Lebanon is on the Arabian Plate
+CL186,2026-12-23,references,REF042-REF267,added,226,Claude,"226 GeoArabia papers cited from the user's Drive folder, each checked against its PDF"
+CL187,2026-12-23,lu_lithology,LIT008,re-sourced,1,Claude,REF006 (abstract only) excluded; now REF115 p. 113 (term as used in source)
+CL188,2026-12-23,lu_lithology,LIT009,re-sourced,1,Claude,REF006 (abstract only) excluded; now REF115 p. 113 (term as used in source)
+CL189,2026-12-23,lu_lithology,LIT010,re-sourced,1,Claude,REF007 (abstract only) excluded; now REF115 p. 117 (term as used in source)
+CL190,2026-12-23,terranes,TER008,re-sourced,1,Claude,"REF007 (abstract only) excluded; now REF115 p. 109, 113-114"
+CL191,2026-12-23,terranes,TER009,re-sourced,1,Claude,REF007 (abstract only) excluded; now REF115 p. 113
+CL192,2026-12-23,structures,STR003,re-sourced,1,Claude,"REF007 (abstract only) excluded; now REF115 p. 109, 113, 115"
+CL193,2026-12-23,structures,STR004,re-sourced,1,Claude,"REF006 (abstract only) excluded; now REF115 p. 109, 112"
+CL194,2026-12-23,structures,STR005,re-sourced,1,Claude,"REF006 (abstract only) excluded; now REF115 p. 108, 112, 115"
+CL195,2026-12-23,igneous_metamorphic,IGN001,re-sourced,1,Claude,"REF006 (abstract only) excluded; now REF115 p. 107 (fig. 3), 112"
+CL196,2026-12-23,igneous_metamorphic,IGN003,re-sourced,1,Claude,"REF006 (abstract only) excluded; now REF115 p. 110, 112"
+CL197,2026-12-23,igneous_metamorphic,IGN002,removed,1,Claude,Bir Tuluhah complex is not named in a full-text source read; the Bi'r Tuluhah region age is added under the Nabitah suture zone
+CL198,2026-12-23,igneous_metamorphic,IGN004,removed,1,Claude,Urd ophiolite is not named in a full-text source read
+CL199,2026-12-23,geochronology,GEO008,removed,1,Claude,~830 Ma plagiogranite age only in the REF006 abstract
+CL200,2026-12-23,geochronology,GEO009,removed,1,Claude,820-870 Ma gabbro age only in the REF006 abstract; a full-text age is added as a new record
+CL201,2026-12-23,geochronology,GEO010,removed,1,Claude,740-780 Ma model age only in the REF006 abstract; a full-text age is added as a new record
+CL202,2026-12-23,geochronology,GEO011,removed,1,Claude,Al Amar group ages only in the REF007 abstract
+CL203,2026-12-23,geochronology,GEO012,removed,1,Claude,607-583 Ma alkali granite age only in the REF007 abstract
+CL204,2026-12-23,references,REF006,removed,1,Claude,abstract only; excluded under the full-text rule
+CL205,2026-12-23,references,REF007,removed,1,Claude,abstract only; excluded under the full-text rule
+CL206,2026-12-23,terranes,new rows,"added (Saudi Arabia, GeoArabia)",6,Claude,"Saudi Arabia records from GeoArabia papers, draft"
+CL207,2026-12-23,structures,new rows,"added (Saudi Arabia, GeoArabia)",6,Claude,"Saudi Arabia records from GeoArabia papers, draft"
+CL208,2026-12-23,igneous_metamorphic,new rows,"added (Saudi Arabia, GeoArabia)",7,Claude,"Saudi Arabia records from GeoArabia papers, draft"
+CL209,2026-12-23,geochronology,new rows,"added (Saudi Arabia, GeoArabia)",28,Claude,"Saudi Arabia records from GeoArabia papers, draft"
+CL210,2026-12-23,basins_petroleum,new rows,"added (Saudi Arabia, GeoArabia)",4,Claude,"Saudi Arabia records from GeoArabia papers, draft"
+CL211,2026-12-23,name_variants,new rows,"added (Saudi Arabia, GeoArabia)",8,Claude,"Saudi Arabia records from GeoArabia papers, draft"
+CL212,2026-12-23,lu_lithology,new rows,"added (Syria, GeoArabia)",3,Claude,"Syria records from GeoArabia papers, draft"
+CL213,2026-12-23,regions,new rows,"added (Syria, GeoArabia)",3,Claude,"Syria records from GeoArabia papers, draft"
+CL214,2026-12-23,strat_units,new rows,"added (Syria, GeoArabia)",27,Claude,"Syria records from GeoArabia papers, draft"
+CL215,2026-12-23,regional_stratigraphy,new rows,"added (Syria, GeoArabia)",22,Claude,"Syria records from GeoArabia papers, draft"
+CL216,2026-12-23,correlation,new rows,"added (Syria, GeoArabia)",11,Claude,"Syria records from GeoArabia papers, draft"
+CL217,2026-12-23,structures,new rows,"added (Syria, GeoArabia)",15,Claude,"Syria records from GeoArabia papers, draft"
+CL218,2026-12-23,igneous_metamorphic,new rows,"added (Syria, GeoArabia)",1,Claude,"Syria records from GeoArabia papers, draft"
+CL219,2026-12-23,basins_petroleum,new rows,"added (Syria, GeoArabia)",3,Claude,"Syria records from GeoArabia papers, draft"
+CL220,2026-12-23,petroleum_systems,new rows,"added (Syria, GeoArabia)",2,Claude,"Syria records from GeoArabia papers, draft"
+CL221,2026-12-23,name_variants,new rows,"added (Syria, GeoArabia)",8,Claude,"Syria records from GeoArabia papers, draft"
+CL222,2026-12-23,geohazards,new rows,"added (Syria, GeoArabia)",1,Claude,"Syria records from GeoArabia papers, draft"
