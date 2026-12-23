@@ -57,3 +57,13 @@ No fixes were needed after the read-back.
 - Barakat Member and Ghudun Formation ages are not stated in the text read.
 - The Sirab Formation member ages are not yet resolved in REF210.
 - Most other Oman GeoArabia papers are cited but not yet used for records.
+
+## Re-review, 2026-12-23
+- GeoArabia-sourced Oman rows: names and numbers checked against the papers. No number flags. The name flags are only wording, or come from REF263, whose text has no page breaks.
+- GS028: the reference section and its coordinates were checked on p. 26 of REF251.
+- REG053: the Saiq/Mahil equivalence with the Khuff, Sudair and Jilh is on p. 139, which is now added to its location.
+- REF019 (Minerals Yearbook 2020-21): the 20 fields and 10 mine and quarry records match Table 2 (p. 61.10-61.13).
+- Links I considered and left out because the source does not state them:
+  - FOS0218 says Mafraq Formation, without naming the Lower or Upper part.
+  - SEQ0308, SEQ0309 and SEQ0590 do not name the Saiq Formation.
+- Review re-run: clean.
