@@ -53,3 +53,8 @@ No fixes were needed after the read-back.
 - Neutral Zone fields still have no country (first pass).
 - Ahmadi Ridge (REF046) and the Ahmadi structure (STR017) may be one feature; not merged.
 - Makhul and Minagish ages are not stated in REF080.
+
+## Re-review, 2026-12-23
+- GeoArabia-sourced Kuwait rows: names and numbers checked against the papers. One number flag, STR071, is a record ID in its note, not a value. The name flags are only wording.
+- REF031 (Minerals Yearbook 2020-21): the 19 fields and the Shuaiba salt pan match Table 2 (p. 56.5-56.6). This includes South Rumaila, which the table places in northern Kuwait, and the four Partitioned Neutral Zone fields, which stay without a country.
+- No changes needed. Review clean.
