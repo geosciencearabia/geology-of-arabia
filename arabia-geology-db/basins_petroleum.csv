@@ -234,3 +234,6 @@ FLD174,Barda Rash field,not known,oilfield,,COM06,Kurdistan Region,IRQ,REF267,p.
 FLD175,Kurdamir field,not known,field,,,Kurdistan Region,IRQ,REF267,p. 191,draft,high,yes,2026-12-23,No coordinates in the source. Fractured porous reservoir targeted by a planned horizontal well; commodity not stated in the part read.
 FLD176,Sarqala field,not known,field,,,Kurdistan Region,IRQ,REF267,p. 194,draft,high,yes,2026-12-23,"No coordinates in the source. Moveable hydrocarbons found at over 4,000 m."
 FLD177,Bina Bawi field,not known,gasfield,,COM07,Kurdistan Region,IRQ,REF267,p. 200,draft,high,yes,2026-12-23,"No coordinates in the source. Triassic reservoirs gas-bearing with an estimated column of more than 1,000 m."
+FLD178,Ash-Shaham field,not known,field,,,Kuwait,KWT,REF059,p. 151,draft,high,yes,2026-12-23,No coordinates in the source. Well samples used for maturity data; commodity not stated in the abstract.
+FLD179,Riqua field,not known,field,,,offshore Kuwait,KWT,REF059,p. 151,draft,high,yes,2026-12-23,No coordinates in the source. Offshore; well samples used for maturity data; commodity not stated in the abstract.
+BAS059,United Arab Emirates foreland basin,not known,foreland basin (flexural),,,not known,ARE,REF171,p. 17,draft,high,yes,2026-12-23,Outline not added.

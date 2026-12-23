@@ -35,10 +35,11 @@ First review run: 2 age flags (Kuwait Group, Dibdibba Formation) caused by Pleis
 
 ## Second pass, 2026-12-23: full-text audit and GeoArabia papers
 
-- Records added from GeoArabia papers: geochronology 3, regional_stratigraphy 11, regions 2, strat_units 10, structures 2 (28 rows).
-- Sources: REF046 (George J. Carman, 1996); REF058 (Samir Yousif, 1997); REF080 (Abdul Aziz Al-Fares, 1998). Each paper's text was read and each value read back against the cited page; a script then checked that every record's name occurs on the pages it cites, and each flag was checked by hand.
+- Records added from GeoArabia papers: basins_petroleum 2, geochronology 3, name_variants 3, petroleum_systems 1, regional_stratigraphy 17, regions 5, strat_units 14, structures 2 (47 rows).
+- Sources: REF046 (George J. Carman, 1996); REF058 (Samir Yousif, 1997); REF059 (Fowzia H.A. Abdullah, 1997); REF080 (Abdul Aziz Al-Fares, 1998); REF101 (Hamad Al-Ajmi, 2001); REF105 (Ahmad J. Al-Eidan, 2001); REF130 (Fowzia H. Abdullah, 2005); REF165 (Saifullah Khan Tanoli, 2008); REF187 (Nigel Cross, 2010). Each paper's text was read and each value read back against the cited page; a script then checked that every record's name occurs on the pages it cites, and each flag was checked by hand.
 - New Kuwait units: the Jurassic subsurface succession (Marrat, Dhruma, Sargelu, Najmah, Gotnia) and the Gotnia Basin, from REF058.
 - Offshore Lower to Middle Cretaceous order (Makhul, Minagish, Ratawi with two members, Zubair, Shu'aiba, Burgan) and nannofossil ages for the Zubair and Burgan from REF080; the Ahmadi Ridge and Burgan Graben from REF046.
+- Third pass (all cited papers): the Unayzah, Basal Khuff Clastics and Khuff core of a northern Kuwait deep well (REF165), the Upper Burgan Member and Mauddud reservoirs of the Raudhatain and Sabiriyah fields (REF105, REF187, REF130), a thermal model of the Cretaceous source rocks with two fields (REF059), and name variants for the Minagish field and Minagish Oolite (REF101).
 - Review re-run on the whole database: links, duplicates, ages against lu_ics_timescale, blank text cells, record control: 0 problems.
 - Coordinates: none added unless the source prints them.
 

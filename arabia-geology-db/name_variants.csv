@@ -53,3 +53,6 @@ NV051,Ayim Member,Ayim Formation (of Robertson et al. 1990),strat_units,SU203,RE
 NV052,Jabal Akhdar antiform,Jebel Akhdar anticline,structures,STR011,REF077,p. 475,draft,high,yes,2026-12-23,
 NV053,Sayah Hatat antiform,Saih Hatat anticline,structures,STR012,REF077,p. 475,draft,high,yes,2026-12-23,
 NV054,Jabal Akhdar antiform,Al Jabal al Akhdar structure,structures,STR011,REF151,p. 99,draft,high,yes,2026-12-23,
+NV055,Minagish Formation,Minagish Oolite Formation,strat_units,SU300,REF101,p. 7,draft,high,yes,2026-12-23,
+NV056,Managish Field,Minagish field,basins_petroleum,FLD101,REF101,p. 7,draft,high,yes,2026-12-23,
+NV057,Sabriya Field,Sabiriyah field,basins_petroleum,FLD097,REF105,p. 179,draft,high,yes,2026-12-23,
