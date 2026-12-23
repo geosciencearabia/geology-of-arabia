@@ -55,3 +55,8 @@ No fixes were needed after the read-back.
 
 - Jabal Hafit is described by two papers (REF093, REF170); both views are in the record. REF170 adds a third view (Late Miocene - Pliocene box fold) that is not yet recorded.
 - Sabkha, Thamama and other UAE papers are cited but not yet used for records.
+
+## Re-review, 2026-12-23
+- GeoArabia-sourced UAE rows: names and numbers checked against the papers. No number flags. Three name flags are only wording.
+- REF021 (Minerals Yearbook 2020-21): the 23 crude petroleum fields (emirate, onshore or offshore) and 6 quarry records match Table 2 (p. 66.10-66.12).
+- No changes needed. Review clean.
