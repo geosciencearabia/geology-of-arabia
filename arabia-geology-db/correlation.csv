@@ -27,3 +27,6 @@ COR025,SU156,Zor Hauran Formation,,IRQ,equivalent,REF185,p. 109,draft,high,yes,2
 COR026,SU156,Zarqa gypsiferous Formation,,JOR,equivalent,REF185,p. 109,draft,high,yes,2026-12-23,"Upper Triassic by position, after Morton and Wetzel (1959). Not the Zarqa Group (SU109)."
 COR027,SU157,Jweikhate Formation,,SYR,equivalent,REF185,p. 109,draft,high,yes,2026-12-23,Coastal Chain of Syria.
 COR028,SU157,Rimeh Formation,,not known,equivalent,REF185,p. 111,draft,high,yes,2026-12-23,Hermon Mountain (Anti-Lebanon); the country of the section is not stated.
+COR029,SU178,Marrat Formation,SU009,SAU,equivalent (lower part of the Izhara),REF119,p. 677,draft,high,yes,2026-12-23,Also Marrat Formation of Bahrain. Earlier authors equated the Izhara with the lower Dhruma Formation.
+COR030,SU179,Dhruma Formation (middle and upper parts),SU010,SAU,equivalent,REF119,p. 680,draft,high,yes,2026-12-23,"After Sugden and Standring (1975) and Al-Husseini (1997); Tuwayq escarpment, central Saudi Arabia."
+COR031,SU188,Dam Formation,SU026,SAU,same formation,REF111,p. 9,draft,high,yes,2026-12-23,"Type locality Jabal al Lidam, Saudi Arabia, about 60 km west of Dhahran; about 90 m there."

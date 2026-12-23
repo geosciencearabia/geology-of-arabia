@@ -28,3 +28,21 @@ First review run: 0 problems. The review re-read of Table 2 confirmed every Qata
 - REF027 lists Qatar's resources under TPS 201902 and 201903 (Rub Al Khali Basin) and 202101 and 202102 (Greater Ghawar Uplift); these systems are already in petroleum_systems (PS009, PS010, PS001, PS002) with one country_code each, so they were not duplicated.
 - Qatar Arch province (BAS022) country not set: no source read states it.
 - No Qatar geohazards, groundwater, geosites, ages, coordinates or Arabic names yet; no PDFs or outlines.
+
+## Second pass, 2026-12-23: full-text audit and GeoArabia papers
+
+- Records added from GeoArabia papers: correlation 3, geochronology 2, geosites 1, name_variants 1, petroleum_systems 1, regional_stratigraphy 6, regions 2, strat_units 13 (29 rows).
+- Sources: REF097 (Mohamed I.A. Ibrahim, 2000); REF111 (Hamad Al-Saad, 2002); REF119 (Mohamed I.A. Ibrahim, 2002); REF148 (Madeleine J. Raven, 2007); REF155 (Harald G. Dill, 2007). Each paper's text was read and each value read back against the cited page; a script then checked that every record's name occurs on the pages it cites, and each flag was checked by hand.
+- The first-pass gap on Qatar stratigraphy is partly filled: Jurassic (Izhara, Araej with three members, Hanifa), middle Cretaceous Wasia Group (Nahr Umr, Mauddud, Ahmadi in well DK-B), Shu'aiba and Miocene Dam Formation with two members.
+- The Dam Formation has two ages from two papers: Burdigalian from foraminifera (REF111) and late Aquitanian to early Burdigalian from strontium isotopes (REF155); both are kept.
+- Review re-run on the whole database: links, duplicates, ages against lu_ics_timescale, blank text cells, record control: 0 problems.
+- Coordinates: none added unless the source prints them.
+
+### Fixes
+
+No fixes were needed after the read-back.
+
+### Still open
+
+- Arab Formation, Arab-D member and Cretaceous units other than the Wasia Group and Shu'aiba are not yet added for Qatar.
+- No coordinates: the papers give well names and section maps only.
