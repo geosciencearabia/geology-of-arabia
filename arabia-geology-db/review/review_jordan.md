@@ -41,9 +41,10 @@ First review run: 0 problems after the age check word list was extended. The rea
 
 ## Second pass, 2026-12-23: full-text audit and GeoArabia papers
 
-- Records added from GeoArabia papers: geosites 2 (2 rows).
-- Sources: REF260 (John H. Powell, 2015). Each paper's text was read and each value read back against the cited page; a script then checked that every record's name occurs on the pages it cites, and each flag was checked by hand.
-- Geosites: Saramuj Formation type section and the Jafr-1 well reference section of the Ma'an and Jafr formations, with coordinates from REF260.
+- Records added from GeoArabia papers: correlation 4, geochronology 1, geosites 5, igneous_metamorphic 2, regional_stratigraphy 6, regions 2, strat_units 14 (34 rows).
+- Sources: REF231 (Michael H. Stephenson, 2013); REF252 (John H. Powell, 2014); REF260 (John H. Powell, 2015). Each paper's text was read and each value read back against the cited page; a script then checked that every record's name occurs on the pages it cites, and each flag was checked by hand.
+- Geosites: Saramuj and Umm Ghaddah type sections and the Jafr-1 well reference section, with coordinates from REF260; Salib and Umm Irna type sections without coordinates.
+- New units: the Cambrian Ram Group (Salib, Burj with three members, Abu Khusheiba, Umm Ishrin) from REF252, the Ediacaran Araba Complex (Safi Group, Saramuj, Haiyala, Umm Ghaddah) from REF260, and the Permian Umm Irna Formation from REF231. The Burj Formation and Saramuj Formation are linked to the PP 560-I records (SU099, SU096) as the same units.
 - Review re-run on the whole database: links, duplicates, ages against lu_ics_timescale, blank text cells, record control: 0 problems.
 - Coordinates: none added unless the source prints them.
 
@@ -53,4 +54,5 @@ No fixes were needed after the read-back.
 
 ### Still open
 
-- Jordan GeoArabia papers other than REF260 are cited but not yet used for records.
+- The Cretaceous-Eocene lithostratigraphy paper (REF207) is cited but not yet used: its formations need a full read.
+- Umm Ishrin age is given only as Cambrian (no body fossils).

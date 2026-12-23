@@ -45,3 +45,7 @@ COR043,SU232,Kometan Formation (lower part),SU230,IRQ,equivalent (in part),REF15
 COR044,SU233,Kometan Formation (middle part),SU230,IRQ,equivalent (in part),REF152,p. 135,draft,high,yes,2026-12-23,
 COR045,SU234,Kometan Formation (upper part),SU230,IRQ,equivalent (in part),REF152,p. 135,draft,high,yes,2026-12-23,
 COR046,SU231,Hartha Formation (lower part),SU235,IRQ,equivalent (in part),REF152,p. 135,draft,high,yes,2026-12-23,
+COR047,SU252,Burj Limestone Group,SU099,JOR,same unit (ranked as a group in PP 560-I),REF252,p. 81,draft,high,yes,2026-12-23,
+COR048,SU251,Amin Formation,,OMN,equivalent,REF252,p. 105,draft,high,yes,2026-12-23,"After Al-Husseini (2011, 2014); also Siq Sandstone of northwest Saudi Arabia and Lalun Formation of Iran."
+COR049,SU251,Lalun Formation,,IRN,equivalent,REF252,p. 105,draft,high,yes,2026-12-23,"After Al-Husseini (2011, 2014)."
+COR050,SU261,Saramuj Conglomerates,SU096,JOR,same unit (older name),REF260,p. 113,draft,high,yes,2026-12-23,
