@@ -68,3 +68,10 @@ Draft records. Each row was read against its paper; page, table or figure is in 
 - Rows: see README. Source: REF172 (Mahatta Humaid Group, Al-Huqf, Oman), the one cited paper with palaeomagnetic results from the Arabian Plate.
 - Rows hold the paper's mean directions and its poles; the per-sample directions of Table 1 were not copied. Poles recomputed in the paper from earlier published data are marked medium confidence and interpreted.
 - Checks run: links to strat_units and references; values read against Table 1 (p. 75) and the text (p. 79, 84, 88).
+
+## Back-pass on cited papers without records (2026-12-23)
+- sequence_stratigraphy: Haima MFIs (REF137), Jurassic Haq-type sequence assignments (REF066, cited), Natih sequences 1-8 (REF045). Read back to the page; "ZB4.7" kept as printed.
+- fossils: microproblematica of Saudi subsurface carbonates (REF223, plate captions p. 62-74).
+- geochemistry: Natih δ13C, δ18O and TOC (REF232); core OS-23 isotope averages (REF253, Table 1); Jurassic TOC thresholds (REF264).
+- reservoir_properties: Arab Formation microporosity (REF084); Minjur porosity, permeability and net-to-gross (REF216); Arab D pore systems, Ghawar (REF167).
+- Review clean; name check flags only wording.

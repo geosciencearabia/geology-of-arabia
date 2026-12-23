@@ -78,3 +78,16 @@ RP0076,porosity,about 8 (matrix),%,typical,,FLD129,IRQ,not known,REF267,p. 201,d
 RP0077,porosity,10-15,%,range,,FLD172,IRQ,not known,REF267,p. 202,draft,medium,yes,2026-12-22,"Lower Cretaceous Sarmord Formation dolomites and limestones, Shaikan field (after Ryder Scott, 2011)."
 RP0078,porosity,> 20,%,typical,,FLD125,IRQ,not known,REF267,p. 202,draft,high,yes,2026-12-22,"Oligocene fore-reef reservoirs, Kirkuk field; permeability up to 1,000 mD."
 RP0079,permeability,"180-14,700",mD,range (DST),,FLD172,IRQ,DST interpretation,REF267,p. 212,draft,medium,yes,2026-12-22,"Shaikan field (after Law et al., 2014)."
+RP0080,microporosity as a share of total porosity,0 to 100,% of total porosity,range,SU014,,SAU,thin-section point counts,REF084,"p. 129, 141",draft,high,yes,2026-12-22,Varies widely from sample to sample.
+RP0081,microporosity as a share of total porosity,19.8,% of total porosity,average,SU014,,SAU,thin-section point counts,REF084,p. 141,draft,high,yes,2026-12-22,Grainstones.
+RP0082,microporosity as a share of total porosity,37.6,% of total porosity,average,SU014,,SAU,thin-section point counts,REF084,p. 141,draft,high,yes,2026-12-22,Mud-lean packstones.
+RP0083,microporosity as a share of total porosity,53.8,% of total porosity,average,SU014,,SAU,thin-section point counts,REF084,p. 141,draft,high,yes,2026-12-22,Packstones; in wackestones and mudstones essentially all porosity is microporosity.
+RP0084,microporosity as a share of total porosity,25 to 50,% of total porosity,typical,SU014,,SAU,thin-section point counts,REF084,p. 141,draft,high,yes,2026-12-22,Even the best reservoir-quality rocks.
+RP0085,porosity,15 to 25,%,range,SU008,,SAU,not known,REF216,p. 62,draft,high,yes,2026-12-22,Fluvial sandstone of the Minjur aquifer; after Jones and Hooker (2010).
+RP0086,permeability,"100 to 10,000",mD,range,SU008,,SAU,not known,REF216,p. 62,draft,high,yes,2026-12-22,Printed as 100 milliDarcy to 10 Darcy; fluvial sandstone; after Jones and Hooker (2010).
+RP0087,net-to-gross,8,%,approximate,SU007;SU342,,SAU,outcrop geomodel,REF216,p. 61,draft,high,yes,2026-12-22,Sequences 1 to 4 (upper Jilh to Lower Minjur); poorly connected sand bodies.
+RP0088,net-to-gross,42,%,average (approximate),SU343,,SAU,outcrop geomodel,REF216,p. 61,draft,high,yes,2026-12-22,Sequences 5 to 9 (Upper Minjur Member); well-connected sand bodies.
+RP0089,net-to-gross,50.4,%,model value,SU343,,SAU,outcrop geomodel,REF216,p. 73,draft,high,yes,2026-12-22,"Representative rock volume of 49.6 million m3 (about 600 m by 600 m, 144 m thick)."
+RP0090,porosity,17,%,average (used in model),SU008,,SAU,outcrop geomodel,REF216,p. 61,draft,medium,yes,2026-12-22,Value used to compute pore volume from the outcrop model.
+RP0091,share of MICP samples with bimodal or trimodal pore systems,70,% of samples,share,SU359,FLD004,SAU,mercury injection capillary pressure (Thomeer hyperbolas),REF167,p. 136,draft,high,yes,2026-12-22,"Arab D limestone, Ghawar field."
+RP0092,pore-system types in Micrite facies,Type 2 45; Type 3 40; Type 1 15,% (porositon types),share,SU359,FLD004,SAU,mercury injection capillary pressure (Thomeer hyperbolas),REF167,p. 128,draft,high,yes,2026-12-22,"Arab D limestone, Ghawar field."
