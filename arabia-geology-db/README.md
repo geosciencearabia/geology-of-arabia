@@ -41,7 +41,7 @@ Status: draft. Every record has record_status = draft until you review it.
 | minerals.csv | 133 | Mines and deposits with commodity, operator and administrative region. |
 | groundwater.csv | 13 | Aquifers and aquitards, linked to strat_units where the unit is in the database. |
 | geohazards.csv | 4 | Volcanic eruptions and unrest, earthquakes, and karst and sinkholes. |
-| geosites.csv | 79 | Type and reference sections, measured sections, outcrops and reference wells that a source singles out, with the coordinates the source prints (blank where it prints none). |
+| geosites.csv | 81 | Type and reference sections, measured sections, outcrops and reference wells that a source singles out, with the coordinates the source prints (blank where it prints none). |
 | petroleum_systems.csv | 28 | USGS total petroleum systems: code, source rock, reservoir, seal, trap type, generation timing and charged fields, with links to strat_units, basins_petroleum (province and fields). |
 | name_variants.csv | 57 | Other spellings of a record's name found in the sources. |
 | change_log.csv | 438 | One row per change to the tables. |
@@ -62,7 +62,7 @@ Each source was read online, then read a second time against each value entered.
 ## Not yet in the pilot
 
 - Map outlines and open PDFs: downloads from pubs.usgs.gov, sciencebase.gov and stratigraphy.org are blocked in this workspace, so geometry_wkt is empty for map units, provinces, terranes and regions; structures have a point only for the five buried crater structures whose coordinates a paper prints. GeoArabia PDFs are kept outside the repository (publisher's copyright).
-- Points: coordinates are only those printed in a source: the 11 northern Harrat Rahat 36Cl samples, 67 of the 79 geosites and the five buried crater structures. Minerals, fields and hazards have no coordinates. Traverses are given by their first point, with the rest in notes.
+- Points: coordinates are only those printed in a source: the 11 northern Harrat Rahat 36Cl samples, 67 of the 81 geosites and the five buried crater structures. Minerals, fields and hazards have no coordinates. Traverses are given by their first point, with the rest in notes.
 - strat_site_unit_id: not filled; the stratigraphic columns site's unit IDs were not available to this build.
 - Regional splits of Saudi Arabia: only the areas that a paper names (such as the central Saudi outcrop belts and the southern Wajid outcrop belt); no paper read gives a complete central and northern split.
 
