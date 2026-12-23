@@ -51,3 +51,10 @@ No fixes were needed after the read-back.
 
 - Fields are not linked to the two petroleum systems: the papers do not name the fields each system charges.
 - No coordinates: the papers give locations by description or figure only.
+
+## Re-review, 2026-12-23
+- GeoArabia-sourced Syria rows: names and numbers checked against the papers. No number flags. The name flags are only wording.
+- SU162: REF110 spells it Makada in the text and Markada in fig. 9. The porosity and seal statement is confirmed on p. 607.
+- Fixed: the REF110 text puts each page number at the foot of its page, so fig. 9 is on p. 585, not p. 584. Two rows were corrected (SU162 and the generalized lithostratigraphy region).
+- REF037 (Minerals Yearbook 2020-21): the 31 fields and 15 mine and quarry records match Table 2 (p. 64.5-64.6). Ash Shaer is listed under both oil and gas.
+- Review re-run: clean.
