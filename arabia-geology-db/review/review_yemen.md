@@ -53,3 +53,13 @@ No fixes were needed after the read-back.
 ### Still open
 
 - The Kuhlan Formation type section has no coordinates in the papers.
+
+## Re-review, 2026-12-23
+- GeoArabia-sourced Yemen rows: names and numbers checked against the papers. No number flags. Two name flags are only wording.
+- REF017 (Minerals Yearbook 2020-21): the 4 fields and 3 salt and limestone records match Table 2 (p. 67.4-67.5). Block S2 is named on p. 67.2, and Habban is named only in Table 2.
+- REF015 (USGS Bulletin 2202-G): ages checked against the text.
+  - Filled: SU047 Meem Member, Upper Jurassic (Kimmeridgian), and SU048 Lam Member, Upper Jurassic (Kimmeridgian-Tithonian). Both come from the labels of fig. 12 (p. 17); the text gives no age for either.
+  - SU054 Naifa Formation: the source gives Berriasian on p. 21 and Tithonian on p. 17. Both are now kept, and confidence is medium.
+  - SU049 Sabatayn Formation stays "not known": only its Shabwah Member is dated (Tithonian).
+- REF013 (PP 560-B): unit ages match. A few start pages differ by one page from the online copy's reading (Kohlan, Amran, Trap), and cannot be settled from that copy.
+- Review re-run: clean.
