@@ -35,3 +35,20 @@ First review run: 8 empty ics_period cells (allowed, since Precambrian and unkno
 - Same-name units kept as separate records because their sources give different ages: Kohlan Series (SU033), Kohlan Formation (SU042), Kuhlan Formation (SU052); Amran Series (SU034) and Amran Group (SU045).
 - No Yemen terranes, geochronology, geohazards, groundwater or geosites yet; no Arabic names; field coordinates not in the sources.
 - Medium confidence where the source is inconsistent: Qishn Formation age, PS003 expulsion timing, Ma'rib Field governorate.
+
+## Second pass, 2026-12-23: full-text audit and GeoArabia papers
+
+- Records added from GeoArabia papers: correlation 2, geosites 1, name_variants 2, regional_stratigraphy 10, regions 1, strat_units 5 (21 rows).
+- Sources: REF081 (Joe Brannan, 1999); REF189 (Mike H. Stephenson, 2010); REF206 (Mike H. Stephenson, 2011). Each paper's text was read and each value read back against the cited page; a script then checked that every record's name occurs on the pages it cites, and each flag was checked by hand.
+- New Yemen units and order: the central Marib-Shabwa Basin megasequences (REF081), placing existing units (Kohlan, Shuqra, Madbi, Lam, Sabatayn, Qishn, Tawilah) with the new Ayad and Lower and Upper Naifa formations.
+- Kuhlan Formation: the lower part (Unit A) is Late Carboniferous by palynology (REF189, REF206), not the Late Triassic to Early Jurassic of the geological map; the existing Kuhlan record is left as it is and Unit A is added under it.
+- Review re-run on the whole database: links, duplicates, ages against lu_ics_timescale, blank text cells, record control: 0 problems.
+- Coordinates: none added unless the source prints them.
+
+### Fixes
+
+No fixes were needed after the read-back.
+
+### Still open
+
+- The Kuhlan Formation type section has no coordinates in the papers.

@@ -32,3 +32,20 @@ First review run: 2 age flags (Kuwait Group, Dibdibba Formation) caused by Pleis
 - Kuwait fields are not linked to a petroleum system: no source read assigns them.
 - Ratawi, Mauddud and Wara Formations have no age in the source read.
 - No Kuwait igneous records, ages, geohazards, geosites, coordinates or Arabic names; no PDFs or outlines.
+
+## Second pass, 2026-12-23: full-text audit and GeoArabia papers
+
+- Records added from GeoArabia papers: regional_stratigraphy 5, regions 1, strat_units 5 (11 rows).
+- Sources: REF058 (Samir Yousif, 1997). Each paper's text was read and each value read back against the cited page; a script then checked that every record's name occurs on the pages it cites, and each flag was checked by hand.
+- New Kuwait units: the Jurassic subsurface succession (Marrat, Dhruma, Sargelu, Najmah, Gotnia) and the Gotnia Basin, from REF058.
+- Review re-run on the whole database: links, duplicates, ages against lu_ics_timescale, blank text cells, record control: 0 problems.
+- Coordinates: none added unless the source prints them.
+
+### Fixes
+
+No fixes were needed after the read-back.
+
+### Still open
+
+- The Hith Anhydrite (SU085) is not placed in the new Jurassic order: the paper read does not state its position against the Gotnia.
+- Neutral Zone fields still have no country (first pass).
