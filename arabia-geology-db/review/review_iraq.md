@@ -31,3 +31,20 @@ First review run: 0 problems. The read-back of both sources found 4 records to c
 - Ratawi and Mauddud Formations are recorded for both Kuwait and Iraq; no source read states the correlation, so none was made.
 - Iraq fields are not linked to a petroleum system: no source read assigns them.
 - No Iraq aquifers, ages, geohazards, geosites, coordinates or Arabic names; no PDFs or outlines (downloads blocked).
+
+## Second pass, 2026-12-23: full-text audit and GeoArabia papers
+
+- Records added from GeoArabia papers: correlation 4, igneous_metamorphic 2, name_variants 1, regional_stratigraphy 14, regions 3, strat_units 21, structures 3 (48 rows).
+- Sources: REF152 (Sabah Noori Saleem Haddad, 2007); REF164 (Ali Ismail Al-Juboury, 2008); REF184 (Nabil Yousif Al-Banna, 2010); REF193 (Nabil Y. Al-Banna, 2010); REF220 (Basim Al-Qayim, 2012). Each paper's text was read and each value read back against the cited page; a script then checked that every record's name occurs on the pages it cites, and each flag was checked by hand.
+- New Iraq units from GeoArabia: mid-Turonian to early Campanian formations of North Iraq in eastern and western sectors with their correlations (REF152), the Shiranish Formation at Jabal Sinjar and the Paleocene-Eocene units over it (REF184), the Middle Miocene Fatha Formation (previously Lower Fars, REF164), the Oligocene of the Sinjar Basin (REF193), and the Zagros Suture Zone thrust-sheet units, boundaries and ophiolites of the Kurdistan Region (REF220).
+- Review re-run on the whole database: links, duplicates, ages against lu_ics_timescale, blank text cells, record control: 0 problems.
+- Coordinates: none added unless the source prints them.
+
+### Fixes
+
+No fixes were needed after the read-back.
+
+### Still open
+
+- The Ibrahim Formation (alternative unit over the Oligocene in the Sinjar Basin) and the Baba Formation are named but not added: the abstract gives no age for them.
+- The Iraq record from PP 560-G still stops at p. G21.
