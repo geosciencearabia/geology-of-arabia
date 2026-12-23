@@ -28,23 +28,23 @@ Status: draft. Every record has record_status = draft until you review it.
 | lu_unit_ranks.csv | 9 | Rank vocabulary for strat_units.unit_rank (supergroup to bed). |
 | lu_commodities.csv | 30 | Commodity vocabulary for minerals and basins_petroleum. |
 | references.csv | 264 | Every source: citation, year, type, URL, DOI, licence, access and file_name. Only full-text articles, books and official government documents are kept (abstract-only sources were removed on 2026-12-23). GeoArabia papers (REF042 to REF267) come from the user's own copies; their PDFs are kept in the project folder under references/geoarabia/ and are not in this public repository. REF268 is an open repository copy of a 2023 journal paper on Bahrain. |
-| regions.csv | 54 | Areas that a stratigraphic succession or study belongs to. |
+| regions.csv | 55 | Areas that a stratigraphic succession or study belongs to. |
 | map_units.csv | 33 | Legend units of the USGS 1:2,000,000 Arabian Peninsula map (OFR 97-470B). geometry_wkt holds polygon outlines. |
-| strat_units.csv | 436 | Formations, members, groups and series of each country, from the sources in references.csv with age as stated, derived ICS period(s), lithology_id and strat_site_unit_id (the unit ID on the stratigraphic columns site). |
-| regional_stratigraphy.csv | 344 | Each region's units in order: region_id + unit_id + position (1 = oldest). |
-| correlation.csv | 79 | Units that a source calls equivalent to a unit in strat_units; equivalent_unit_id is filled when the equivalent is also in strat_units. |
+| strat_units.csv | 448 | Formations, members, groups and series of each country, from the sources in references.csv with age as stated, derived ICS period(s), lithology_id and strat_site_unit_id (the unit ID on the stratigraphic columns site). |
+| regional_stratigraphy.csv | 352 | Each region's units in order: region_id + unit_id + position (1 = oldest). |
+| correlation.csv | 80 | Units that a source calls equivalent to a unit in strat_units; equivalent_unit_id is filled when the equivalent is also in strat_units. |
 | terranes.csv | 16 | Arabian Shield terranes, provinces, island arcs and gneiss domains with ages as stated. |
-| structures.csv | 116 | Sutures, fault zones and fault systems. |
+| structures.csv | 123 | Sutures, fault zones and fault systems. |
 | igneous_metamorphic.csv | 35 | Ophiolites, harrats (Cenozoic volcanic fields) and volcanic map units. |
-| geochronology.csv | 74 | Dated samples, units and events. Samples with source coordinates carry UTM as printed plus converted latitude/longitude. linked_feature_id points to terranes, structures or igneous_metamorphic. |
-| basins_petroleum.csv | 226 | USGS geologic provinces (province_code) and oil and gas fields. |
+| geochronology.csv | 75 | Dated samples, units and events. Samples with source coordinates carry UTM as printed plus converted latitude/longitude. linked_feature_id points to terranes, structures or igneous_metamorphic. |
+| basins_petroleum.csv | 235 | USGS geologic provinces (province_code) and oil and gas fields. |
 | minerals.csv | 132 | Mines and deposits with commodity, operator and administrative region. |
 | groundwater.csv | 13 | Aquifers and aquitards, linked to strat_units where the unit is in the database. |
 | geohazards.csv | 4 | Volcanic eruptions and unrest, and later other hazards. |
 | geosites.csv | 51 | Type and reference sections and outcrops that a source singles out, with the coordinates the source prints (blank where it prints none). |
-| petroleum_systems.csv | 19 | USGS total petroleum systems: code, source rock, reservoir, seal, trap type, generation timing and charged fields, with links to strat_units, basins_petroleum (province and fields). |
+| petroleum_systems.csv | 23 | USGS total petroleum systems: code, source rock, reservoir, seal, trap type, generation timing and charged fields, with links to strat_units, basins_petroleum (province and fields). |
 | name_variants.csv | 54 | Other spellings of a record's name found in the sources. |
-| change_log.csv | 402 | One row per change to the tables. |
+| change_log.csv | 410 | One row per change to the tables. |
 
 ## How tables link
 

@@ -34,9 +34,10 @@ First review run: 0 problems. The read-back of both sources found 4 records to c
 
 ## Second pass, 2026-12-23: full-text audit and GeoArabia papers
 
-- Records added from GeoArabia papers: correlation 4, igneous_metamorphic 2, name_variants 1, regional_stratigraphy 14, regions 3, strat_units 21, structures 3 (48 rows).
-- Sources: REF152 (Sabah Noori Saleem Haddad, 2007); REF164 (Ali Ismail Al-Juboury, 2008); REF184 (Nabil Yousif Al-Banna, 2010); REF193 (Nabil Y. Al-Banna, 2010); REF220 (Basim Al-Qayim, 2012). Each paper's text was read and each value read back against the cited page; a script then checked that every record's name occurs on the pages it cites, and each flag was checked by hand.
+- Records added from GeoArabia papers: basins_petroleum 9, correlation 5, geochronology 1, igneous_metamorphic 2, name_variants 1, petroleum_systems 4, regional_stratigraphy 22, regions 4, strat_units 33, structures 10 (91 rows).
+- Sources: REF071 (Adnan A.M. Aqrawi, 1998); REF125 (H.V. Dunnington, 2005); REF152 (Sabah Noori Saleem Haddad, 2007); REF162 (Nabil Y. Al-Banna, 2008); REF164 (Ali Ismail Al-Juboury, 2008); REF182 (Thamer K. Al-Ameri, 2009); REF184 (Nabil Yousif Al-Banna, 2010); REF193 (Nabil Y. Al-Banna, 2010); REF194 (Basim Al-Qayim, 2010); REF220 (Basim Al-Qayim, 2012); REF225 (Thamer A. Mahdi, 2013); REF226 (Qusay Abeed, 2013); REF244 (Rawand B.N. Jaff, 2014); REF261 (Mjahid M. Zebari, 2015); REF267 (David S. Mackertich, 2015). Each paper's text was read and each value read back against the cited page; a script then checked that every record's name occurs on the pages it cites, and each flag was checked by hand.
 - New Iraq units from GeoArabia: mid-Turonian to early Campanian formations of North Iraq in eastern and western sectors with their correlations (REF152), the Shiranish Formation at Jabal Sinjar and the Paleocene-Eocene units over it (REF184), the Middle Miocene Fatha Formation (previously Lower Fars, REF164), the Oligocene of the Sinjar Basin (REF193), and the Zagros Suture Zone thrust-sheet units, boundaries and ophiolites of the Kurdistan Region (REF220).
+- Third pass (all cited papers): the Paleozoic formations of the Thrust Zone and Rutbah-Ga'ara Uplift and the Western Desert petroleum system with the Akkas field (REF071), the Ibrahim Formation age (REF162), the Mishrif, Yamama and Upper Qamchuqa formations with their petroleum systems and the Ratawi and Khabbaz fields (REF225, REF182, REF226, REF194, REF125), Shiranish biozone ages (REF244), seven Kurdistan anticlines (REF261) and six Kurdistan fields (REF267).
 - Review re-run on the whole database: links, duplicates, ages against lu_ics_timescale, blank text cells, record control: 0 problems.
 - Coordinates: none added unless the source prints them.
 
@@ -46,5 +47,5 @@ No fixes were needed after the read-back.
 
 ### Still open
 
-- The Ibrahim Formation (alternative unit over the Oligocene in the Sinjar Basin) and the Baba Formation are named but not added: the abstract gives no age for them.
+- The Baba Formation is named but not added: no age is given for it in the papers read. The Ibrahim Formation is now added from REF162.
 - The Iraq record from PP 560-G still stops at p. G21.
