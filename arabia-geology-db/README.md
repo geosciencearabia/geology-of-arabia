@@ -28,11 +28,11 @@ Status: draft. Every record has record_status = draft until you review it.
 | lu_unit_ranks.csv | 9 | Rank vocabulary for strat_units.unit_rank (supergroup to bed). |
 | lu_commodities.csv | 30 | Commodity vocabulary for minerals and basins_petroleum. |
 | references.csv | 263 | Every source: citation, year, type, URL, DOI, licence, access and file_name. Only full-text articles, books and official government documents are kept (abstract-only sources were removed on 2026-12-23). GeoArabia papers (REF042 onward) come from the user's own copies; their PDFs are kept in the project folder under references/geoarabia/ and are not in this public repository. |
-| regions.csv | 29 | Areas that a stratigraphic succession or study belongs to. |
+| regions.csv | 30 | Areas that a stratigraphic succession or study belongs to. |
 | map_units.csv | 33 | Legend units of the USGS 1:2,000,000 Arabian Peninsula map (OFR 97-470B). geometry_wkt holds polygon outlines. |
-| strat_units.csv | 273 | Formations, members, groups and series of each country, from the sources in references.csv with age as stated, derived ICS period(s), lithology_id and strat_site_unit_id (the unit ID on the stratigraphic columns site). |
-| regional_stratigraphy.csv | 200 | Each region's units in order: region_id + unit_id + position (1 = oldest). |
-| correlation.csv | 52 | Units that a source calls equivalent to a unit in strat_units; equivalent_unit_id is filled when the equivalent is also in strat_units. |
+| strat_units.csv | 285 | Formations, members, groups and series of each country, from the sources in references.csv with age as stated, derived ICS period(s), lithology_id and strat_site_unit_id (the unit ID on the stratigraphic columns site). |
+| regional_stratigraphy.csv | 209 | Each region's units in order: region_id + unit_id + position (1 = oldest). |
+| correlation.csv | 54 | Units that a source calls equivalent to a unit in strat_units; equivalent_unit_id is filled when the equivalent is also in strat_units. |
 | terranes.csv | 15 | Arabian Shield terranes, provinces, island arcs and gneiss domains with ages as stated. |
 | structures.csv | 70 | Sutures, fault zones and fault systems. |
 | igneous_metamorphic.csv | 34 | Ophiolites, harrats (Cenozoic volcanic fields) and volcanic map units. |
@@ -44,7 +44,7 @@ Status: draft. Every record has record_status = draft until you review it.
 | geosites.csv | 32 | Type and reference sections and outcrops that a source singles out, with the coordinates the source prints (blank where it prints none). |
 | petroleum_systems.csv | 14 | USGS total petroleum systems: code, source rock, reservoir, seal, trap type, generation timing and charged fields, with links to strat_units, basins_petroleum (province and fields). |
 | name_variants.csv | 41 | Other spellings of a record's name found in the sources. |
-| change_log.csv | 280 | One row per change to the tables. |
+| change_log.csv | 284 | One row per change to the tables. |
 
 ## How tables link
 
