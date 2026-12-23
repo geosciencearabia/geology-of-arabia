@@ -53,3 +53,12 @@ Draft records. Each row was read against its paper; page, table or figure is in 
 
 ### Fixes
 - One Jordan reflectance value (0.6-0.7% Rr) was dropped before release because the paper gives it for northern Sinai, not Jordan.
+
+## reservoir_properties
+
+- Rows: see README. Sources: 36 papers. Porosity, permeability and net-to-gross values as the papers state them for a named unit, field or interval; the interval or facies is in the note.
+- Values a paper takes from earlier work are marked medium confidence with the cited author in the note. Analogue values from outside the Arabian Plate, model inputs and log-method calibrations were left out.
+- Checks run: links to strat_units, basins_petroleum (fields) and references; every number in value found in its paper's text; page checked for each statement.
+
+### Fixes
+- A deep-gas Unayzah value from a paper set aside earlier as technique-only (azimuthal VSP imaging) was dropped, so the table uses only the cited papers.

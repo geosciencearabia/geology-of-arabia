@@ -47,6 +47,7 @@ Status: draft. Every record has record_status = draft until you review it.
 | biozones.csv | 144 | Biozones and palynozones (zone, fossil group, stated age, host unit). |
 | fossils.csv | 236 | Fossil taxa described from Arabian units, with taxon status (new species or genus, described, recorded). |
 | geochemistry.csv | 122 | Organic and isotope geochemistry values (TOC, HI, Tmax, vitrinite reflectance, carbon, oxygen and strontium isotopes and others) with material, statistic and method. |
+| reservoir_properties.csv | 79 | Reservoir porosity, permeability and similar properties by field and unit. |
 | name_variants.csv | 57 | Other spellings of a record's name found in the sources. |
 | change_log.csv | 438 | One row per change to the tables. |
 
@@ -61,6 +62,7 @@ Status: draft. Every record has record_status = draft until you review it.
 - biozones.unit_id → strat_units; region_id → regions.
 - fossils.unit_id → strat_units.
 - geochemistry.unit_id → strat_units; field_id → basins_petroleum (fields).
+- reservoir_properties.unit_id → strat_units; field_id → basins_petroleum (fields).
 - name_variants.record_id → the record in name_variants.table_name. Every ref_id → references.
 
 ## How records were checked
