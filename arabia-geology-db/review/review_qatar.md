@@ -46,3 +46,8 @@ No fixes were needed after the read-back.
 
 - Arab Formation, Arab-D member and Cretaceous units other than the Wasia Group and Shu'aiba are not yet added for Qatar.
 - No coordinates: the papers give well names and section maps only.
+
+## Re-review, 2026-12-23
+- GeoArabia-sourced Qatar rows: names and numbers checked against the papers. No number flags. The name flags are only wording.
+- REF026 (Minerals Yearbook 2020-21): the 10 fields and 4 quarry and mine records match Table 2 in names, companies and onshore or offshore. The online copy did not settle whether the crude petroleum rows are on p. 62.6 or p. 62.7, so the recorded page is kept.
+- No changes needed. Review clean.
