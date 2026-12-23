@@ -43,6 +43,7 @@ Status: draft. Every record has record_status = draft until you review it.
 | geohazards.csv | 4 | Volcanic eruptions and unrest, earthquakes, and karst and sinkholes. |
 | geosites.csv | 81 | Type and reference sections, measured sections, outcrops and reference wells that a source singles out, with the coordinates the source prints (blank where it prints none). |
 | petroleum_systems.csv | 28 | USGS total petroleum systems: code, source rock, reservoir, seal, trap type, generation timing and charged fields, with links to strat_units, basins_petroleum (province and fields). |
+| sequence_stratigraphy.csv | 607 | Sequences, sequence boundaries and maximum flooding surfaces (MFS) from the papers, with the naming scheme, stated age, model age in Ma where given, host unit and value_type (stated, interpreted, tentative or model age). |
 | name_variants.csv | 57 | Other spellings of a record's name found in the sources. |
 | change_log.csv | 438 | One row per change to the tables. |
 
@@ -53,6 +54,7 @@ Status: draft. Every record has record_status = draft until you review it.
 - geochronology.linked_feature_id and geohazards.linked_feature_id → terranes, structures or igneous_metamorphic.
 - minerals.commodity_id and basins_petroleum.commodity_ids → lu_commodities.
 - petroleum_systems.basin_id → basins_petroleum (province); source_unit_ids, reservoir_unit_ids, seal_unit_ids → strat_units; charged_field_ids → basins_petroleum (fields). Several IDs are separated by ;.
+- sequence_stratigraphy.unit_id → strat_units; region_id → regions.
 - name_variants.record_id → the record in name_variants.table_name. Every ref_id → references.
 
 ## How records were checked

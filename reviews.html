@@ -18,7 +18,7 @@
 </section></main>
 <script src="viewer.js"></script>
 <script>
-var FILES={SAU:"review_saudi_arabia.md",YEM:"review_yemen.md",OMN:"review_oman.md",ARE:"review_united_arab_emirates.md",QAT:"review_qatar.md",BHR:"review_bahrain.md",KWT:"review_kuwait.md",JOR:"review_jordan.md",IRQ:"review_iraq.md",SYR:"review_syria.md",IRN:"review_iran.md",TUR:"review_turkey.md",LBN:"review_lebanon.md"};
+var FILES={SAU:"review_saudi_arabia.md",YEM:"review_yemen.md",OMN:"review_oman.md",ARE:"review_united_arab_emirates.md",QAT:"review_qatar.md",BHR:"review_bahrain.md",KWT:"review_kuwait.md",JOR:"review_jordan.md",IRQ:"review_iraq.md",SYR:"review_syria.md",IRN:"review_iran.md",TUR:"review_turkey.md",LBN:"review_lebanon.md",NEW:"review_new_tables.md"};
 function inline(s){s=esc(s);return s.replace(/\*\*([^*]+)\*\*/g,"<b>$1</b>").replace(/`([^`]+)`/g,"<code>$1</code>")}
 function md(t){var L=t.split(/\r?\n/),o=[],i=0,inl=false;
  function cl(){if(inl){o.push("</ul>");inl=false}}
@@ -35,7 +35,7 @@ function md(t){var L=t.split(/\r?\n/),o=[],i=0,inl=false;
   i++}
  cl();return o.join("\n")}
 loadAll(["lu_countries"]).then(function(D){var s=document.getElementById("rep");
- s.innerHTML=D.lu_countries.rows.filter(function(r){return FILES[r.country_code]}).map(function(r){return '<option value="'+esc(r.country_code)+'">'+esc(r.name_en)+'</option>'}).join("");
+ s.innerHTML=D.lu_countries.rows.filter(function(r){return FILES[r.country_code]}).map(function(r){return '<option value="'+esc(r.country_code)+'">'+esc(r.name_en)+'</option>'}).join("")+'<option value="NEW">Tables from articles</option>';
  var h=decodeURIComponent(location.hash.slice(1));if(FILES[h])s.value=h;
  s.onchange=function(){location.hash=s.value;load()};load()});
 function load(){var c=document.getElementById("rep").value;
