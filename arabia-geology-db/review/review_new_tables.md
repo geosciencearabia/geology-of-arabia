@@ -26,3 +26,20 @@ Draft records. Each row was read against its paper; page, table or figure is in 
 - Qatar dinocyst zones (REF119): Table 3 page corrected to p. 684.
 - Lisan formation zones (REF092): page set to p. 529-530, where the formation and its zones are named.
 - Haima palynozones 1108 and 1003 (REF068): ics_period now covers both periods named in the stated ages.
+- Ordovician graptolite zones (REF195): the row "artus Zone (upper part)" was wrong; the paper places the Welsh Hope Shale, not the Oman core, in that zone. Replaced by the murchisoni Zone for Ghaba-1 core 22 (Figure 6, p. 88-89); the Baqlah-1 row now reads mid-Darriwilian as in Figure 8.
+- Added after the first push: three Khuff brachiopod assemblage zones of Interior Oman (cited in REF145) and the Borelis melo melo Local Range Zone of the Dam Formation, Qatar (REF111).
+
+## fossils
+
+- Rows: see README. Sources: 15 papers. Systematic papers give one row per taxon (Jurassic gastropods of central Saudi Arabia, Oman Cretaceous and Jurassic ammonites, Khuff nautiloids, brachiopods and conodont, new Zagros fusulinids, a new Socotra foraminifer); assemblage papers give one row per taxon per member or sample (Khuff foraminifers and algae, Khuff ostracods, Rann Formation trilobites and conodonts).
+- taxon_status keeps the paper's own words (new species, new genus, recorded, cf., aff., open nomenclature). Ages are those the paper gives for the occurrence or, where marked, the species range it cites.
+- Checks run: links to strat_units and references; stated age words against ics_period; duplicates by taxon, source, unit and locality; each taxon checked on its cited page.
+- Two papers (REF208, REF263) and one more (REF227) came from text without page breaks; their pages were taken from the running page footers.
+
+### Fixes
+- Kosmomphalus reticulatus (REF103): an author name added by mistake was removed.
+- Colpomphalus tuwayquensis (REF103): a note on a preoccupied name belonged to another taxon (Delpey's C. altus) and was removed.
+- Khuff foraminifers (REF132): author citations restored as printed ("in" citations, diacritics); the Ash Shiqqah entry kept as "hemigordiids" as printed.
+- Conodont "Jinogondolella" cf. altaduensis (REF135): age set to not known; the Capitanian age the paper cites for the genus elsewhere is in the note.
+- Khuff ostracods (REF134): upper Khartam age reworded to "Triassic (Table 1)".
+- Thambites planus (REF208): status reworded to "recorded (described)"; the paper does not claim the first Oman record.
