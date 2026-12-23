@@ -44,3 +44,8 @@ NV042,Ash Shiqqah Member,Unayzah member (of the Khuff Formation),strat_units,SU2
 NV043,Muwaqqar Formation,Muwaqqar Chalk-Marl Formation,strat_units,SU315,REF207,p. 36,draft,high,yes,2026-12-23,
 NV044,Umm Rijam Formation,Umm Rijam Chert-Limestone Formation,strat_units,SU316,REF207,p. 36,draft,high,yes,2026-12-23,
 NV045,Jabal Malaqet,Jabal Malaqat,structures,STR077,REF170,p. 117,draft,high,yes,2026-12-23,
+NV046,Khanasir Member,Khanasir Limestone Member,strat_units,SU296,REF120,p. 699,draft,high,yes,2026-12-23,
+NV047,Hajajah Member,Hajajah Limestone Member,strat_units,SU297,REF120,p. 699,draft,high,yes,2026-12-23,
+NV048,Lina Member,Lina Shale Member,strat_units,SU298,REF120,p. 699,draft,high,yes,2026-12-23,
+NV049,Wajid Group,Wajid Sandstone,strat_units,SU378,REF259,p. 49,draft,high,yes,2026-12-23,
+NV050,Juwayl Formation,Juwayl Member (of the Wajid Formation),strat_units,SU382,REF224,p. 97,draft,high,yes,2026-12-23,
