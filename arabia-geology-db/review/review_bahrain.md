@@ -45,3 +45,7 @@ No fixes were needed after the read-back.
 
 - The Willis (1967) units (REF028) and the new Rus Formation records are not linked: REF028 uses descriptive names only.
 - The PDF of REF268 is not in references/ (download blocked).
+
+## Re-review, 2026-12-23
+- Names and numbers checked against the cited papers where a text is held: no flags.
+- No changes needed. Review clean.
