@@ -32,13 +32,14 @@ First review run: 0 problems. The read-back of the source found 2 records whose 
 
 ## Second pass, 2026-12-23: full-text audit and GeoArabia papers
 
-- Records added from GeoArabia papers: basins_petroleum 5, correlation 1, geosites 4, regional_stratigraphy 8, regions 3, strat_units 12 (33 rows).
+- Records added from GeoArabia papers: basins_petroleum 5, correlation 1, geosites 5, regional_stratigraphy 8, regions 3, strat_units 12 (34 rows).
 - Sources: REF062 (Louis Christian, 1997); REF227 (Vladimir I. Davydov, 2013); REF237 (Afshin Zohdi, 2013); REF247 (Bijan Beiranvand, 2014); REF255 (Afshin Zohdi, 2014). Each paper's text was read and each value read back against the cited page; a script then checked that every record's name occurs on the pages it cites, and each flag was checked by hand.
 - The first-pass gap (Iran units with country not known, from REF038) is partly filled: Iranian Zagros sections now give the Dalan Formation and its members, Faraghan, Zard-Kuh, Kangan, Ilam, Gurpi with the Emam Hassan Member, Jahrum and Razak formations, all with country IRN.
 - The Mobarak Formation paper (REF176) was first cited and then removed: its sections are in the Alborz Mountains, outside the Arabian Plate. Logged in change_log.csv.
 - The Permian laterite paper (REF180) was also removed: its sections are in northern Iran and western Karakoram, outside the Arabian Plate. Logged in change_log.csv.
 - Third pass (all cited papers): the Faraghun, Finu and Genow anticline sections of the Jahrum Formation with coordinates (REF255).
 - Fields added from the table of super-giant Middle East oil fields (REF062), with primary reservoir and rounded recoverable oil: Ahwaz, Marun, Gachsaran, Kuh-e Mand and Agha Jari.
+- Recheck of first-pass papers: the Khush Anticline section with coordinates (REF237).
 - Review re-run on the whole database: links, duplicates, ages against lu_ics_timescale, blank text cells, record control: 0 problems.
 - Coordinates: none added unless the source prints them.
 

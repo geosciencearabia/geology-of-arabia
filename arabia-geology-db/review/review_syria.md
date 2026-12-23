@@ -34,11 +34,12 @@ First review run: 0 problems. The read-back of both sources found 3 sets of reco
 
 ## Second pass, 2026-12-23: full-text audit and GeoArabia papers
 
-- Records added from GeoArabia papers: basins_petroleum 3, correlation 13, geohazards 1, igneous_metamorphic 1, name_variants 8, petroleum_systems 2, regional_stratigraphy 31, regions 5, strat_units 36, structures 16 (116 rows).
+- Records added from GeoArabia papers: basins_petroleum 3, correlation 13, geohazards 1, geosites 9, igneous_metamorphic 1, name_variants 8, petroleum_systems 2, regional_stratigraphy 31, regions 5, strat_units 36, structures 16 (125 rows).
 - Sources: REF065 (W. Norman Kent, 1997); REF087 (Graham Brew, 1999); REF110 (Graham Brew, 2001); REF149 (Cécile Caron, 2007); REF150 (Kinga Hips, 2007); REF185 (Mikhail Mouty, 2010); REF205 (Steven A. Bowman, 2011); REF214 (Hussam Ghanem, 2012); REF238 (Hussam Ghanem, 2013); REF250 (Amer Ghabra, 2014). Each paper's text was read and each value read back against the cited page; a script then checked that every record's name occurs on the pages it cites, and each flag was checked by hand.
 - The first-pass gaps on Syria units, ages and petroleum systems are now partly filled: the 2001 GeoArabia synthesis by Brew et al. (REF110) and the Triassic subdivision by Mouty and Gout (REF185) are used.
 - Coastal Range, northwest Syria: Aptian to Lower Turonian formations for the north and south ranges (Bab Janneh, Ain Elbeida, Blaatah, Slenfeh, Bab Abdallah, Hannafiyah, Aramo) with their ages and order from REF238.
 - Third pass (all cited papers): the Kurrachine Dolomite and Kurrachine Anhydrite (REF150) and the Late Cretaceous east-west faults of the Sinjar - Abd el Aziz area (REF087).
+- Recheck of first-pass papers: the Dolaa 1 reference well (REF185) and eight Coastal Range sections (REF238); two have printed coordinates that are not valid and are left blank.
 - Review re-run on the whole database: links, duplicates, ages against lu_ics_timescale, blank text cells, record control: 0 problems.
 - Coordinates: none added unless the source prints them.
 
