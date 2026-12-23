@@ -31,3 +31,20 @@ First review run: 0 problems. The read-back of REF040 found 3 records to correct
 - The USGS Minerals Yearbook 2020-21 Turkey chapter did not load, and the 2016 chapter does not say which sites are on the Arabian Plate, so no Turkish mines or other fields were added.
 - Mardin Group and Sabunsuyu Formation have no age in the source; Karababa members A, B and C are in its note, not separate records.
 - No Turkish igneous rocks, aquifers, ages, geohazards, geosites, coordinates or Arabic names; no PDFs or outlines (downloads blocked).
+
+## Second pass, 2026-12-23: full-text audit and GeoArabia papers
+
+- Records added from GeoArabia papers: correlation 9, igneous_metamorphic 1, regional_stratigraphy 7, regions 1, strat_units 8, structures 1 (27 rows).
+- Sources: REF108 (Geert Konert, 2001); REF109 (Martin A. Ziegler, 2001). Each paper's text was read and each value read back against the cited page; a script then checked that every record's name occurs on the pages it cites, and each flag was checked by hand.
+- The first-pass gap (Turkey only from the Çemberlitaş field) is partly filled: Paleozoic formations of southeast Turkey from REF108 (Koruk, Sosink, Bedinan, Dadas, Hazro, Kayayolu, Kas) with their plate-wide equivalents, the Cudi Group, the Kastel Trench and the Kocali Complex from REF109.
+- Review re-run on the whole database: links, duplicates, ages against lu_ics_timescale, blank text cells, record control: 0 problems.
+- Coordinates: none added unless the source prints them.
+
+### Fixes
+
+No fixes were needed after the read-back.
+
+### Still open
+
+- Ages of several Turkish units come from the time section in which the source names them; those records have medium confidence.
+- The Karababa Formation (SU147) has other ages in REF109 (Turonian, or Coniacian to early Campanian); the existing record from REF040 is left as it is.

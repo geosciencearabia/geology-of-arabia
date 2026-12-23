@@ -32,3 +32,12 @@ COR030,SU179,Dhruma Formation (middle and upper parts),SU010,SAU,equivalent,REF1
 COR031,SU188,Dam Formation,SU026,SAU,same formation,REF111,p. 9,draft,high,yes,2026-12-23,"Type locality Jabal al Lidam, Saudi Arabia, about 60 km west of Dhahran; about 90 m there."
 COR032,SU192,Khuff Formation,SU191,ARE,age equivalent (outcrop of the subsurface Khuff),REF178,p. 125,draft,high,yes,2026-12-23,
 COR033,SU215,Pabdeh Formation (foredeep shale),SU141,IRN,lateral facies equivalent,REF237,p. 49,draft,high,yes,2026-12-23,Toward Coastal Fars the Jahrum grades into Pabdeh shales.
+COR034,SU217,Burj Formation,SU158,SYR,equivalent (same Middle Cambrian carbonate platform),REF108,p. 415,draft,high,yes,2026-12-23,"Also Burj Formation of Jordan and Saudi Arabia, Mila Formation of northeast Iran and 'Cambrian Dolomite' of southwest Iran."
+COR035,SU217,Burj Limestone Group,SU099,JOR,equivalent (same Middle Cambrian carbonate platform),REF108,p. 415,draft,high,yes,2026-12-23,The source says Burj Formation in Jordan.
+COR036,SU218,Saq Formation,SU001,SAU,equivalent (same clastic apron),REF108,p. 418,draft,high,yes,2026-12-23,Also Disi and Umm Ishrin formations (Jordan) and Khanasar Formation (Syria).
+COR037,SU219,Swab Formation,SU159,SYR,equivalent (deeper-marine Ordovician shales),REF108,p. 418,draft,high,yes,2026-12-23,
+COR038,SU219,Zardkuh Formation,SU205,IRN,equivalent (deeper-marine Ordovician shales),REF108,p. 418-419,draft,high,yes,2026-12-23,Spelled Zardkuh in this source and Zard-Kuh in REF227.
+COR039,SU220,Qusaiba Member,SU030,SAU,equivalent (Silurian shales),REF108,p. 421,draft,high,yes,2026-12-23,"The source lists Qusaiba shale (Saudi Arabia), Mudawwara (Jordan), Sahmah (Oman), Abba (Syria), Dadas (Turkey) and Gahkum (Iran)."
+COR040,SU220,Sahmah Formation,SU065,OMN,equivalent (Silurian shales),REF108,p. 421,draft,high,yes,2026-12-23,
+COR041,SU220,Gahkum Formation,SU137,IRN,equivalent (Silurian shales),REF108,p. 421,draft,high,yes,2026-12-23,Spelled Ghakum and Gahkum in the source.
+COR042,SU221,Jubah Formation,,SAU,lateral equivalent (replaced northward by),REF108,p. 422,draft,high,yes,2026-12-23,Continental Middle and Late Devonian clastics of Saudi Arabia pass north into the mixed marine Hazro and Kayayolu formations.
