@@ -33,6 +33,7 @@
 </section>
 <section>
  <h2>Record counts by country and table</h2>
+ <p class="note">A row that names several countries (codes joined by ";") is counted under each of them, so the country columns can add up to more than All.</p>
  <div class="wrap"><table id="counts"></table></div>
  <p class="note">Rows with no country of their own are counted through their linked record (regional succession through its region, correlation through its unit, name variants through the named record). Map units carry no country. Lookup tables, references and the change log are not counted by country.</p>
 </section>
@@ -51,7 +52,7 @@ loadAll(TABLES).then(function(d){D=d;IDC=buildCountryIndex(D);
  fillCols();render();
  try{drawMap()}catch(e){el("mapinfo").innerHTML='<span class="err">The map could not be drawn: '+esc(e.message)+'</span>'}
 }).catch(function(e){el("info").innerHTML='<span class="err">Could not load the data: '+esc(e.message)+'. Open this page through a web server (for example GitHub Pages), not as a local file.</span>'});
-function rowsFor(n,c){var p=D[n];return p.rows.filter(function(r){if(!c)return true;var k=rowCountry(n,r,D,IDC);return k===c})}
+function rowsFor(n,c){var p=D[n];return p.rows.filter(function(r){if(!c)return true;var k=rowCountry(n,r,D,IDC);return k===c||(typeof k==="string"&&k.split(";").indexOf(c)>=0)})}
 function fillTables(){var c=el("country").value,ts=el("table"),old=ts.value;
  ts.innerHTML=TABLES.filter(function(n){return !c||!LOOKUP[n]}).map(function(n){var k=rowsFor(n,c).length;return '<option value="'+n+'">'+n+' ('+k+')</option>'}).join("");
  if([].some.call(ts.options,function(o){return o.value===old}))ts.value=old;fillCols()}

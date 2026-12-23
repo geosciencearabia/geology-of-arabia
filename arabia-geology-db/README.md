@@ -5,7 +5,7 @@ Status: draft. Every record has record_status = draft until you review it.
 ## Conventions
 
 - One CSV per table, UTF-8, first row is the header. IDs are fixed text keys (e.g. SU001) so the tables load into PostgreSQL unchanged.
-- country_code is the ISO alpha-3 code from lu_countries. Coordinates are WGS84 latitude/longitude in decimal degrees; outlines and points are also given as WKT in geometry_wkt.
+- country_code is the ISO alpha-3 code from lu_countries; a record that its source states for several countries (a regional surface or zone) holds several codes joined by ";" (20 rows: biozones 5, fossils 1, minerals 1, petroleum_systems 1, sequence_stratigraphy 11, structures 1), and "not known" where the source gives no country. Most "not known" rows are Arabian Plate-wide sequence charts, which belong to no single country. Coordinates are WGS84 latitude/longitude in decimal degrees; outlines and points are also given as WKT in geometry_wkt.
 - Text that the source does not give is written 'not known'; a field that does not apply to the record (e.g. rock type of an orogeny) is 'not applicable'. An empty number or geometry cell means not known; an empty link-ID column means no link.
 - Apostrophes in names are written as straight ' even where the source prints a curly one.
 - name_ar / *_ar columns are filled only where a source gives the Arabic name (so far only lu_countries).
