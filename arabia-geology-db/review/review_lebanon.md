@@ -32,8 +32,8 @@ First review run: 0 problems. The read-back of REF041 found 3 records to correct
 
 ## Second pass, 2026-12-23: full-text audit and GeoArabia papers
 
-- Records added from GeoArabia papers: none (0 rows).
-- Sources: none. Each paper's text was read and each value read back against the cited page; a script then checked that every record's name occurs on the pages it cites, and each flag was checked by hand.
+- Records added from GeoArabia papers: igneous_metamorphic 1, strat_units 2 (3 rows).
+- Sources: REF109 (Martin A. Ziegler, 2001). Each paper's text was read and each value read back against the cited page; a script then checked that every record's name occurs on the pages it cites, and each flag was checked by hand.
 - Lebanon now has stratigraphy: the Jurassic Kesrouane Formation with its Chouane dolomite member, and the late Oxfordian to Barremian alkali-basalt magmatism, from REF109.
 - Review re-run on the whole database: links, duplicates, ages against lu_ics_timescale, blank text cells, record control: 0 problems.
 - Coordinates: none added unless the source prints them.
