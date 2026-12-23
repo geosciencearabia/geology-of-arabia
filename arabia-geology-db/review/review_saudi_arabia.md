@@ -73,3 +73,11 @@ No fixes were needed after the read-back.
 - Afif terrane (new, REF115) and TER002 Afif province (REF005) may cover the same area; not merged.
 - Hanifa reference section: the figure caption and the text of REF160 give two longitudes; the caption value is used and the other is in notes.
 - Other Saudi GeoArabia papers are cited but not yet used for records.
+
+## Re-review, 2026-12-23
+- GeoArabia-sourced Saudi rows: every name and every number checked against the cited paper's text. One flag, RP0086, is a unit conversion from 10 Darcy to 10,000 mD, which its notes already state.
+- REF010 (Minerals Yearbook 2022): all 15 fields and 16 mine records match Table 2 and the p. 59.4 narrative (names, operators, regions, onshore/offshore).
+- REF004 (PP 560-D): all 28 unit ages match the contents. The online text confirms Saq Sandstone begins on p. D20 as recorded. The other page numbers could not be read in the online copy.
+- Links completed: SEQ0371 Sudair SB now links the Khuff Formation and Sudair Shale; RP0038 (Khuff-C porosity, Ghawar) now links the Khuff Formation.
+- Blanks filled from the source's own words: rock_type for 13 Shield samples named by rock in REF115 (gneiss, leucogranite, tonalite, granodiorite, rhyolite, dacite), and for 6 Harrat Rahat ages from their units' names in REF009 (basalt, trachyte, hawaiite). Units bsof, bnof and bcef have no rock name in the source and stay "not known".
+- Review re-run: clean.

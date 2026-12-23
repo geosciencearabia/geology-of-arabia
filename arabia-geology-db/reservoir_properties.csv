@@ -36,7 +36,7 @@ RP0034,porosity,3-10 (primary),%,range,SU458,,SYR,not known,REF110,p. 573,draft,
 RP0035,porosity,up to 25,%,maximum,,,SYR,not known,REF110,p. 573,draft,high,yes,2026-12-22,"Upper Carboniferous Makada sandstones, sealed by Permian shales; Makada not yet in strat_units."
 RP0036,porosity,> 20,%,typical,,,ARE,core analysis,REF112,p. 31,draft,high,yes,2026-12-22,"Oxfordian-Kimmeridgian reservoir units, offshore Abu Dhabi; permeability more than 1,000 mD."
 RP0037,permeability,"> 1,000",mD,typical,,,ARE,core analysis,REF112,p. 31,draft,high,yes,2026-12-22,"Oxfordian-Kimmeridgian reservoir units, offshore Abu Dhabi, improved by dissolution."
-RP0038,porosity,about 30 to < 5,%,range,,FLD004,SAU,not known,REF114,p. 81,draft,high,yes,2026-12-22,"Khuff-C reservoir, Ghawar field; 5% is the economic cut-off."
+RP0038,porosity,about 30 to < 5,%,range,SU005,FLD004,SAU,not known,REF114,p. 81,draft,high,yes,2026-12-22,"Khuff-C reservoir, Ghawar field; 5% is the economic cut-off."
 RP0039,porosity,12,%,average,,,OMN,not known,REF121,p. 726,draft,medium,yes,2026-12-22,"Correlative rocks (packstone and wackestone) of the Murshid structure, southern Oman."
 RP0040,porosity,"19.3 (max 36, min 1.5)",%,mean of 344 plugs,SU404,,OMN,core plug measurement,REF122,p. 171,draft,high,yes,2026-12-22,"Qishn Formation limestones, Haushi-Huqf outcrop."
 RP0041,permeability,"6.36 (max 58.2, min 0.12)",mD,mean,SU404,,OMN,core plug measurement,REF122,p. 171,draft,high,yes,2026-12-22,Qishn Formation limestones; two extreme values (168 and 680 mD) excluded.
