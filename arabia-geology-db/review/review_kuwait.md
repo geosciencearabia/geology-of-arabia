@@ -35,9 +35,10 @@ First review run: 2 age flags (Kuwait Group, Dibdibba Formation) caused by Pleis
 
 ## Second pass, 2026-12-23: full-text audit and GeoArabia papers
 
-- Records added from GeoArabia papers: regional_stratigraphy 5, regions 1, strat_units 5 (11 rows).
-- Sources: REF058 (Samir Yousif, 1997). Each paper's text was read and each value read back against the cited page; a script then checked that every record's name occurs on the pages it cites, and each flag was checked by hand.
+- Records added from GeoArabia papers: geochronology 3, regional_stratigraphy 11, regions 2, strat_units 10, structures 2 (28 rows).
+- Sources: REF046 (George J. Carman, 1996); REF058 (Samir Yousif, 1997); REF080 (Abdul Aziz Al-Fares, 1998). Each paper's text was read and each value read back against the cited page; a script then checked that every record's name occurs on the pages it cites, and each flag was checked by hand.
 - New Kuwait units: the Jurassic subsurface succession (Marrat, Dhruma, Sargelu, Najmah, Gotnia) and the Gotnia Basin, from REF058.
+- Offshore Lower to Middle Cretaceous order (Makhul, Minagish, Ratawi with two members, Zubair, Shu'aiba, Burgan) and nannofossil ages for the Zubair and Burgan from REF080; the Ahmadi Ridge and Burgan Graben from REF046.
 - Review re-run on the whole database: links, duplicates, ages against lu_ics_timescale, blank text cells, record control: 0 problems.
 - Coordinates: none added unless the source prints them.
 
@@ -49,3 +50,5 @@ No fixes were needed after the read-back.
 
 - The Hith Anhydrite (SU085) is not placed in the new Jurassic order: the paper read does not state its position against the Gotnia.
 - Neutral Zone fields still have no country (first pass).
+- Ahmadi Ridge (REF046) and the Ahmadi structure (STR017) may be one feature; not merged.
+- Makhul and Minagish ages are not stated in REF080.
