@@ -70,3 +70,11 @@ COR068,SU021,Qahlah and Simsima formations,,ARE,correlated (biostratigraphy and 
 COR069,SU021,Sharwayn Formation,,YEM,correlated,REF120,p. 699,draft,high,yes,2026-12-23,Hadramawt and Dhofar.
 COR070,SU382,"Unayzah C member (lower Unayzah Formation), with the lower Juwayl",,SAU,equivalent (lower part),REF224,p. 97,draft,high,yes,2026-12-23,Subsurface of eastern and central Saudi Arabia.
 COR071,SU382,"Unayzah B member (lower Unayzah Formation), with the upper Juwayl",,SAU,equivalent (upper part),REF224,p. 97,draft,high,yes,2026-12-23,
+COR072,SU403,Lekhwair and Lower Kharaib formations (Interior Oman),,OMN,equivalent,REF122,p. 153,draft,high,yes,2026-12-23,
+COR073,SU404,Upper Kharaib to Lower Shu'aiba (Interior Oman reservoirs),,OMN,equivalent (Sequences II to IV),REF122,p. 153,draft,high,yes,2026-12-23,
+COR074,SU400,Sturtian glaciogenic successions,,not known,possible correlation,REF124,p. 17,draft,high,yes,2026-12-23,
+COR075,SU402,Marinoan glaciogenic successions,,not known,possible correlation,REF124,p. 17,draft,high,yes,2026-12-23,
+COR076,SU411,"Gap between the Ghubrah and Fiq formations, Al Jabal al-Akhdar",,OMN,fills the stratigraphic gap (unconformity),REF166,p. 45,draft,high,yes,2026-12-23,The Mirbat succession is believed to largely fill the time of the Ghubrah-Fiq unconformity.
+COR077,SU427,Khuff Formation,,not known,outcrop equivalent,REF235,p. 135,draft,high,yes,2026-12-23,
+COR078,SU430,Sudair Formation,,not known,outcrop equivalent,REF199,p. 69,draft,high,yes,2026-12-23,Northeast Oman.
+COR079,SU431,Jilh Formation,,not known,outcrop equivalent,REF217,p. 85,draft,high,yes,2026-12-23,
