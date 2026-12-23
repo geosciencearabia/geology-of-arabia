@@ -28,3 +28,20 @@ First review run: 1 duplicate name, because Abu Sa'afah oilfield now has two rec
 - Bahrain field (Awali) is not linked to a petroleum system: no source read assigns it to one.
 - Limestone quarries are mentioned in REF029 text without locations, so none were added.
 - No Bahrain igneous records, ages, geohazards, geosites, coordinates or Arabic names; no PDFs or outlines.
+
+## Second pass, 2026-12-23: full-text audit and other full-text sources
+
+- No GeoArabia paper in the folder is about Bahrain, so a search was made for other full-text sources.
+- Records added from REF268 (Amer, Skyttä, Ojala and Heilimo 2023, Rus Formation of Bahrain; open repository copy of the accepted manuscript, CC BY-NC-ND): geosites 1, references 1, regional_stratigraphy 3, regions 1, strat_units 3 (9 rows).
+- The PDF could not be downloaded here, so its text was read through a page fetch and every value was checked against a short verbatim excerpt with its page. Pages cited are those of the accepted manuscript.
+- Geosite: the Horse Racing Club outcrop, with the coordinates the paper prints, converted to decimal degrees and checked inside a rough Bahrain box.
+- Review re-run on the whole database: links, duplicates, ages against lu_ics_timescale, blank text cells, record control: 0 problems.
+
+### Fixes
+
+No fixes were needed after the read-back.
+
+### Still open
+
+- The Willis (1967) units (REF028) and the new Rus Formation records are not linked: REF028 uses descriptive names only.
+- The PDF of REF268 is not in references/ (download blocked).
