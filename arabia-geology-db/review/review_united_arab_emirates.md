@@ -32,3 +32,21 @@ First review run: 0 problems. The review re-read found 5 minerals whose emirate 
 - The three petroleum systems carry only names, province and assessment units; the summary sheets give no source, reservoir, seal, trap or timing, and name no fields.
 - Rub Al Khali Basin province (BAS019) spans several countries; country not set.
 - No UAE geohazards, groundwater, geosites, terranes, ages, coordinates or Arabic names yet; no PDFs or outlines.
+
+## Second pass, 2026-12-23: full-text audit and GeoArabia papers
+
+- Records added from GeoArabia papers: basins_petroleum 1, correlation 1, geosites 2, regional_stratigraphy 6, regions 2, strat_units 14, structures 4 (30 rows).
+- Sources: REF042 (Mohammed S. Al Silwadi, 1996); REF072 (Samir R. Azer, 1998); REF075 (M. Atef Noweir, 1998); REF093 (M. Atef Noweir, 2000); REF116 (Graham Evans, 2002); REF141 (Abdulrahman S. Alsharhan, 2006); REF178 (Florian Maurer, 2009); REF209 (Richard A. Fortey, 2011). Each paper's text was read and each value read back against the cited page; a script then checked that every record's name occurs on the pages it cites, and each flag was checked by hand.
+- The first-pass gap on UAE stratigraphy is partly filled: Khuff and Bih formations (Permian-Triassic), Arab Formation with members A-C and the Hith Formation (offshore Abu Dhabi), Maastrichtian-Eocene units of the Faiyah Range, and the Ordovician Rann Formation with three members.
+- Jabal Ar Raan has the only coordinates added: the source prints them in degrees, minutes and seconds; they were converted and checked against a rough UAE box.
+- Review re-run on the whole database: links, duplicates, ages against lu_ics_timescale, blank text cells, record control: 0 problems.
+- Coordinates: none added unless the source prints them.
+
+### Fixes
+
+No fixes were needed after the read-back.
+
+### Still open
+
+- Jabal Hafit is described by two papers (REF093, REF170); both views are in the record.
+- Sabkha, Thamama and other UAE papers are cited but not yet used for records.
