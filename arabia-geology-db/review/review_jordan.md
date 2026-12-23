@@ -41,11 +41,12 @@ First review run: 0 problems after the age check word list was extended. The rea
 
 ## Second pass, 2026-12-23: full-text audit and GeoArabia papers
 
-- Records added from GeoArabia papers: correlation 6, geochronology 4, geosites 5, igneous_metamorphic 2, name_variants 2, regional_stratigraphy 20, regions 3, strat_units 29 (71 rows).
-- Sources: REF207 (John H. Powell, 2011); REF231 (Michael H. Stephenson, 2013); REF252 (John H. Powell, 2014); REF260 (John H. Powell, 2015). Each paper's text was read and each value read back against the cited page; a script then checked that every record's name occurs on the pages it cites, and each flag was checked by hand.
+- Records added from GeoArabia papers: correlation 6, geochronology 6, geosites 7, igneous_metamorphic 2, name_variants 2, regional_stratigraphy 23, regions 4, strat_units 32 (82 rows).
+- Sources: REF173 (Harald G. Dill, 2009); REF207 (John H. Powell, 2011); REF218 (John H. Powell, 2012); REF231 (Michael H. Stephenson, 2013); REF242 (Mohammad Alqudah, 2014); REF252 (John H. Powell, 2014); REF260 (John H. Powell, 2015); REF262 (Mohammad Ali Hussein, 2015). Each paper's text was read and each value read back against the cited page; a script then checked that every record's name occurs on the pages it cites, and each flag was checked by hand.
 - Geosites: Saramuj and Umm Ghaddah type sections and the Jafr-1 well reference section, with coordinates from REF260; Salib and Umm Irna type sections without coordinates.
 - New units: the Cambrian Ram Group (Salib, Burj with three members, Abu Khusheiba, Umm Ishrin) from REF252, the Ediacaran Araba Complex (Safi Group, Saramuj, Haiyala, Umm Ghaddah) from REF260, and the Permian Umm Irna Formation from REF231. The Burj Formation and Saramuj Formation are linked to the PP 560-I records (SU099, SU096) as the same units.
 - Cretaceous to Eocene outcrop order for central and south Jordan from REF207: Kurnub (Aarda, Subeihi), six Ajlun formations, the Belqa formations with the Amman Silicified Limestone and Al Hisa Phosphorite, and the Dana Conglomerate; group ages from that paper are kept beside the PP 560-I ages as geochronology records.
+- Third pass (all cited papers): the Mujib Chalk, Tafilah and Dhiban Chalk members of the Wadi Umm Ghudran Formation (REF218), oil shale ages from nannofossils and cores (REF242, REF262, REF253, REF243), and the Jerash and Sultani reference sections (REF173).
 - Review re-run on the whole database: links, duplicates, ages against lu_ics_timescale, blank text cells, record control: 0 problems.
 - Coordinates: none added unless the source prints them.
 

@@ -38,10 +38,11 @@ First review run: 8 empty ics_period cells (allowed, since Precambrian and unkno
 
 ## Second pass, 2026-12-23: full-text audit and GeoArabia papers
 
-- Records added from GeoArabia papers: correlation 2, geosites 1, name_variants 2, regional_stratigraphy 10, regions 1, strat_units 5 (21 rows).
-- Sources: REF081 (Joe Brannan, 1999); REF189 (Mike H. Stephenson, 2010); REF206 (Mike H. Stephenson, 2011). Each paper's text was read and each value read back against the cited page; a script then checked that every record's name occurs on the pages it cites, and each flag was checked by hand.
+- Records added from GeoArabia papers: basins_petroleum 2, correlation 2, geosites 1, name_variants 2, petroleum_systems 2, regional_stratigraphy 10, regions 1, strat_units 5 (25 rows).
+- Sources: REF081 (Joe Brannan, 1999); REF189 (Mike H. Stephenson, 2010); REF198 (Mohammed H. Hakimi, 2011); REF206 (Mike H. Stephenson, 2011); REF221 (Reinhard F. Sachsenhofer, 2012). Each paper's text was read and each value read back against the cited page; a script then checked that every record's name occurs on the pages it cites, and each flag was checked by hand.
 - New Yemen units and order: the central Marib-Shabwa Basin megasequences (REF081), placing existing units (Kohlan, Shuqra, Madbi, Lam, Sabatayn, Qishn, Tawilah) with the new Ayad and Lower and Upper Naifa formations.
 - Kuhlan Formation: the lower part (Unit A) is Late Carboniferous by palynology (REF189, REF206), not the Late Triassic to Early Jurassic of the geological map; the existing Kuhlan record is left as it is and Unit A is added under it.
+- Third pass (all cited papers): source-rock records for the Jurassic shales of the Masila Basin with the Wadi Taribah and Kharir fields (REF198) and for the Lam Member and Sab'atayn Formation of the Sab'atayn Basin (REF221).
 - Review re-run on the whole database: links, duplicates, ages against lu_ics_timescale, blank text cells, record control: 0 problems.
 - Coordinates: none added unless the source prints them.
 
