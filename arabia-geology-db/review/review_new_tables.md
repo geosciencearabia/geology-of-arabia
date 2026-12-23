@@ -43,3 +43,13 @@ Draft records. Each row was read against its paper; page, table or figure is in 
 - Conodont "Jinogondolella" cf. altaduensis (REF135): age set to not known; the Capitanian age the paper cites for the genus elsewhere is in the note.
 - Khuff ostracods (REF134): upper Khartam age reworded to "Triassic (Table 1)".
 - Thambites planus (REF208): status reworded to "recorded (described)"; the paper does not claim the first Oman record.
+
+## geochemistry
+
+- Rows: see README. Sources: 38 papers. Values are those the papers state in their text (abstracts, results, conclusions): TOC, hydrogen index, Tmax, vitrinite reflectance, carbon, oxygen, strontium and calcium isotopes, and a few derived values (palaeotemperature, generation onset temperature, model inputs).
+- value keeps the paper's own form (single value, range, "up to", "about"); statistic says which. value_type marks values taken from earlier work (stated (cited)), interpreted values and model inputs.
+- Values the papers quote only from outside the Arabian Plate (for example northern Sinai, Tethyan reference curves, published seawater curves) were left out. Values that appear only in tables or charts were not taken in this pass.
+- Checks run: links to strat_units, basins_petroleum (fields) and references; every number in value found in its paper's text; page checked for each statement.
+
+### Fixes
+- One Jordan reflectance value (0.6-0.7% Rr) was dropped before release because the paper gives it for northern Sinai, not Jordan.

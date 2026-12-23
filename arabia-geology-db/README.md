@@ -46,6 +46,7 @@ Status: draft. Every record has record_status = draft until you review it.
 | sequence_stratigraphy.csv | 607 | Sequences, sequence boundaries and maximum flooding surfaces (MFS) from the papers, with the naming scheme, stated age, model age in Ma where given, host unit and value_type (stated, interpreted, tentative or model age). |
 | biozones.csv | 144 | Biozones and palynozones (zone, fossil group, stated age, host unit). |
 | fossils.csv | 236 | Fossil taxa described from Arabian units, with taxon status (new species or genus, described, recorded). |
+| geochemistry.csv | 122 | Organic and isotope geochemistry values (TOC, HI, Tmax, vitrinite reflectance, carbon, oxygen and strontium isotopes and others) with material, statistic and method. |
 | name_variants.csv | 57 | Other spellings of a record's name found in the sources. |
 | change_log.csv | 438 | One row per change to the tables. |
 
@@ -59,6 +60,7 @@ Status: draft. Every record has record_status = draft until you review it.
 - sequence_stratigraphy.unit_id → strat_units; region_id → regions.
 - biozones.unit_id → strat_units; region_id → regions.
 - fossils.unit_id → strat_units.
+- geochemistry.unit_id → strat_units; field_id → basins_petroleum (fields).
 - name_variants.record_id → the record in name_variants.table_name. Every ref_id → references.
 
 ## How records were checked
