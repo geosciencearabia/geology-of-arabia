@@ -35,10 +35,11 @@ First review run: 0 problems. The review re-read found 5 minerals whose emirate 
 
 ## Second pass, 2026-12-23: full-text audit and GeoArabia papers
 
-- Records added from GeoArabia papers: basins_petroleum 1, correlation 1, geosites 2, regional_stratigraphy 6, regions 2, strat_units 14, structures 4 (30 rows).
-- Sources: REF042 (Mohammed S. Al Silwadi, 1996); REF072 (Samir R. Azer, 1998); REF075 (M. Atef Noweir, 1998); REF093 (M. Atef Noweir, 2000); REF116 (Graham Evans, 2002); REF141 (Abdulrahman S. Alsharhan, 2006); REF178 (Florian Maurer, 2009); REF209 (Richard A. Fortey, 2011). Each paper's text was read and each value read back against the cited page; a script then checked that every record's name occurs on the pages it cites, and each flag was checked by hand.
+- Records added from GeoArabia papers: basins_petroleum 1, correlation 1, geosites 2, name_variants 1, regional_stratigraphy 6, regions 2, strat_units 14, structures 7 (34 rows).
+- Sources: REF042 (Mohammed S. Al Silwadi, 1996); REF072 (Samir R. Azer, 1998); REF075 (M. Atef Noweir, 1998); REF093 (M. Atef Noweir, 2000); REF116 (Graham Evans, 2002); REF141 (Abdulrahman S. Alsharhan, 2006); REF170 (Michael P. Searle, 2009); REF178 (Florian Maurer, 2009); REF209 (Richard A. Fortey, 2011). Each paper's text was read and each value read back against the cited page; a script then checked that every record's name occurs on the pages it cites, and each flag was checked by hand.
 - The first-pass gap on UAE stratigraphy is partly filled: Khuff and Bih formations (Permian-Triassic), Arab Formation with members A-C and the Hith Formation (offshore Abu Dhabi), Maastrichtian-Eocene units of the Faiyah Range, and the Ordovician Rann Formation with three members.
 - Jabal Ar Raan has the only coordinates added: the source prints them in degrees, minutes and seconds; they were converted and checked against a rough UAE box.
+- Al Ain - Buraimi region from REF170: Jabal Qatar, Jabal Malaqet and Jabal Mundasa folds (eastern Abu Dhabi). The same paper gives Jabal Sumeini folds and thrusts, Jabal Rawdah, the Wadi Hatta fault, the Juweiza Formation and the Muthaymimah Group; the paper does not say which country each lies in, so their country is not known and they are not counted above.
 - Review re-run on the whole database: links, duplicates, ages against lu_ics_timescale, blank text cells, record control: 0 problems.
 - Coordinates: none added unless the source prints them.
 
@@ -48,5 +49,5 @@ No fixes were needed after the read-back.
 
 ### Still open
 
-- Jabal Hafit is described by two papers (REF093, REF170); both views are in the record.
+- Jabal Hafit is described by two papers (REF093, REF170); both views are in the record. REF170 adds a third view (Late Miocene - Pliocene box fold) that is not yet recorded.
 - Sabkha, Thamama and other UAE papers are cited but not yet used for records.
