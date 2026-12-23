@@ -38,3 +38,19 @@ First review run: 0 problems after the age check word list was extended. The rea
 - Ajloun marble entry has a 'Valley, Karak' fragment whose meaning is unclear in the table.
 - Hamza and Risha fields are not linked to a petroleum system: no source read assigns them.
 - No Jordan aquifers, ages, geohazards, geosites, coordinates or Arabic names; no PDFs or outlines (downloads blocked).
+
+## Second pass, 2026-12-23: full-text audit and GeoArabia papers
+
+- Records added from GeoArabia papers: geosites 2 (2 rows).
+- Sources: REF260 (John H. Powell, 2015). Each paper's text was read and each value read back against the cited page; a script then checked that every record's name occurs on the pages it cites, and each flag was checked by hand.
+- Geosites: Saramuj Formation type section and the Jafr-1 well reference section of the Ma'an and Jafr formations, with coordinates from REF260.
+- Review re-run on the whole database: links, duplicates, ages against lu_ics_timescale, blank text cells, record control: 0 problems.
+- Coordinates: none added unless the source prints them.
+
+### Fixes
+
+No fixes were needed after the read-back.
+
+### Still open
+
+- Jordan GeoArabia papers other than REF260 are cited but not yet used for records.

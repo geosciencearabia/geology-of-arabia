@@ -41,7 +41,9 @@ First review run: 0 problems. The read-back of the source found 2 records whose 
 
 ### Fixes
 
-No fixes were needed after the read-back.
+| # | Table | Record | Action | Fix and source |
+|---|---|---|---|---|
+| 1 | geosites | GS004 | fixed | latitude and longitude added from the coordinates printed on p. 90 of REF247 (32°26'42"N, 49°15'54"E) |
 
 ### Still open
 

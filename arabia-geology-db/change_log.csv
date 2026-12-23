@@ -250,3 +250,7 @@ CL248,2026-12-23,structures,new rows,"added (Turkey, GeoArabia)",1,Claude,"Turke
 CL249,2026-12-23,igneous_metamorphic,new rows,"added (Turkey, GeoArabia)",1,Claude,"Turkey records from GeoArabia papers, draft"
 CL250,2026-12-23,strat_units,new rows,"added (Lebanon, GeoArabia)",2,Claude,"Lebanon records from GeoArabia papers, draft"
 CL251,2026-12-23,igneous_metamorphic,new rows,"added (Lebanon, GeoArabia)",1,Claude,"Lebanon records from GeoArabia papers, draft"
+CL252,2026-12-23,strat_units,new rows,"added (Oman, GeoArabia)",2,Claude,"Oman records from GeoArabia papers, draft"
+CL253,2026-12-23,groundwater,new rows,"added (Oman, GeoArabia)",7,Claude,"Oman records from GeoArabia papers, draft"
+CL254,2026-12-23,geosites,new rows,"added (Geosites (several countries), GeoArabia)",24,Claude,"Geosites (several countries) records from GeoArabia papers, draft"
+CL255,2026-12-23,geosites,GS004,fixed,1,Claude,"latitude and longitude added from the coordinates printed on p. 90 of REF247 (32°26'42""N, 49°15'54""E)"

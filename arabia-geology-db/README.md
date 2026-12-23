@@ -30,7 +30,7 @@ Status: draft. Every record has record_status = draft until you review it.
 | references.csv | 263 | Every source: citation, year, type, URL, DOI, licence, access and file_name. Only full-text articles, books and official government documents are kept (abstract-only sources were removed on 2026-12-23). GeoArabia papers (REF042 onward) come from the user's own copies; their PDFs are kept in the project folder under references/geoarabia/ and are not in this public repository. |
 | regions.csv | 22 | Areas that a stratigraphic succession or study belongs to. |
 | map_units.csv | 33 | Legend units of the USGS 1:2,000,000 Arabian Peninsula map (OFR 97-470B). geometry_wkt holds polygon outlines. |
-| strat_units.csv | 226 | Formations, members, groups and series of each country, from the sources in references.csv with age as stated, derived ICS period(s), lithology_id and strat_site_unit_id (the unit ID on the stratigraphic columns site). |
+| strat_units.csv | 228 | Formations, members, groups and series of each country, from the sources in references.csv with age as stated, derived ICS period(s), lithology_id and strat_site_unit_id (the unit ID on the stratigraphic columns site). |
 | regional_stratigraphy.csv | 165 | Each region's units in order: region_id + unit_id + position (1 = oldest). |
 | correlation.csv | 42 | Units that a source calls equivalent to a unit in strat_units; equivalent_unit_id is filled when the equivalent is also in strat_units. |
 | terranes.csv | 15 | Arabian Shield terranes, provinces, island arcs and gneiss domains with ages as stated. |
@@ -39,12 +39,12 @@ Status: draft. Every record has record_status = draft until you review it.
 | geochronology.csv | 50 | Dated samples, units and events. Samples with source coordinates carry UTM as printed plus converted latitude/longitude. linked_feature_id points to terranes, structures or igneous_metamorphic. |
 | basins_petroleum.csv | 217 | USGS geologic provinces (province_code) and oil and gas fields. |
 | minerals.csv | 132 | Mines and deposits with commodity, operator and administrative region. |
-| groundwater.csv | 5 | Aquifers (empty in the pilot). |
+| groundwater.csv | 12 | Aquifers and aquitards, linked to strat_units where the unit is in the database. |
 | geohazards.csv | 3 | Volcanic eruptions and unrest, and later other hazards. |
-| geosites.csv | 4 | Geosites (empty in the pilot). |
+| geosites.csv | 28 | Type and reference sections and outcrops that a source singles out, with the coordinates the source prints (blank where it prints none). |
 | petroleum_systems.csv | 14 | USGS total petroleum systems: code, source rock, reservoir, seal, trap type, generation timing and charged fields, with links to strat_units, basins_petroleum (province and fields). |
 | name_variants.csv | 37 | Other spellings of a record's name found in the sources. |
-| change_log.csv | 251 | One row per change to the tables. |
+| change_log.csv | 255 | One row per change to the tables. |
 
 ## How tables link
 
@@ -62,9 +62,9 @@ Each source was read online, then read a second time against each value entered.
 ## Not yet in the pilot
 
 - Map outlines and open PDFs: downloads from pubs.usgs.gov, sciencebase.gov and stratigraphy.org are blocked in this workspace, so geometry_wkt for map units, provinces, terranes and structures is empty. GeoArabia PDFs are kept outside the repository (publisher's copyright).
-- Points: only 11 records have coordinates in their source (northern Harrat Rahat 36Cl samples). The other sources give no coordinates.
+- Points: coordinates are only those printed in a source: the northern Harrat Rahat 36Cl samples and the geosites taken from GeoArabia papers. Traverses are given by their first point, with the rest in notes.
 - strat_site_unit_id: not filled; the stratigraphic columns site's unit IDs were not available to this build.
-- groundwater and geosites: no sources added yet. Regional splits (central, northern Saudi Arabia) not yet sourced.
+- Regional splits (central, northern Saudi Arabia) not yet sourced.
 
 ## Reviews
 

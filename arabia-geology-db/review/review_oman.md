@@ -34,3 +34,20 @@ First review run: 0 problems. The review re-read of the sources found 3 petroleu
 - Copper deposit grid references in REF020 are not latitude/longitude and were not converted.
 - Medium confidence where the source is inconsistent: Haima Supergroup age, Khazzan-Makarem governorate.
 - No Oman geohazards, groundwater, geosites, terranes or Arabic names yet; PP 560-H (Dhufar) not used because its online text covers only Yemen units.
+
+## Second pass, 2026-12-23: full-text audit and GeoArabia papers
+
+- Records added from GeoArabia papers: geosites 1, groundwater 7, strat_units 2 (10 rows).
+- Sources: REF052 (Mohamed S.S. Al Lamki, 1996); REF251 (Monique Mettraux, 2014). Each paper's text was read and each value read back against the cited page; a script then checked that every record's name occurs on the pages it cites, and each flag was checked by hand.
+- Groundwater: seven aquifers and aquitards of the Oman basin from REF052 (Umm Er Radhuma, Fars/Dammam, Shammar, Nahr Umr, Haushi, Haima, Huqf), with two new units (Umm Er Radhuma Formation, Shammar Shale).
+- Geosite: the Ara Formation reference section on block 6 of the Qarn Alam salt dome, with the coordinates printed in REF251.
+- Review re-run on the whole database: links, duplicates, ages against lu_ics_timescale, blank text cells, record control: 0 problems.
+- Coordinates: none added unless the source prints them.
+
+### Fixes
+
+No fixes were needed after the read-back.
+
+### Still open
+
+- Most Oman GeoArabia papers are cited but not yet used for records.
