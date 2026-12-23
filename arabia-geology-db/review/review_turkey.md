@@ -48,3 +48,8 @@ No fixes were needed after the read-back.
 
 - Ages of several Turkish units come from the time section in which the source names them; those records have medium confidence.
 - The Karababa Formation (SU147) has other ages in REF109 (Turonian, or Coniacian to early Campanian); the existing record from REF040 is left as it is.
+
+## Re-review, 2026-12-23
+- GeoArabia-sourced rows: names and numbers checked against the papers. No number flags. The name flags are only wording, or come from REF227's text, which has no page breaks.
+- Other sources: REF038 unit ages, roles and the absence of a stated country match the fact sheet (Iran); REF040 and REF041 rows were left as read on Dec 22.
+- No changes needed. Review clean.

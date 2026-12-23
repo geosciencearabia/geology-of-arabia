@@ -46,3 +46,8 @@ No fixes were needed after the read-back.
 
 - The Levantine Basin modelling paper (REF200) does not place its units in Lebanon specifically, so it is cited only.
 - No Lebanese aquifers, geosites or coordinates in the papers read.
+
+## Re-review, 2026-12-23
+- GeoArabia-sourced rows: names and numbers checked against the papers. No number flags. The name flags are only wording, or come from REF227's text, which has no page breaks.
+- Other sources: REF038 unit ages, roles and the absence of a stated country match the fact sheet (Iran); REF040 and REF041 rows were left as read on Dec 22.
+- No changes needed. Review clean.

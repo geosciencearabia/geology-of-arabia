@@ -51,3 +51,8 @@ No fixes were needed after the read-back.
 
 - The REF038 Iran formations (Hormuz to Gachsaran) still have country not known; the new papers are not used to change another source's record.
 - Dalan Formation ages differ between papers; the record keeps the Il-e Beyk age and names the others.
+
+## Re-review, 2026-12-23
+- GeoArabia-sourced rows: names and numbers checked against the papers. No number flags. The name flags are only wording, or come from REF227's text, which has no page breaks.
+- Other sources: REF038 unit ages, roles and the absence of a stated country match the fact sheet (Iran); REF040 and REF041 rows were left as read on Dec 22.
+- No changes needed. Review clean.
