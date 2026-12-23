@@ -50,3 +50,8 @@ No fixes were needed after the read-back.
 
 - The Baba Formation is named but not added: no age is given for it in the papers read. The Ibrahim Formation is now added from REF162.
 - The Iraq record from PP 560-G still stops at p. G21.
+
+## Re-review, 2026-12-23
+- GeoArabia-sourced Iraq rows: names and numbers checked against the papers. No number flags. The name flags are only wording.
+- REF035 (Minerals Yearbook 2020-21): the 18 fields and the Akashat, Qaiyarah and Samawah-Jazira records match Table 2 (p. 53.7-53.8) in name and governorate.
+- No changes needed. Review clean.
