@@ -59,3 +59,9 @@ No fixes were needed after the read-back.
 
 - The Cretaceous-Eocene lithostratigraphy paper (REF207) is cited but not yet used: its formations need a full read.
 - Umm Ishrin age is given only as Cambrian (no body fossils).
+
+## Re-review, 2026-12-23
+- GeoArabia-sourced Jordan rows: names and numbers checked against the papers. No number flags. The two nannofossil-zone flags are names given in short form on the cited pages (R. cuspis, D. saipanensis), and the rest are only wording.
+- REF033 (Minerals Yearbook 2020-21): the 37 mine and quarry records, Risha and Hamza match Table 2 (p. 55.8-55.10).
+- Fixed: MIN109 is now "Quarries at Ajloun, Jordan Valley, Karak". The location is split over two lines of the table; it was recorded before as Ajloun only, with a note on the fragment.
+- Review re-run: clean.
