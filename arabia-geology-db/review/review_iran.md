@@ -29,3 +29,21 @@ First review run: 0 problems. The read-back of the source found 2 records whose 
 - REF038 covers the Zagros Fold Belt of Iran, Iraq, Syria and Turkey and does not say which country each formation is in, so the 8 Zagros formations carry country_code not known; the petroleum system is recorded under Iran.
 - No open source read names Iranian oil or gas fields by province, so no Iran fields were added.
 - No Iran structures, igneous rocks, minerals, aquifers, ages, geohazards, geosites, coordinates or Arabic names; no PDFs or outlines (downloads blocked).
+
+## Second pass, 2026-12-23: full-text audit and GeoArabia papers
+
+- Records added from GeoArabia papers: correlation 1, geosites 1, regional_stratigraphy 8, regions 3, strat_units 12 (25 rows).
+- Sources: REF227 (Vladimir I. Davydov, 2013); REF237 (Afshin Zohdi, 2013); REF247 (Bijan Beiranvand, 2014). Each paper's text was read and each value read back against the cited page; a script then checked that every record's name occurs on the pages it cites, and each flag was checked by hand.
+- The first-pass gap (Iran units with country not known, from REF038) is partly filled: Iranian Zagros sections now give the Dalan Formation and its members, Faraghan, Zard-Kuh, Kangan, Ilam, Gurpi with the Emam Hassan Member, Jahrum and Razak formations, all with country IRN.
+- The Mobarak Formation paper (REF176) was first cited and then removed: its sections are in the Alborz Mountains, outside the Arabian Plate. Logged in change_log.csv.
+- Review re-run on the whole database: links, duplicates, ages against lu_ics_timescale, blank text cells, record control: 0 problems.
+- Coordinates: none added unless the source prints them.
+
+### Fixes
+
+No fixes were needed after the read-back.
+
+### Still open
+
+- The REF038 Iran formations (Hormuz to Gachsaran) still have country not known; the new papers are not used to change another source's record.
+- Dalan Formation ages differ between papers; the record keeps the Il-e Beyk age and names the others.
