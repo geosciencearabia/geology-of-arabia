@@ -27,24 +27,24 @@ Status: draft. Every record has record_status = draft until you review it.
 | lu_lithology.csv | 17 | Rock terms used in the records, with the source that uses each term. |
 | lu_unit_ranks.csv | 9 | Rank vocabulary for strat_units.unit_rank (supergroup to bed). |
 | lu_commodities.csv | 30 | Commodity vocabulary for minerals and basins_petroleum. |
-| references.csv | 264 | Every source: citation, year, type, URL, DOI, licence, access and file_name. Only full-text articles, books and official government documents are kept (abstract-only sources were removed on 2026-12-23). GeoArabia papers (REF042 to REF267) come from the user's own copies; their PDFs are kept in the project folder under references/geoarabia/ and are not in this public repository. REF268 is an open repository copy of a 2023 journal paper on Bahrain. |
+| references.csv | 263 | Every source: citation, year, type, URL, DOI, licence, access and file_name. Only full-text articles, books and official government documents are kept (abstract-only sources were removed on 2026-12-23). GeoArabia papers (REF042 to REF267) come from the user's own copies; their PDFs are kept in the project folder under references/geoarabia/ and are not in this public repository. REF268 is an open repository copy of a 2023 journal paper on Bahrain. |
 | regions.csv | 59 | Areas that a stratigraphic succession or study belongs to. |
-| map_units.csv | 33 | Legend units of the USGS 1:2,000,000 Arabian Peninsula map (OFR 97-470B). geometry_wkt holds polygon outlines. |
-| strat_units.csv | 462 | Formations, members, groups and series of each country, from the sources in references.csv with age as stated, derived ICS period(s), lithology_id and strat_site_unit_id (the unit ID on the stratigraphic columns site). |
+| map_units.csv | 33 | Legend units of the USGS 1:2,000,000 Arabian Peninsula map (OFR 97-470B). geometry_wkt is for polygon outlines and is empty so far (see below). |
+| strat_units.csv | 466 | Formations, members, groups and series of each country, from the sources in references.csv with age as stated, derived ICS period(s), lithology_id and strat_site_unit_id (the unit ID on the stratigraphic columns site). |
 | regional_stratigraphy.csv | 361 | Each region's units in order: region_id + unit_id + position (1 = oldest). |
 | correlation.csv | 80 | Units that a source calls equivalent to a unit in strat_units; equivalent_unit_id is filled when the equivalent is also in strat_units. |
 | terranes.csv | 16 | Arabian Shield terranes, provinces, island arcs and gneiss domains with ages as stated. |
-| structures.csv | 127 | Sutures, fault zones and fault systems. |
-| igneous_metamorphic.csv | 35 | Ophiolites, harrats (Cenozoic volcanic fields) and volcanic map units. |
+| structures.csv | 127 | Sutures, faults, grabens, folds and anticlines, salt domes, buried crater structures and other structural features. |
+| igneous_metamorphic.csv | 35 | Ophiolites, harrats (Cenozoic volcanic fields), volcanic map units and other igneous and metamorphic bodies (batholiths, gneiss domes, intrusive suites). |
 | geochronology.csv | 77 | Dated samples, units and events. Samples with source coordinates carry UTM as printed plus converted latitude/longitude. linked_feature_id points to terranes, structures or igneous_metamorphic. |
-| basins_petroleum.csv | 240 | USGS geologic provinces (province_code) and oil and gas fields. |
+| basins_petroleum.csv | 248 | USGS geologic provinces (province_code) and oil and gas fields. |
 | minerals.csv | 133 | Mines and deposits with commodity, operator and administrative region. |
 | groundwater.csv | 13 | Aquifers and aquitards, linked to strat_units where the unit is in the database. |
-| geohazards.csv | 4 | Volcanic eruptions and unrest, and later other hazards. |
-| geosites.csv | 54 | Type and reference sections and outcrops that a source singles out, with the coordinates the source prints (blank where it prints none). |
+| geohazards.csv | 4 | Volcanic eruptions and unrest, earthquakes, and karst and sinkholes. |
+| geosites.csv | 57 | Type and reference sections and outcrops that a source singles out, with the coordinates the source prints (blank where it prints none). |
 | petroleum_systems.csv | 28 | USGS total petroleum systems: code, source rock, reservoir, seal, trap type, generation timing and charged fields, with links to strat_units, basins_petroleum (province and fields). |
 | name_variants.csv | 57 | Other spellings of a record's name found in the sources. |
-| change_log.csv | 432 | One row per change to the tables. |
+| change_log.csv | 436 | One row per change to the tables. |
 
 ## How tables link
 
@@ -61,10 +61,10 @@ Each source was read online, then read a second time against each value entered.
 
 ## Not yet in the pilot
 
-- Map outlines and open PDFs: downloads from pubs.usgs.gov, sciencebase.gov and stratigraphy.org are blocked in this workspace, so geometry_wkt for map units, provinces, terranes and structures is empty. GeoArabia PDFs are kept outside the repository (publisher's copyright).
-- Points: coordinates are only those printed in a source: the northern Harrat Rahat 36Cl samples and the geosites taken from GeoArabia papers. Traverses are given by their first point, with the rest in notes.
+- Map outlines and open PDFs: downloads from pubs.usgs.gov, sciencebase.gov and stratigraphy.org are blocked in this workspace, so geometry_wkt is empty for map units, provinces, terranes and regions; structures have a point only for the five buried crater structures whose coordinates a paper prints. GeoArabia PDFs are kept outside the repository (publisher's copyright).
+- Points: coordinates are only those printed in a source: the 11 northern Harrat Rahat 36Cl samples, 47 of the 57 geosites and the five buried crater structures. Minerals, fields and hazards have no coordinates. Traverses are given by their first point, with the rest in notes.
 - strat_site_unit_id: not filled; the stratigraphic columns site's unit IDs were not available to this build.
-- Regional splits (central, northern Saudi Arabia) not yet sourced.
+- Regional splits of Saudi Arabia: only the areas that a paper names (such as the central Saudi outcrop belts and the southern Wajid outcrop belt); no paper read gives a complete central and northern split.
 
 ## Reviews
 
