@@ -56,3 +56,29 @@ No fixes were needed after the read-back.
 - GeoArabia-sourced rows: names and numbers checked against the papers. No number flags. The name flags are only wording, or come from REF227's text, which has no page breaks.
 - Other sources: REF038 unit ages, roles and the absence of a stated country match the fact sheet (Iran); REF040 and REF041 rows were left as read on Dec 22.
 - No changes needed. Review clean.
+
+## Status after the row-by-row source reading, 2026-12-24
+
+Every Iran row (41 rows citing 7 sources) was read again, one by one, against the page, table or figure it cites. Each fix is a row of change_log.csv.
+
+Current records for this country (these counts replace any earlier "No ..." line above):
+
+| Table | Records |
+|---|---|
+| basins_petroleum | 5 |
+| biozones | 5 |
+| fossils | 3 |
+| geochemistry | 4 |
+| geosites | 5 |
+| petroleum_systems | 1 |
+| regions | 3 |
+| sequence_stratigraphy | 3 |
+| strat_units | 12 |
+| rows with coordinates | 5 |
+
+Fixes in this reading that touch this country (2):
+
+| Change | Table | Record | Action | Fix and source |
+|---|---|---|---|---|
+| CL569 | strat_units | SU213 | fixed | REF247: age as the paper states it (p. 89) and the 75.6-59.3 Ma calibration (p. 95), page added |
+| CL593 | petroleum_systems | PS011 | fixed | REF038 (web fetch): the Neo-Tethys contractional traps are those of the Central Fold Belt AU |

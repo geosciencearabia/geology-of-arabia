@@ -49,3 +49,28 @@ No fixes were needed after the read-back.
 ## Re-review, 2026-12-23
 - Names and numbers checked against the cited papers where a text is held: no flags.
 - No changes needed. Review clean.
+
+## Status after the row-by-row source reading, 2026-12-24
+
+Every Bahrain row (19 rows citing 5 sources) was read again, one by one, against the page, table or figure it cites. Each fix is a row of change_log.csv.
+
+Current records for this country (these counts replace any earlier "No ..." line above):
+
+| Table | Records |
+|---|---|
+| basins_petroleum | 1 |
+| geosites | 1 |
+| groundwater | 3 |
+| regions | 2 |
+| sequence_stratigraphy | 1 |
+| strat_units | 9 |
+| structures | 2 |
+| rows with coordinates | 1 |
+
+Fixes in this reading that touch this country (3):
+
+| Change | Table | Record | Action | Fix and source |
+|---|---|---|---|---|
+| CL576 | strat_units | SU336 | fixed | REF268 (web fetch): the abstract says the formation, not its age, is poorly constrained; thickness cited after Zubari 1999 |
+| CL586 | strat_units | SU077 | fixed | REF028 (web fetch): the source says the upper part is sometimes referred to as the Alveolina zone |
+| CL587 | basins_petroleum | FLD088 | fixed | REF029 (web fetch): text (2020) and Table 2 (2021) operators are for different years, not an inconsistency; page added |

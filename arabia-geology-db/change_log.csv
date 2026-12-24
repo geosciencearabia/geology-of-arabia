@@ -592,3 +592,4 @@ CL590,2026-12-24,strat_units,SU111;SU115;SU124,fixed,3,Claude,"REF032 (web fetch
 CL591,2026-12-24,strat_units,SU133;SU134,fixed,2,Claude,"REF034 (web fetch): Nahr Umr sandstone description applies to central Iraq wells, not the type section; Mauddud thin shales and reference well added"
 CL592,2026-12-24,structures,STR028;STR030;STR032,fixed,3,Claude,REF036 (web fetch): cited locations corrected (Anti-Lebanon on Fig. 3; rifting in the Fig. 6 caption; Rutbah statement in the Fig. 16 discussion)
 CL593,2026-12-24,petroleum_systems,PS011,fixed,1,Claude,REF038 (web fetch): the Neo-Tethys contractional traps are those of the Central Fold Belt AU
+CL594,2026-12-24,structures,STR023,fixed,1,Claude,REF032 (web fetch): the source does call it a fracture zone (p. 122-123); note corrected

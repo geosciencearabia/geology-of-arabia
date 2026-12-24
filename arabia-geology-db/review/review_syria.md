@@ -58,3 +58,41 @@ No fixes were needed after the read-back.
 - Fixed: the REF110 text puts each page number at the foot of its page, so fig. 9 is on p. 585, not p. 584. Two rows were corrected (SU162 and the generalized lithostratigraphy region).
 - REF037 (Minerals Yearbook 2020-21): the 31 fields and 15 mine and quarry records match Table 2 (p. 64.5-64.6). Ash Shaer is listed under both oil and gas.
 - Review re-run: clean.
+
+## Status after the row-by-row source reading, 2026-12-24
+
+Every Syria row (182 rows citing 13 sources) was read again, one by one, against the page, table or figure it cites. Each fix is a row of change_log.csv.
+
+Current records for this country (these counts replace any earlier "No ..." line above):
+
+| Table | Records |
+|---|---|
+| basins_petroleum | 34 |
+| biozones | 26 |
+| geochemistry | 8 |
+| geohazards | 1 |
+| geosites | 11 |
+| igneous_metamorphic | 1 |
+| minerals | 16 |
+| petroleum_systems | 2 |
+| regions | 5 |
+| reservoir_properties | 8 |
+| sequence_stratigraphy | 12 |
+| strat_units | 36 |
+| structures | 22 |
+| rows with coordinates | 7 |
+
+Fixes in this reading that touch this country (10):
+
+| Change | Table | Record | Action | Fix and source |
+|---|---|---|---|---|
+| CL523 | strat_units | SU162 | fixed | fig. 9 is on p. 585, not 584 (REF110 page numbers at page foot) |
+| CL524 | regions | REG013 | fixed | fig. 9 is on p. 585, not 584 (REF110 page numbers at page foot) |
+| CL527 | minerals | MIN133 | fixed | country codes JOR;SAU;IRQ;SYR from REF228 p. 73-78 |
+| CL528 | structures | STR073;STR101;STR125;STR126 | fixed | country stated in the paper (REF170 p. 119; REF091 p. 467-468; REF228 p. 81, 78) |
+| CL547 | reservoir_properties | RP0034;RP0035 | fixed | page p. 607, not p. 573 (REF110); RP0035 linked to SU162 Markada sandstones, stale note removed |
+| CL559 | strat_units | SU153;SU154;SU155 | fixed | age: REF185 gives member ages on p. 100 (A Anisian, B Ladinian, C Ladinian) and on p. 112 (A-B Late Anisian - Early Ladinian, C Late Ladinian); both kept |
+| CL564 | biozones | BZ0042;BZ0046;BZ0048;BZ0049;BZ0050 | fixed | age: REF214 p. 159-168 states an age for each of these zones (Late Albian, latest Aptian, Late Albian, early Cenomanian, Middle to Upper Cenomanian); the rows had not known |
+| CL566 | biozones | BZ0059;BZ0060;BZ0063 | fixed | REF238: second age statement in the zone descriptions (p. 111, 115) added to notes; p. 128 conclusions age kept |
+| CL567 | sequence_stratigraphy | SEQ0594;SEQ0595 | fixed | REF238 p. 118: AlCR1 lower boundary and AlCR2 are Early Albian |
+| CL592 | structures | STR028;STR030;STR032 | fixed | REF036 (web fetch): cited locations corrected (Anti-Lebanon on Fig. 3; rifting in the Fig. 6 caption; Rutbah statement in the Fig. 16 discussion) |

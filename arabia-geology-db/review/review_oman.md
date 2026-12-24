@@ -67,3 +67,49 @@ No fixes were needed after the read-back.
   - FOS0218 says Mafraq Formation, without naming the Lower or Upper part.
   - SEQ0308, SEQ0309 and SEQ0590 do not name the Saiq Formation.
 - Review re-run: clean.
+
+## Status after the row-by-row source reading, 2026-12-24
+
+Every Oman row (507 rows citing 75 sources) was read again, one by one, against the page, table or figure it cites. Each fix is a row of change_log.csv.
+
+Current records for this country (these counts replace any earlier "No ..." line above):
+
+| Table | Records |
+|---|---|
+| basins_petroleum | 33 |
+| biozones | 28 |
+| fossils | 36 |
+| geochemistry | 43 |
+| geochronology | 8 |
+| geosites | 6 |
+| groundwater | 7 |
+| igneous_metamorphic | 2 |
+| minerals | 42 |
+| palaeomagnetism | 5 |
+| petroleum_systems | 7 |
+| regions | 11 |
+| reservoir_properties | 14 |
+| sequence_stratigraphy | 157 |
+| strat_units | 80 |
+| structures | 28 |
+| rows with coordinates | 5 |
+
+Fixes in this reading that touch this country (15):
+
+| Change | Table | Record | Action | Fix and source |
+|---|---|---|---|---|
+| CL521 | regions | REG053 | fixed | ref_location adds p. 139 (Saiq/Mahil equivalence), REF235 |
+| CL525 | geochemistry | GCH0081 | fixed | country OMN and Lekhwair-7 well samples, REF117 p. 467, 487 |
+| CL526 | petroleum_systems | PS028 | fixed | country codes from the 68 study locations, REF074 p. 339 |
+| CL528 | structures | STR073;STR101;STR125;STR126 | fixed | country stated in the paper (REF170 p. 119; REF091 p. 467-468; REF228 p. 81, 78) |
+| CL529 | strat_units | SU472;SU473;SU474;SU475;SU476 | added | units named and described in held papers but missing: Karim and Haradh (REF068 p. 438), Kial and Lisan formations (REF092), Sudair Formation of Oman (REF265) |
+| CL534 | strat_units | SU398 | fixed | parent unit removed: REF048 does not name the Khufai Formation's group |
+| CL536 | groundwater | AQ006 | fixed | flow rate marked as cited from Al-Lamki (1992) in REF052 p. 503 |
+| CL540 | strat_units | SU282 | fixed | age filled: Early Ordovician as considered in REF068 p. 427 (had been not known) |
+| CL548 | sequence_stratigraphy | SEQ0645 | fixed | age: REF147 p. 96 gives both middle Sakmarian (heading) and late Sakmarian (GTS 2004); both kept |
+| CL549 | biozones | BZ0004;BZ0005 | fixed | BZ0004 keeps both host-sequence ages REF143 gives (p. 173 and p. 174); BZ0005 Middle Permian was not stated in REF143, which defers to Stephenson et al. (2003) |
+| CL560 | sequence_stratigraphy | SEQ0365;SEQ0366 | fixed | age: REF192 p. 182-183 gives KS6 as tentatively Wordian and, by its orbital age, latest Roadian? to Early Capitanian; both kept; KS5 Capitanian page p. 185 added |
+| CL563 | biozones | BZ0084;BZ0085 | fixed | age: REF195 text (p. 88, 93) says late Darriwilian, the figure captions mid-Darriwilian; both kept, as in the fossil rows |
+| CL568 | sequence_stratigraphy | SEQ0591 | fixed | REF239 p. 182: KS5 covers the Capitanian Stage |
+| CL573 | reservoir_properties | RP0073 | fixed | REF266: the < 2 to almost 40% range is on p. 157; p. 149 gives up to 40%, page added |
+| CL585 | strat_units | SU075 | fixed | REF020 (web fetch): heading age Permian to mid-Cretaceous kept beside the text age; p. 9 added |

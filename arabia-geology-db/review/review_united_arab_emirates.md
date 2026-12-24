@@ -60,3 +60,36 @@ No fixes were needed after the read-back.
 - GeoArabia-sourced UAE rows: names and numbers checked against the papers. No number flags. Three name flags are only wording.
 - REF021 (Minerals Yearbook 2020-21): the 23 crude petroleum fields (emirate, onshore or offshore) and 6 quarry records match Table 2 (p. 66.10-66.12).
 - No changes needed. Review clean.
+
+## Status after the row-by-row source reading, 2026-12-24
+
+Every United Arab Emirates row (161 rows citing 28 sources) was read again, one by one, against the page, table or figure it cites. Each fix is a row of change_log.csv.
+
+Current records for this country (these counts replace any earlier "No ..." line above):
+
+| Table | Records |
+|---|---|
+| basins_petroleum | 30 |
+| biozones | 14 |
+| fossils | 16 |
+| geochemistry | 19 |
+| geosites | 5 |
+| minerals | 6 |
+| petroleum_systems | 5 |
+| regions | 2 |
+| reservoir_properties | 12 |
+| sequence_stratigraphy | 20 |
+| strat_units | 23 |
+| structures | 9 |
+| rows with coordinates | 3 |
+
+Fixes in this reading that touch this country (6):
+
+| Change | Table | Record | Action | Fix and source |
+|---|---|---|---|---|
+| CL526 | petroleum_systems | PS028 | fixed | country codes from the 68 study locations, REF074 p. 339 |
+| CL531 | structures | STR141 | added | Jabal Hafit fold as read in REF170 p. 115, 128, 130 |
+| CL532 | strat_units | SU193 | fixed | ref_location p. 6 (p. 251 belonged to REF072); REF042 |
+| CL533 | basins_petroleum | FLD162 | fixed | note: commodity not named, hydrocarbons in stacked Arab reservoirs, 40 by 37 km (REF042 p. 6) |
+| CL538 | petroleum_systems | PS025 | fixed | fields note reworded: p. 65 names no fields (REF057) |
+| CL539 | biozones | BZ0074;BZ0076;BZ0078 | fixed | age_as_stated filled from REF061 p. 198-199 (it had been left not known) |

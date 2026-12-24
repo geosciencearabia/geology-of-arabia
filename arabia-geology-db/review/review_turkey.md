@@ -53,3 +53,25 @@ No fixes were needed after the read-back.
 - GeoArabia-sourced rows: names and numbers checked against the papers. No number flags. The name flags are only wording, or come from REF227's text, which has no page breaks.
 - Other sources: REF038 unit ages, roles and the absence of a stated country match the fact sheet (Iran); REF040 and REF041 rows were left as read on Dec 22.
 - No changes needed. Review clean.
+
+## Status after the row-by-row source reading, 2026-12-24
+
+Every Turkey row (22 rows citing 3 sources) was read again, one by one, against the page, table or figure it cites. Each fix is a row of change_log.csv.
+
+Current records for this country (these counts replace any earlier "No ..." line above):
+
+| Table | Records |
+|---|---|
+| basins_petroleum | 1 |
+| igneous_metamorphic | 1 |
+| regions | 2 |
+| strat_units | 15 |
+| structures | 3 |
+| rows with coordinates | 0 |
+
+Fixes in this reading that touch this country (2):
+
+| Change | Table | Record | Action | Fix and source |
+|---|---|---|---|---|
+| CL574 | strat_units | SU144 | fixed | REF040: group age stated on p. 46 (Cretaceous) and p. 49 (Aptian and Campanian); read through web fetch |
+| CL575 | structures | STR033 | fixed | REF040: Arabian Platform statement is on p. 47 |

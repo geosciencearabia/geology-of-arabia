@@ -81,3 +81,56 @@ No fixes were needed after the read-back.
 - Links completed: SEQ0371 Sudair SB now links the Khuff Formation and Sudair Shale; RP0038 (Khuff-C porosity, Ghawar) now links the Khuff Formation.
 - Blanks filled from the source's own words: rock_type for 13 Shield samples named by rock in REF115 (gneiss, leucogranite, tonalite, granodiorite, rhyolite, dacite), and for 6 Harrat Rahat ages from their units' names in REF009 (basalt, trachyte, hawaiite). Units bsof, bnof and bcef have no rock name in the source and stay "not known".
 - Review re-run: clean.
+
+## Status after the row-by-row source reading, 2026-12-24
+
+Every Saudi Arabia row (750 rows citing 76 sources) was read again, one by one, against the page, table or figure it cites. Each fix is a row of change_log.csv. Could not check: the web copy of PP 560-D (REF004) ends at p. D21, so the formation ages were checked against its contents, but the section pages D22 to D91 cited for SU002-SU028 could not be seen.
+
+Current records for this country (these counts replace any earlier "No ..." line above):
+
+| Table | Records |
+|---|---|
+| basins_petroleum | 24 |
+| biozones | 39 |
+| fossils | 190 |
+| geochemistry | 51 |
+| geochronology | 57 |
+| geohazards | 3 |
+| geosites | 43 |
+| groundwater | 1 |
+| igneous_metamorphic | 22 |
+| minerals | 17 |
+| petroleum_systems | 5 |
+| regions | 13 |
+| reservoir_properties | 40 |
+| sequence_stratigraphy | 85 |
+| strat_units | 111 |
+| structures | 33 |
+| terranes | 16 |
+| rows with coordinates | 53 |
+
+Fixes in this reading that touch this country (21):
+
+| Change | Table | Record | Action | Fix and source |
+|---|---|---|---|---|
+| CL515 | sequence_stratigraphy | SEQ0371 | linked | unit_id set to SU005;SU006 (Khuff/Sudair boundary, REF192 p. 171) |
+| CL516 | reservoir_properties | RP0038 | linked | unit_id set to SU005 (Khuff-C reservoir, REF114 p. 81) |
+| CL517 | geochronology | GEO034;GEO035;GEO037;GEO038;GEO043;GEO044;GEO045;GEO047;GEO048;GEO049;GEO050;GEO051;GEO052 | filled | rock_type from the sample name printed in REF115 |
+| CL518 | geochronology | GEO013;GEO014;GEO015;GEO021;GEO022;GEO023 | filled | rock_type from the unit name in REF009 (basalt, trachyte, hawaiite) |
+| CL526 | petroleum_systems | PS028 | fixed | country codes from the 68 study locations, REF074 p. 339 |
+| CL527 | minerals | MIN133 | fixed | country codes JOR;SAU;IRQ;SYR from REF228 p. 73-78 |
+| CL529 | strat_units | SU472;SU473;SU474;SU475;SU476 | added | units named and described in held papers but missing: Karim and Haradh (REF068 p. 438), Kial and Lisan formations (REF092), Sudair Formation of Oman (REF265) |
+| CL530 | biozones | BZ0112;BZ0113;BZ0114;BZ0115;BZ0116 | linked | Kial and Lisan zone rows now link SU474 and SU475 |
+| CL535 | geosites | GS043 | fixed | note reworded to the paper: nineteen vertical successions define three cycle types; p. 445 added; stale 'abstract read' wording removed (REF051) |
+| CL544 | biozones | BZ0008;BZ0009 | fixed | BZ0008 note: no age given for the zone (stale 'part read' wording); BZ0009 age filled: basal palynoflora late Eifelian (REF082 p. 63) |
+| CL545 | reservoir_properties | RP0021;RP0022;RP0023;RP0024;RP0025 | fixed | field link changed from the Hawiyah gas-condensate field (Jauf) to the Ghawar field: REF095 studies the Arab-D in the Hawiyah area of Ghawar (p. 355) |
+| CL546 | fossils | FOS0022;FOS0027 | fixed | note added: the plate caption of REF103 gives a different age or quadrangle from the text; both kept |
+| CL548 | sequence_stratigraphy | SEQ0645 | fixed | age: REF147 p. 96 gives both middle Sakmarian (heading) and late Sakmarian (GTS 2004); both kept |
+| CL549 | biozones | BZ0004;BZ0005 | fixed | BZ0004 keeps both host-sequence ages REF143 gives (p. 173 and p. 174); BZ0005 Middle Permian was not stated in REF143, which defers to Stephenson et al. (2003) |
+| CL553 | sequence_stratigraphy | SEQ0565;SEQ0566 | fixed | age: REF168 p. 41-42 dates only the T/R cycle (Callovian to basal Tithonian), not J40 (Callovian) or J50 (Oxfordian) themselves |
+| CL555 | strat_units | SU347;SU348;SU349;SU350;SU351;SU352;SU353;SU354;SU355;SU356 | fixed | age: REF174 p. 168 and 171 give member stage assignments that differ from the chrono-sequence ages used; both kept; p. 171 labels the Tuwaiq T-units the other way round, noted |
+| CL571 | strat_units | SU379 | fixed | REF259: both age statements kept (p. 49 summary; p. 58 text) |
+| CL572 | strat_units | SU382 | fixed | REF259 p. 64: Sakmarian depositional age added beside the summary age |
+| CL577 | geochronology | GEO002 | fixed | REF005 (web fetch): text p. 19 gives sample 111564, tables 111566; both kept |
+| CL578 | terranes | TER007 | fixed | REF005: model-1 statement is on p. 23, page added |
+| CL579 | petroleum_systems | PS001 | fixed | REF012 (web fetch) p. 21-22: Khuff seal is anhydrites, carbonate rocks and shale beds, not shales alone |

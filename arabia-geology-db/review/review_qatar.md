@@ -51,3 +51,29 @@ No fixes were needed after the read-back.
 - GeoArabia-sourced Qatar rows: names and numbers checked against the papers. No number flags. The name flags are only wording.
 - REF026 (Minerals Yearbook 2020-21): the 10 fields and 4 quarry and mine records match Table 2 in names, companies and onshore or offshore. The online copy did not settle whether the crude petroleum rows are on p. 62.6 or p. 62.7, so the recorded page is kept.
 - No changes needed. Review clean.
+
+## Status after the row-by-row source reading, 2026-12-24
+
+Every Qatar row (58 rows citing 8 sources) was read again, one by one, against the page, table or figure it cites. Each fix is a row of change_log.csv.
+
+Current records for this country (these counts replace any earlier "No ..." line above):
+
+| Table | Records |
+|---|---|
+| basins_petroleum | 10 |
+| biozones | 8 |
+| geochemistry | 11 |
+| geochronology | 2 |
+| geosites | 1 |
+| minerals | 4 |
+| petroleum_systems | 1 |
+| regions | 2 |
+| sequence_stratigraphy | 6 |
+| strat_units | 13 |
+| rows with coordinates | 0 |
+
+Fixes in this reading that touch this country (1):
+
+| Change | Table | Record | Action | Fix and source |
+|---|---|---|---|---|
+| CL550 | strat_units | SU187 | fixed | age page: REF148 p. 38 states the studied material is late Early Aptian; p. 37 only gives a presumed marine signal |

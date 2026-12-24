@@ -81,3 +81,15 @@ Draft records. Each row was read against its paper; page, table or figure is in 
 - 20 rows hold several countries joined by ";" where the source names them: a regional surface, zone or deposit. The viewer's country filter and count table now count such a row under each named country (it compared the whole string before). The review link check already splits on ";". README updated.
 - Rows with country "not known" were checked against their papers. Seven now carry the country their paper states: GCH0081 (Lekhwair-7 well, Oman, p. 467), PS028 (68 locations in Saudi Arabia, Oman, the UAE and Yemen, p. 339), MIN133 (Jordan, Saudi Arabia, Iraq, Syria, p. 73-78), STR073 (Jabal Sumeini, northern Oman, p. 119), STR101 (Saih Hatat and Ghaba in north Oman; the Tabas part is off the plate), STR125 (Syrian Arc, western Jordan to southeastern Syria, p. 81), STR126 (Ga'ara, western Iraq, p. 78).
 - The 409 left are mostly Arabian Plate-wide sequence charts (346), Neutral Zone fields shared by Kuwait and Saudi Arabia, USGS provinces whose countries the source does not give, Zagros formations that REF038 does not place, and border structures whose papers do not say which side.
+
+## Status after the row-by-row source reading, 2026-12-24
+
+Rows with no single country (country_code not known; 409 rows) were read the same way, one by one, against the page, table or figure each cites. Each fix is a row of change_log.csv.
+
+Fixes in this reading for these rows (3):
+
+| Change | Table | Record | Action | Fix and source |
+|---|---|---|---|---|
+| CL541 | regional_stratigraphy | RS347;RS348;RS349;RS350;RS351;RS352 | fixed | Chalki Volcanics moved to share position 2 with the Pirispiki Red Beds (REF071 p. 237 says they may be part of it); later units renumbered |
+| CL543 | regional_stratigraphy | RS191;RS192;RS193;RS194;RS195;RS196;RS197;RS198;RS199;RS200 | fixed | Kohlan placed below Shuqra (REF081 p. 21: Shuqra conformably overlies the Kohlan); later positions moved up by one; stale abstract wording removed |
+| CL556 | regional_stratigraphy | RS276;RS277;RS278;RS279;RS280;RS281;RS282;RS283;RS284;RS285;RS286;RS287;RS288;RS289 | fixed | order: REF174 p. 168 puts the Hisyan Member above the 'Atash Member; positions from the Hisyan up moved by one |

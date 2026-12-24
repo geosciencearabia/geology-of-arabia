@@ -63,3 +63,37 @@ No fixes were needed after the read-back.
   - SU049 Sabatayn Formation stays "not known": only its Shabwah Member is dated (Tithonian).
 - REF013 (PP 560-B): unit ages match. A few start pages differ by one page from the online copy's reading (Kohlan, Amran, Trap), and cannot be settled from that copy.
 - Review re-run: clean.
+
+## Status after the row-by-row source reading, 2026-12-24
+
+Every Yemen row (92 rows citing 13 sources) was read again, one by one, against the page, table or figure it cites. Each fix is a row of change_log.csv. Could not check: the web copy of PP 560-C (REF014) ends before p. C31, so the Ghabar Group page could not be seen; its description was checked in the abstract.
+
+Current records for this country (these counts replace any earlier "No ..." line above):
+
+| Table | Records |
+|---|---|
+| basins_petroleum | 20 |
+| fossils | 1 |
+| geochemistry | 10 |
+| geosites | 1 |
+| igneous_metamorphic | 3 |
+| minerals | 8 |
+| petroleum_systems | 5 |
+| regions | 3 |
+| reservoir_properties | 6 |
+| strat_units | 31 |
+| structures | 4 |
+| rows with coordinates | 0 |
+
+Fixes in this reading that touch this country (8):
+
+| Change | Table | Record | Action | Fix and source |
+|---|---|---|---|---|
+| CL519 | strat_units | SU047;SU048 | filled | age from fig. 12 labels, REF015 p. 17 |
+| CL520 | strat_units | SU054 | fixed | both ages kept: Berriasian (p. 21) and Tithonian (p. 17), REF015 |
+| CL526 | petroleum_systems | PS028 | fixed | country codes from the 68 study locations, REF074 p. 339 |
+| CL580 | strat_units | SU034;SU038 | fixed | REF013 (web fetch): pages added where the age label (B4) and the interbedding statement (B3) are |
+| CL581 | strat_units | SU039 | fixed | REF014 (web fetch): Precambrian age is from Table 1 (p. C2), page added |
+| CL582 | petroleum_systems | PS004 | fixed | REF016 (web fetch): reservoirs split by assessment unit as the fact sheet gives them; Harshiyat wording |
+| CL583 | strat_units | SU057 | fixed | REF016: wording as in the source (mixed Type III and II source rocks) |
+| CL584 | basins_petroleum | FLD026 | fixed | REF017 (web fetch): note no longer calls the governorate and basin statements inconsistent; pages given |

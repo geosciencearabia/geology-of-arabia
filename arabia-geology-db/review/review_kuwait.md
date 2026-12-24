@@ -58,3 +58,33 @@ No fixes were needed after the read-back.
 - GeoArabia-sourced Kuwait rows: names and numbers checked against the papers. One number flag, STR071, is a record ID in its note, not a value. The name flags are only wording.
 - REF031 (Minerals Yearbook 2020-21): the 19 fields and the Shuaiba salt pan match Table 2 (p. 56.5-56.6). This includes South Rumaila, which the table places in northern Kuwait, and the four Partitioned Neutral Zone fields, which stay without a country.
 - No changes needed. Review clean.
+
+## Status after the row-by-row source reading, 2026-12-24
+
+Every Kuwait row (90 rows citing 16 sources) was read again, one by one, against the page, table or figure it cites. Each fix is a row of change_log.csv.
+
+Current records for this country (these counts replace any earlier "No ..." line above):
+
+| Table | Records |
+|---|---|
+| basins_petroleum | 19 |
+| biozones | 2 |
+| geochemistry | 6 |
+| geochronology | 3 |
+| groundwater | 2 |
+| minerals | 1 |
+| petroleum_systems | 1 |
+| regions | 6 |
+| reservoir_properties | 11 |
+| sequence_stratigraphy | 3 |
+| strat_units | 27 |
+| structures | 9 |
+| rows with coordinates | 0 |
+
+Fixes in this reading that touch this country (3):
+
+| Change | Table | Record | Action | Fix and source |
+|---|---|---|---|---|
+| CL537 | basins_petroleum | FLD178;FLD179 | fixed | notes: commodity not stated in the text (stale abstract wording) (REF059) |
+| CL588 | strat_units | SU085 | fixed | REF030 (web fetch) p. F6: top of the Jurassic not accurately determined |
+| CL589 | structures | STR016 | fixed | REF030: the dip-reversal statement is on p. F4 |

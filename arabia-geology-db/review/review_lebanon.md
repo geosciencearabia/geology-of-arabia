@@ -51,3 +51,18 @@ No fixes were needed after the read-back.
 - GeoArabia-sourced rows: names and numbers checked against the papers. No number flags. The name flags are only wording, or come from REF227's text, which has no page breaks.
 - Other sources: REF038 unit ages, roles and the absence of a stated country match the fact sheet (Iran); REF040 and REF041 rows were left as read on Dec 22.
 - No changes needed. Review clean.
+
+## Status after the row-by-row source reading, 2026-12-24
+
+Every Lebanon row (10 rows citing 2 sources) was read again, one by one, against the page, table or figure it cites. Each fix is a row of change_log.csv.
+
+Current records for this country (these counts replace any earlier "No ..." line above):
+
+| Table | Records |
+|---|---|
+| igneous_metamorphic | 1 |
+| strat_units | 2 |
+| structures | 7 |
+| rows with coordinates | 0 |
+
+No fixes in this reading touch this country.

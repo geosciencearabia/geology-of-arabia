@@ -34,7 +34,7 @@ First review run: 0 problems after the age check word list was extended. The rea
 
 - The PP 560-I text read online ends before its economic geology section; that section is not yet used.
 - Belqa Group has no age range for the group as a whole in the source; age left not known.
-- Al Quwayrah-Al Mudawwarah zone is described but not formally named a fracture zone in the source.
+- ~~Al Quwayrah-Al Mudawwarah zone is described but not formally named a fracture zone in the source.~~ Settled 2026-12-24: the source calls it a northwest-striking fracture zone between the two towns (p. 122-123); the record name is built from the town names (STR023).
 - ~~Ajloun marble entry has a 'Valley, Karak' fragment whose meaning is unclear in the table.~~ Settled 2026-12-23: read as Ajloun, Jordan Valley, Karak (MIN109).
 - Hamza and Risha fields are not linked to a petroleum system: no source read assigns them.
 - No Jordan aquifers, ages, geohazards, geosites, coordinates or Arabic names; no PDFs or outlines (downloads blocked).
@@ -65,3 +65,39 @@ No fixes were needed after the read-back.
 - REF033 (Minerals Yearbook 2020-21): the 37 mine and quarry records, Risha and Hamza match Table 2 (p. 55.8-55.10).
 - Fixed: MIN109 is now "Quarries at Ajloun, Jordan Valley, Karak". The location is split over two lines of the table; it was recorded before as Ajloun only, with a note on the fragment.
 - Review re-run: clean.
+
+## Status after the row-by-row source reading, 2026-12-24
+
+Every Jordan row (166 rows citing 14 sources) was read again, one by one, against the page, table or figure it cites. Each fix is a row of change_log.csv.
+
+Current records for this country (these counts replace any earlier "No ..." line above):
+
+| Table | Records |
+|---|---|
+| basins_petroleum | 4 |
+| biozones | 10 |
+| fossils | 4 |
+| geochemistry | 7 |
+| geochronology | 6 |
+| geosites | 8 |
+| igneous_metamorphic | 3 |
+| minerals | 38 |
+| regions | 5 |
+| reservoir_properties | 1 |
+| sequence_stratigraphy | 10 |
+| strat_units | 66 |
+| structures | 4 |
+| rows with coordinates | 5 |
+
+Fixes in this reading that touch this country (8):
+
+| Change | Table | Record | Action | Fix and source |
+|---|---|---|---|---|
+| CL522 | minerals | MIN109 | fixed | location read as Ajloun, Jordan Valley, Karak (REF033 Table 2, p. 55.10) |
+| CL527 | minerals | MIN133 | fixed | country codes JOR;SAU;IRQ;SYR from REF228 p. 73-78 |
+| CL528 | structures | STR073;STR101;STR125;STR126 | fixed | country stated in the paper (REF170 p. 119; REF091 p. 467-468; REF228 p. 81, 78) |
+| CL554 | sequence_stratigraphy | SEQ0567;SEQ0569 | fixed | age: REF173 does not date MFS K100/K110 or K180; ages now give the host units' ages (Kurnub Aptian-Albian p. 104; Muwaqqar Maastrichtian to Paleocene p. 120) |
+| CL565 | geosites | GS031 | fixed | coordinates: REF231 p. 18 gives N 31°38'24.2'', E 35°35'05'' for the Wadi Himara type section; the row had none |
+| CL570 | strat_units | SU250 | fixed | REF252: second age statement (p. 87, to Darriwilian) added to notes |
+| CL590 | strat_units | SU111;SU115;SU124 | fixed | REF032 (web fetch): Ajlun Group has no stated age (members span Cenomanian-Santonian); massive limestone age is on p. 119; lower syntectonic conglomerate has no stated age, fossil evidence given instead |
+| CL594 | structures | STR023 | fixed | REF032 (web fetch): the source does call it a fracture zone (p. 122-123); note corrected |
