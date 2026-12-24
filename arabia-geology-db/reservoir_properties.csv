@@ -71,7 +71,7 @@ RP0069,porosity,about 10-12,%,average,,,SYR,log,REF250,p. 184,draft,high,yes,202
 RP0070,porosity,< 6,%,average,,,SYR,log,REF250,p. 184,draft,high,yes,2026-12-23,"Zone A3, Souedih oilfield."
 RP0071,porosity,up to 12-13,%,maximum,,,JOR,not known,REF252,p. 95,draft,medium,yes,2026-12-23,"Lowermost unit of the Ram Group, Jordan."
 RP0072,porosity,10-35,%,range (most of the reservoir zones),SU422,,OMN,log,REF257,p. 145,draft,high,yes,2026-12-23,"Upper Shu'aiba reservoir zones, northwestern Oman."
-RP0073,porosity,< 2 to almost 40,%,range,SU425,,OMN,neutron-density logs and core plugs,REF266,p. 149,draft,high,yes,2026-12-23,"Silicilyte, Well 1, Field A; micro-Darcy permeability; reservoir up to 375 m thick."
+RP0073,porosity,< 2 to almost 40,%,range,SU425,,OMN,neutron-density logs and core plugs,REF266,"p. 149, 157",draft,high,yes,2026-12-23,"Silicilyte, Well 1, Field A (range on p. 157); micro-Darcy permeability; reservoir up to 375 m thick."
 RP0074,porosity,about 3 (matrix),%,typical,SU236;SU230,FLD129,IRQ,not known,REF267,p. 201,draft,high,yes,2026-12-23,"Shiranish and Kometan formations, Taq Taq field; fracture permeability 200-10,000 mD."
 RP0075,permeability,"200-10,000 (fracture)",mD,range,SU236;SU230,FLD129,IRQ,not known,REF267,p. 201,draft,high,yes,2026-12-23,"Shiranish and Kometan formations, Taq Taq field."
 RP0076,porosity,about 8 (matrix),%,typical,,FLD129,IRQ,not known,REF267,p. 201,draft,high,yes,2026-12-23,"Qamchuqa Formation, Taq Taq field."
