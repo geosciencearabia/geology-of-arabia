@@ -1,36 +1,36 @@
 feature_id,name_en,name_ar,feature_type,country_code,description,latitude,longitude,geometry_wkt,ref_id,ref_location,record_status,confidence,checked_against_source,checked_on,notes
-IGN001,Jabal al Wask ophiolite,not known,ophiolite,SAU,ophiolite in the Yanbu suture zone; geochemistry published by Bakor et al. (1976),,,,REF115,"p. 107 (fig. 3), 112",draft,high,yes,2026-12-23,Figure 3 spells it Jabal al Wasq.
-IGN003,Thurwah ophiolite,not known,ophiolite,SAU,"ophiolite in the Bi'r Umq suture zone; its pillow basalts have trace-element characteristics of lavas of present-day back-arc settings (the authors' ICP-MS data); its gabbro holds xenocrystic zircons of about 1,200 Ma (after Pallister et al. 1987)",,,,REF115,"p. 110, 112",draft,high,yes,2026-12-23,"Spelled Thurwah (p. 110), Turwah (p. 112) and Tharwah (fig. 3, p. 107)."
-IGN005,Harrat Rahat,not known,Cenozoic volcanic field (harrat),SAU,spans about 310 km from near Makkah al Mukarramah in the south; most recent eruption 1256 C.E.,,,,REF008,p. 1,draft,high,yes,2026-12-22,"Area of about 20,000 km2 is given only in the unnumbered Arabic summary, not the English text."
-IGN006,Harrat Kuramāʻ,not known,Cenozoic volcanic field (harrat),SAU,"adjacent, generally older than Harrat Rahat",,,,REF008,p. 3 (fig. 2 caption),draft,high,yes,2026-12-22,Figure 2 label prints Kuramā‘ with a different apostrophe.
-IGN007,Harrat Khaybar,not known,Cenozoic volcanic field (harrat),SAU,named (Jabal Qidr and Habir at Harrat Khaybar),,,,REF008,p. 6,draft,high,yes,2026-12-22,
-IGN008,Harrat Lunayyir,not known,Cenozoic volcanic field (harrat),SAU,failed eruption of 2009 that ruptured the ground,,,,REF008,"p. 4-5, 10",draft,high,yes,2026-12-22,
-IGN009,Harrat Hadan,not known,Cenozoic volcanic field (harrat),SAU,named,,,,REF008,p. 9,draft,high,yes,2026-12-22,
-IGN010,basalt of Al Labah (bla),not known,volcanic map unit,SAU,product of the 1256 C.E. eruption,,,,REF009,"p. 2; Table 2, p. 18",draft,high,yes,2026-12-22,"Unit symbols come from Downs and others (2019), not read."
-IGN011,trachyte of Um Rgaibah (trg),not known,volcanic map unit,SAU,not known,,,,REF009,p. 22,draft,high,yes,2026-12-22,
-IGN012,basalt of Al Du'aythah (bdu),not known,volcanic map unit,SAU,not known,,,,REF009,p. 6,draft,high,yes,2026-12-22,
-IGN013,basalt of Musawda'ah (bms),not known,volcanic map unit,SAU,not known,,,,REF009,"fig. 7 legend, p. 22",draft,high,yes,2026-12-22,
-IGN014,hawaiite of Al Anahi 3 (han3),not known,volcanic map unit,SAU,not known,,,,REF009,"fig. 7 legend, p. 22",draft,high,yes,2026-12-22,
-IGN015,unit bsof,not known,volcanic map unit,SAU,name not given in the text read,,,,REF009,"Table 2, p. 18",draft,high,yes,2026-12-22,
-IGN016,unit bnof,not known,volcanic map unit,SAU,name not given in the text read,,,,REF009,"Table 2, p. 18",draft,high,yes,2026-12-22,
-IGN017,unit bcef,not known,volcanic map unit,SAU,name not given in the text read,,,,REF009,"Table 2, p. 18",draft,high,yes,2026-12-22,
-IGN018,San'a-'Amran volcanic field,not known,recent volcanic field,YEM,one of three recent volcanic fields,,,,REF013,p. B17,draft,high,yes,2026-12-22,Diacritics in the printed name omitted.
-IGN019,Sirwah-Ma'rib volcanic field,not known,recent volcanic field,YEM,one of three recent volcanic fields,,,,REF013,p. B17-B18,draft,high,yes,2026-12-22,Diacritics omitted.
-IGN020,Dhamar-Rada' volcanic field,not known,recent volcanic field,YEM,one of three recent volcanic fields; solfataras noted,,,,REF013,p. B17-B18,draft,high,yes,2026-12-22,Diacritics omitted.
-IGN021,Semail ophiolite,not known,ophiolite,OMN,"formed at a spreading center within the Tethyan sea during Mesozoic time; perhaps 30,000 cu km; emplaced by Late Cretaceous southwesterly directed overthrusting",,,,REF020,"p. 10, 19-20",draft,high,yes,2026-12-22,The report spells it Semail.
-IGN022,Plateau Basalts (Northern Plateau Basalt province),not known,basalt province,JOR,plateau basalts,,,,REF032,"p. 16-17, 122-123",draft,high,yes,2026-12-22,"The Plateau Basalts of Djebel ed Drouz and Wadi Hauran cover about 45,000 km2 (p. 123)."
-IGN023,Jabal Ess ophiolite,not known,ophiolite,SAU,"in the Yanbu suture zone, northeastern Shield; predates the oldest nearby arc rocks by as much as 40 Ma (after Pallister et al. 1987)",,,,REF115,"p. 107 (fig. 3), 112",draft,high,yes,2026-12-23,
-IGN024,Darb Zubaydah ophiolite,not known,ophiolite,SAU,in the Nabitah suture zone,,,,REF115,"p. 107 (fig. 3), 112",draft,high,yes,2026-12-23,
-IGN025,Halaban ophiolite,not known,ophiolite,SAU,marks the western border of the Ad Dawadimi terrane on the aeromagnetic map,,,,REF115,"p. 107 (fig. 3), 108, 113, 115",draft,high,yes,2026-12-23,
-IGN026,Furayhah batholith,not known,batholith,SAU,intrusive complex of the Nabitah belt with a sigmoidal fabric,,,,REF115,"p. 108, 115",draft,high,yes,2026-12-23,
-IGN027,Al Bara batholith,not known,batholith,SAU,intrusive complex of the Nabitah belt with a sigmoidal fabric,,,,REF115,"p. 108, 115",draft,high,yes,2026-12-23,
-IGN028,Tin complex,not known,granodiorite gneiss,SAU,syntectonic NW-trending granodiorite gneiss in the Ruwah strand of the Najd fault zone,,,,REF115,p. 115,draft,high,yes,2026-12-23,
-IGN029,Kirsh dome,not known,gneiss dome,SAU,central Shield gneiss dome; metamorphic assemblages suggest about 10 to 15 km of uplift,,,,REF115,"p. 108, 116",draft,high,yes,2026-12-23,Spelled Jabal Kirsh on p. 108.
-IGN030,Wadi Sirhan traps,not known,basalt outcrops,SYR,basaltic outcrops in southwestern Syria that give poor seismic records,,,,REF110,p. 583,draft,high,yes,2026-12-23,
-IGN031,Kocali Complex,not known,ophiolites and submarine lavas,TUR,emplaced from the Taurus fold belt into the foredeep (with Karadur Complex platform carbonates),,,,REF109,p. 479,draft,high,yes,2026-12-23,Senonian to Danian time slice.
-IGN032,"Late Jurassic to Early Cretaceous alkali basalts, Lebanon",not known,alkali-basalt magmatism,LBN,extensive late Oxfordian to Barremian block-faulting and alkali-basalt magmatism (after Walley 2001),,,,REF109,p. 463,draft,high,yes,2026-12-23,
-IGN033,Mawat ultramafic complex,not known,ophiolite,IRQ,ophiolite thrust sheet in the Zagros Suture Zone,,,,REF220,p. 109,draft,high,yes,2026-12-23,
-IGN034,Penjwin ultramafic complex,not known,ophiolite,IRQ,ophiolite thrust sheet in the Zagros Suture Zone,,,,REF220,p. 109,draft,high,yes,2026-12-23,
-IGN035,Feinan Granite Suite,not known,granite suite (Araba Complex),JOR,igneous rocks against which the Salib Formation onlaps in the Dana-Feinan area,,,,REF252,"p. 98, 109",draft,high,yes,2026-12-23,
-IGN036,Aheimir Volcanic Suite,not known,volcanic suite (Araba Complex),JOR,volcanic rocks of the Araba Complex in the Feinan-Dana area; no fossils described,,,,REF252,p. 109,draft,high,yes,2026-12-23,Also described in REF260 (p. 130).
+IGN001,Jabal al Wask ophiolite,not known,ophiolite,SAU,ophiolite in the Yanbu suture zone; geochemistry published by Bakor et al. (1976),,,,REF115,"p. 107 (fig. 3), 112",draft,high,yes,2026-12-24,Figure 3 spells it Jabal al Wasq.
+IGN003,Thurwah ophiolite,not known,ophiolite,SAU,"ophiolite in the Bi'r Umq suture zone; its pillow basalts have trace-element characteristics of lavas of present-day back-arc settings (the authors' ICP-MS data); its gabbro holds xenocrystic zircons of about 1,200 Ma (after Pallister et al. 1987)",,,,REF115,"p. 110, 112",draft,high,yes,2026-12-24,"Spelled Thurwah (p. 110), Turwah (p. 112) and Tharwah (fig. 3, p. 107)."
+IGN005,Harrat Rahat,not known,Cenozoic volcanic field (harrat),SAU,spans about 310 km from near Makkah al Mukarramah in the south; most recent eruption 1256 C.E.,,,,REF008,p. 1,draft,high,yes,2026-12-24,"Area of about 20,000 km2 is given only in the unnumbered Arabic summary, not the English text."
+IGN006,Harrat Kuramāʻ,not known,Cenozoic volcanic field (harrat),SAU,"adjacent, generally older than Harrat Rahat",,,,REF008,p. 3 (fig. 2 caption),draft,high,yes,2026-12-24,Figure 2 label prints Kuramā‘ with a different apostrophe.
+IGN007,Harrat Khaybar,not known,Cenozoic volcanic field (harrat),SAU,named (Jabal Qidr and Habir at Harrat Khaybar),,,,REF008,p. 6,draft,high,yes,2026-12-24,
+IGN008,Harrat Lunayyir,not known,Cenozoic volcanic field (harrat),SAU,failed eruption of 2009 that ruptured the ground,,,,REF008,"p. 4-5, 10",draft,high,yes,2026-12-24,
+IGN009,Harrat Hadan,not known,Cenozoic volcanic field (harrat),SAU,named,,,,REF008,p. 9,draft,high,yes,2026-12-24,
+IGN010,basalt of Al Labah (bla),not known,volcanic map unit,SAU,product of the 1256 C.E. eruption,,,,REF009,"p. 2; Table 2, p. 18",draft,high,yes,2026-12-24,"Unit symbols come from Downs and others (2019), not read."
+IGN011,trachyte of Um Rgaibah (trg),not known,volcanic map unit,SAU,not known,,,,REF009,p. 22,draft,high,yes,2026-12-24,
+IGN012,basalt of Al Du'aythah (bdu),not known,volcanic map unit,SAU,not known,,,,REF009,p. 6,draft,high,yes,2026-12-24,
+IGN013,basalt of Musawda'ah (bms),not known,volcanic map unit,SAU,not known,,,,REF009,"fig. 7 legend, p. 22",draft,high,yes,2026-12-24,
+IGN014,hawaiite of Al Anahi 3 (han3),not known,volcanic map unit,SAU,not known,,,,REF009,"fig. 7 legend, p. 22",draft,high,yes,2026-12-24,
+IGN015,unit bsof,not known,volcanic map unit,SAU,name not given in the text read,,,,REF009,"Table 2, p. 18",draft,high,yes,2026-12-24,
+IGN016,unit bnof,not known,volcanic map unit,SAU,name not given in the text read,,,,REF009,"Table 2, p. 18",draft,high,yes,2026-12-24,
+IGN017,unit bcef,not known,volcanic map unit,SAU,name not given in the text read,,,,REF009,"Table 2, p. 18",draft,high,yes,2026-12-24,
+IGN018,San'a-'Amran volcanic field,not known,recent volcanic field,YEM,one of three recent volcanic fields,,,,REF013,p. B17,draft,high,yes,2026-12-24,Diacritics in the printed name omitted.
+IGN019,Sirwah-Ma'rib volcanic field,not known,recent volcanic field,YEM,one of three recent volcanic fields,,,,REF013,p. B17-B18,draft,high,yes,2026-12-24,Diacritics omitted.
+IGN020,Dhamar-Rada' volcanic field,not known,recent volcanic field,YEM,one of three recent volcanic fields; solfataras noted,,,,REF013,p. B17-B18,draft,high,yes,2026-12-24,Diacritics omitted.
+IGN021,Semail ophiolite,not known,ophiolite,OMN,"formed at a spreading center within the Tethyan sea during Mesozoic time; perhaps 30,000 cu km; emplaced by Late Cretaceous southwesterly directed overthrusting",,,,REF020,"p. 10, 19-20",draft,high,yes,2026-12-24,The report spells it Semail.
+IGN022,Plateau Basalts (Northern Plateau Basalt province),not known,basalt province,JOR,plateau basalts,,,,REF032,"p. 16-17, 122-123",draft,high,yes,2026-12-24,"The Plateau Basalts of Djebel ed Drouz and Wadi Hauran cover about 45,000 km2 (p. 123)."
+IGN023,Jabal Ess ophiolite,not known,ophiolite,SAU,"in the Yanbu suture zone, northeastern Shield; predates the oldest nearby arc rocks by as much as 40 Ma (after Pallister et al. 1987)",,,,REF115,"p. 107 (fig. 3), 112",draft,high,yes,2026-12-24,
+IGN024,Darb Zubaydah ophiolite,not known,ophiolite,SAU,in the Nabitah suture zone,,,,REF115,"p. 107 (fig. 3), 112",draft,high,yes,2026-12-24,
+IGN025,Halaban ophiolite,not known,ophiolite,SAU,marks the western border of the Ad Dawadimi terrane on the aeromagnetic map,,,,REF115,"p. 107 (fig. 3), 108, 113, 115",draft,high,yes,2026-12-24,
+IGN026,Furayhah batholith,not known,batholith,SAU,intrusive complex of the Nabitah belt with a sigmoidal fabric,,,,REF115,"p. 108, 115",draft,high,yes,2026-12-24,
+IGN027,Al Bara batholith,not known,batholith,SAU,intrusive complex of the Nabitah belt with a sigmoidal fabric,,,,REF115,"p. 108, 115",draft,high,yes,2026-12-24,
+IGN028,Tin complex,not known,granodiorite gneiss,SAU,syntectonic NW-trending granodiorite gneiss in the Ruwah strand of the Najd fault zone,,,,REF115,p. 115,draft,high,yes,2026-12-24,
+IGN029,Kirsh dome,not known,gneiss dome,SAU,central Shield gneiss dome; metamorphic assemblages suggest about 10 to 15 km of uplift,,,,REF115,"p. 108, 116",draft,high,yes,2026-12-24,Spelled Jabal Kirsh on p. 108.
+IGN030,Wadi Sirhan traps,not known,basalt outcrops,SYR,basaltic outcrops in southwestern Syria that give poor seismic records,,,,REF110,p. 583,draft,high,yes,2026-12-24,
+IGN031,Kocali Complex,not known,ophiolites and submarine lavas,TUR,emplaced from the Taurus fold belt into the foredeep (with Karadur Complex platform carbonates),,,,REF109,p. 479,draft,high,yes,2026-12-24,Senonian to Danian time slice.
+IGN032,"Late Jurassic to Early Cretaceous alkali basalts, Lebanon",not known,alkali-basalt magmatism,LBN,extensive late Oxfordian to Barremian block-faulting and alkali-basalt magmatism (after Walley 2001),,,,REF109,p. 463,draft,high,yes,2026-12-24,
+IGN033,Mawat ultramafic complex,not known,ophiolite,IRQ,ophiolite thrust sheet in the Zagros Suture Zone,,,,REF220,p. 109,draft,high,yes,2026-12-24,
+IGN034,Penjwin ultramafic complex,not known,ophiolite,IRQ,ophiolite thrust sheet in the Zagros Suture Zone,,,,REF220,p. 109,draft,high,yes,2026-12-24,
+IGN035,Feinan Granite Suite,not known,granite suite (Araba Complex),JOR,igneous rocks against which the Salib Formation onlaps in the Dana-Feinan area,,,,REF252,"p. 98, 109",draft,high,yes,2026-12-24,
+IGN036,Aheimir Volcanic Suite,not known,volcanic suite (Araba Complex),JOR,volcanic rocks of the Araba Complex in the Feinan-Dana area; no fossils described,,,,REF252,p. 109,draft,high,yes,2026-12-24,Also described in REF260 (p. 130).
 IGN037,Potassic mafic intrusions of the Huqf area,not known,potassic mafic intrusive rocks,OMN,Intruded on the eastern side of the Ghaba Salt Basin into the shoulder of an intra-continental rift; first clear evidence of Mid Ordovician rift-shoulder uplift in the Huqf area.,,,,REF091,p. 467,draft,high,yes,2026-12-23,

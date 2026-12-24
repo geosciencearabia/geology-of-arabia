@@ -1,9 +1,9 @@
 aquifer_id,name_en,name_ar,aquifer_type,country_code,unit_id,geometry_wkt,ref_id,ref_location,record_status,confidence,checked_against_source,checked_on,notes
-AQ001,Zone C aquifer,not known,aquifer,BHR,SU023,,REF028,p. E3,draft,high,yes,2026-12-22,Fresh-water zone in the Rus Formation.
-AQ002,Zone B aquifer,not known,aquifer,BHR,SU078,,REF028,p. E3,draft,high,yes,2026-12-22,In the Brown crystalline limestone member of the Dammam Formation.
-AQ003,Zone A aquifer,not known,aquifer,BHR,SU080,,REF028,p. E3-E4,draft,high,yes,2026-12-22,In the White limestone member of the Dammam Formation.
-AQ004,Dammam Limestone aquifer,not known,aquifer,KWT,SU024,,REF030,p. F4-F5,draft,high,yes,2026-12-22,"Volumetrically the most important aquifer in Kuwait; usable water (under 5,000 ppm) in the southwest quarter, very saline elsewhere."
-AQ005,Dibdibba aquifer,not known,aquifer,KWT,SU094,,REF030,p. F4,draft,high,yes,2026-12-22,Potable water found at about 100 ft west of the Raudhatain field in 1960; reserves estimated at 100 billion gallons in 1961.
+AQ001,Zone C aquifer,not known,aquifer,BHR,SU023,,REF028,p. E3,draft,high,yes,2026-12-24,Fresh-water zone in the Rus Formation.
+AQ002,Zone B aquifer,not known,aquifer,BHR,SU078,,REF028,p. E3,draft,high,yes,2026-12-24,In the Brown crystalline limestone member of the Dammam Formation.
+AQ003,Zone A aquifer,not known,aquifer,BHR,SU080,,REF028,p. E3-E4,draft,high,yes,2026-12-24,In the White limestone member of the Dammam Formation.
+AQ004,Dammam Limestone aquifer,not known,aquifer,KWT,SU024,,REF030,p. F4-F5,draft,high,yes,2026-12-24,"Volumetrically the most important aquifer in Kuwait; usable water (under 5,000 ppm) in the southwest quarter, very saline elsewhere."
+AQ005,Dibdibba aquifer,not known,aquifer,KWT,SU094,,REF030,p. F4,draft,high,yes,2026-12-24,Potable water found at about 100 ft west of the Raudhatain field in 1960; reserves estimated at 100 billion gallons in 1961.
 AQ006,Umm Er Radhuma aquifer,not known,"aquifer (Tertiary carbonate, karstic)",OMN,SU227,,REF052,"p. 495, 499-503",draft,high,yes,2026-12-23,"Main and most active aquifer; recharged mainly from the Dhofar and Oman mountains with some from Saudi Arabia; flow mostly through karstic features, about 10 m per year from South Oman pumping tests (value cited from Al-Lamki, 1992); underlain by the Shammar Shale aquitard."
 AQ007,Fars/Dammam aquifer,not known,aquifer (Tertiary),OMN,,,REF052,p. 500,draft,high,yes,2026-12-23,The upper of the two Tertiary aquifers; the Tertiary carbonates are about 500 m thick.
 AQ008,Shammar aquitard,not known,aquitard,OMN,SU228,,REF052,"p. 498 (fig. 3), 500",draft,high,yes,2026-12-23,Separates the Umm Er Radhuma aquifer from deeper units.
@@ -11,4 +11,4 @@ AQ009,Nahr Umr aquitard,not known,aquitard,OMN,SU072,,REF052,"p. 498 (fig. 3), 5
 AQ010,Haushi aquifer,not known,aquifer (Paleozoic clastic),OMN,SU066,,REF052,"p. 495, 499-500",draft,high,yes,2026-12-23,Fluvio-glacial and continental clastics; regionally treated as one system with the Haima aquifer (continuous hydrostatic gradients).
 AQ011,Haima aquifer,not known,aquifer (Paleozoic clastic),OMN,SU062,,REF052,"p. 495, 499-500",draft,high,yes,2026-12-23,Deepest known aquifers (Cambrian to Early Silurian Haima clastics); regionally one system with the Haushi aquifer.
 AQ012,Huqf stagnant aquifer,not known,aquifer (stagnant),OMN,SU058,,REF052,"p. 498 (fig. 3), 500",draft,high,yes,2026-12-23,"Precambrian-Cambrian; few salinity data, above 200,000 mg/L, taken as very old, stagnant water. The Precambrian basement is an aquiclude."
-AQ013,Wajid Group aquifer,not known,sandstone aquifer,SAU,SU378,,REF259,p. 49,draft,high,yes,2026-12-23,One of the most important aquifers of the Arabian Peninsula and a main groundwater reservoir of southern Saudi Arabia.
+AQ013,Wajid Group aquifer,not known,sandstone aquifer,SAU,SU378,,REF259,p. 49,draft,high,yes,2026-12-24,One of the most important aquifers of the Arabian Peninsula and a main groundwater reservoir of southern Saudi Arabia.

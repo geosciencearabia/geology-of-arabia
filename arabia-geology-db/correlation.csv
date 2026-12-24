@@ -1,82 +1,82 @@
 corr_id,unit_id,equivalent_unit_name,equivalent_unit_id,equivalent_country_code,relation,ref_id,ref_location,record_status,confidence,checked_against_source,checked_on,notes
-COR001,SU001,Siq Sandstone,,not known,equivalent,REF004,p. D20 (contents),draft,high,yes,2026-12-22,Country of the equivalent unit not stated in the text read.
-COR002,SU001,Quweira Sandstone,SU098,JOR,equivalent,REF004,p. D20 (contents),draft,high,yes,2026-12-22,"Equivalent unit linked to its Jordan record; its country is from REF032, which describes it in Jordan."
-COR003,SU001,Umm Sahm Sandstone,SU102,JOR,equivalent,REF004,p. D20 (contents),draft,high,yes,2026-12-22,"Equivalent unit linked to its Jordan record; its country is from REF032, which describes it in Jordan."
-COR004,SU001,Ram Sandstone,SU101,JOR,equivalent,REF004,p. D20 (contents),draft,high,yes,2026-12-22,"Equivalent unit linked to its Jordan record; its country is from REF032, which describes it in Jordan."
-COR005,SU032,oldest formations grouped in the Hali Schist,,SAU,equivalent (tentative: 'would be'),REF013,p. B6,draft,high,yes,2026-12-22,
-COR006,SU040,main part of the Medina Series,,SAU,tentatively correlated,REF014,abstract,draft,high,yes,2026-12-22,
-COR007,SU041,Fatima Series,,SAU,correlated,REF014,abstract,draft,high,yes,2026-12-22,
-COR008,SU030,Qusaiba strata in the Qinab-1 well,,YEM,may occur in Yemen,REF015,p. 21,draft,high,yes,2026-12-22,The source hedges with 'may'.
-COR009,SU077,Midra Shale,,SAU,believed to correlate,REF028,p. E3,draft,high,yes,2026-12-22,
-COR010,SU078,Khobar Member,,SAU,correlated,REF028,p. E3,draft,high,yes,2026-12-22,
-COR011,SU079,Alat Marl,,SAU,equivalent unit,REF028,p. E3,draft,high,yes,2026-12-22,
-COR012,SU080,Alat Limestone,,SAU,correlated,REF028,p. E3,draft,high,yes,2026-12-22,The source says 'on the Arabian Peninsula'.
-COR013,SU081,Dam Formation,SU026,SAU,believed to be the equivalent,REF028,p. E4,draft,high,yes,2026-12-22,
-COR014,SU081,Hadrukh Formation,SU025,SAU,believed to be the equivalent,REF028,p. E4,draft,high,yes,2026-12-22,
-COR015,SU081,Lower Fars,,IRN,believed to be the equivalent,REF028,p. E4,draft,high,yes,2026-12-22,
-COR016,SU085,Hith Anhydrite,SU015,SAU,believed to be equivalent,REF030,p. F6,draft,high,yes,2026-12-22,
-COR017,SU092,Lower Fars,,IRN,lateral correlation,REF030,p. F5-F6,draft,high,yes,2026-12-22,Fossils similar to the Clausinellas of the Lower and Middle Fars beds of Iran.
-COR018,SU151,Mirga Mir Formation,,IRQ,equivalent (in part),REF185,p. 106,draft,high,yes,2026-12-23,Northern Iraq (Amadia area); the lower of two Lower Triassic formations correlated with the Habari.
-COR019,SU151,Beduh Formation,,IRQ,equivalent (in part),REF185,p. 106,draft,high,yes,2026-12-23,Northern Iraq (Amadia area); Olenekian.
-COR020,SU151,Humrat Ma'in Formation,,JOR,equivalent,REF185,p. 106,draft,high,yes,2026-12-23,"Scythian, after Wetzel and Morton (1958)."
-COR021,SU152,Gelikhana Formation,,IRQ,equivalent (in part),REF185,p. 107-108,draft,high,yes,2026-12-23,Northern Iraq (Amadia area); Middle Triassic.
-COR022,SU152,Kurrachina Formation,,IRQ,equivalent (in part),REF185,"p. 101, 108",draft,high,yes,2026-12-23,Northern Iraq (Amadia area). The authors correlate it only with the upper part (Member C) of the Abu Fayad on p. 101.
-COR023,SU152,Mulussa Formation,,IRQ,equivalent,REF185,p. 108,draft,high,yes,2026-12-23,Southwestern Iraq (Rutbah area).
-COR024,SU152,Hisban Limestone Formation,,JOR,equivalent,REF185,p. 108,draft,high,yes,2026-12-23,"Wadi Saiyala, Dead Sea area."
-COR025,SU156,Zor Hauran Formation,,IRQ,equivalent,REF185,p. 109,draft,high,yes,2026-12-23,"Rutbah area, southwestern Iraq."
-COR026,SU156,Zarqa gypsiferous Formation,,JOR,equivalent,REF185,p. 109,draft,high,yes,2026-12-23,"Upper Triassic by position, after Morton and Wetzel (1959). Not the Zarqa Group (SU109)."
-COR027,SU157,Jweikhate Formation,,SYR,equivalent,REF185,p. 109,draft,high,yes,2026-12-23,Coastal Chain of Syria.
-COR028,SU157,Rimeh Formation,,not known,equivalent,REF185,p. 111,draft,high,yes,2026-12-23,Hermon Mountain (Anti-Lebanon); the country of the section is not stated.
-COR029,SU178,Marrat Formation,SU009,SAU,equivalent (lower part of the Izhara),REF119,p. 677,draft,high,yes,2026-12-23,Also Marrat Formation of Bahrain. Earlier authors equated the Izhara with the lower Dhruma Formation.
-COR030,SU179,Dhruma Formation (middle and upper parts),SU010,SAU,equivalent,REF119,p. 680,draft,high,yes,2026-12-23,"After Sugden and Standring (1975) and Al-Husseini (1997); Tuwayq escarpment, central Saudi Arabia."
-COR031,SU188,Dam Formation,SU026,SAU,same formation,REF111,p. 9,draft,high,yes,2026-12-23,"Type locality Jabal al Lidam, Saudi Arabia, about 60 km west of Dhahran; about 90 m there."
-COR032,SU192,Khuff Formation,SU191,ARE,age equivalent (outcrop of the subsurface Khuff),REF178,p. 125,draft,high,yes,2026-12-23,
-COR033,SU215,Pabdeh Formation (foredeep shale),SU141,IRN,lateral facies equivalent,REF237,p. 49,draft,high,yes,2026-12-23,Toward Coastal Fars the Jahrum grades into Pabdeh shales.
-COR034,SU217,Burj Formation,SU158,SYR,equivalent (same Middle Cambrian carbonate platform),REF108,p. 415,draft,high,yes,2026-12-23,"Also Burj Formation of Jordan and Saudi Arabia, Mila Formation of northeast Iran and 'Cambrian Dolomite' of southwest Iran."
-COR035,SU217,Burj Limestone Group,SU099,JOR,equivalent (same Middle Cambrian carbonate platform),REF108,p. 415,draft,high,yes,2026-12-23,The source says Burj Formation in Jordan.
-COR036,SU218,Saq Formation,SU001,SAU,equivalent (same clastic apron),REF108,p. 418,draft,high,yes,2026-12-23,Also Disi and Umm Ishrin formations (Jordan) and Khanasar Formation (Syria).
-COR037,SU219,Swab Formation,SU159,SYR,equivalent (deeper-marine Ordovician shales),REF108,p. 418,draft,high,yes,2026-12-23,
-COR038,SU219,Zardkuh Formation,SU205,IRN,equivalent (deeper-marine Ordovician shales),REF108,p. 418-419,draft,high,yes,2026-12-23,Spelled Zardkuh in this source and Zard-Kuh in REF227.
-COR039,SU220,Qusaiba Member,SU030,SAU,equivalent (Silurian shales),REF108,p. 421,draft,high,yes,2026-12-23,"The source lists Qusaiba shale (Saudi Arabia), Mudawwara (Jordan), Sahmah (Oman), Abba (Syria), Dadas (Turkey) and Gahkum (Iran)."
-COR040,SU220,Sahmah Formation,SU065,OMN,equivalent (Silurian shales),REF108,p. 421,draft,high,yes,2026-12-23,
-COR041,SU220,Gahkum Formation,SU137,IRN,equivalent (Silurian shales),REF108,p. 421,draft,high,yes,2026-12-23,Spelled Ghakum and Gahkum in the source.
-COR042,SU221,Jubah Formation,,SAU,lateral equivalent (replaced northward by),REF108,p. 422,draft,high,yes,2026-12-23,Continental Middle and Late Devonian clastics of Saudi Arabia pass north into the mixed marine Hazro and Kayayolu formations.
-COR043,SU232,Kometan Formation (lower part),SU230,IRQ,equivalent (in part),REF152,p. 135,draft,high,yes,2026-12-23,
-COR044,SU233,Kometan Formation (middle part),SU230,IRQ,equivalent (in part),REF152,p. 135,draft,high,yes,2026-12-23,
-COR045,SU234,Kometan Formation (upper part),SU230,IRQ,equivalent (in part),REF152,p. 135,draft,high,yes,2026-12-23,
-COR046,SU231,Hartha Formation (lower part),SU235,IRQ,equivalent (in part),REF152,p. 135,draft,high,yes,2026-12-23,
-COR047,SU252,Burj Limestone Group,SU099,JOR,same unit (ranked as a group in PP 560-I),REF252,p. 81,draft,high,yes,2026-12-23,
-COR048,SU251,Amin Formation,,OMN,equivalent,REF252,p. 105,draft,high,yes,2026-12-23,"After Al-Husseini (2011, 2014); also Siq Sandstone of northwest Saudi Arabia and Lalun Formation of Iran."
-COR049,SU251,Lalun Formation,,IRN,equivalent,REF252,p. 105,draft,high,yes,2026-12-23,"After Al-Husseini (2011, 2014)."
-COR050,SU261,Saramuj Conglomerates,SU096,JOR,same unit (older name),REF260,p. 113,draft,high,yes,2026-12-23,
-COR051,SU273,Al Khlata Formation (lower parts),SU067,OMN,equivalent,REF206,p. 17,draft,high,yes,2026-12-23,
-COR052,SU272,Al Khlata Formation (lower parts),SU067,OMN,equivalent,REF206,p. 17,draft,high,yes,2026-12-23,
+COR001,SU001,Siq Sandstone,,not known,equivalent,REF004,p. D20 (contents),draft,high,yes,2026-12-24,Country of the equivalent unit not stated in the text read.
+COR002,SU001,Quweira Sandstone,SU098,JOR,equivalent,REF004,p. D20 (contents),draft,high,yes,2026-12-24,"Equivalent unit linked to its Jordan record; its country is from REF032, which describes it in Jordan."
+COR003,SU001,Umm Sahm Sandstone,SU102,JOR,equivalent,REF004,p. D20 (contents),draft,high,yes,2026-12-24,"Equivalent unit linked to its Jordan record; its country is from REF032, which describes it in Jordan."
+COR004,SU001,Ram Sandstone,SU101,JOR,equivalent,REF004,p. D20 (contents),draft,high,yes,2026-12-24,"Equivalent unit linked to its Jordan record; its country is from REF032, which describes it in Jordan."
+COR005,SU032,oldest formations grouped in the Hali Schist,,SAU,equivalent (tentative: 'would be'),REF013,p. B6,draft,high,yes,2026-12-24,
+COR006,SU040,main part of the Medina Series,,SAU,tentatively correlated,REF014,abstract,draft,high,yes,2026-12-24,
+COR007,SU041,Fatima Series,,SAU,correlated,REF014,abstract,draft,high,yes,2026-12-24,
+COR008,SU030,Qusaiba strata in the Qinab-1 well,,YEM,may occur in Yemen,REF015,p. 21,draft,high,yes,2026-12-24,The source hedges with 'may'.
+COR009,SU077,Midra Shale,,SAU,believed to correlate,REF028,p. E3,draft,high,yes,2026-12-24,
+COR010,SU078,Khobar Member,,SAU,correlated,REF028,p. E3,draft,high,yes,2026-12-24,
+COR011,SU079,Alat Marl,,SAU,equivalent unit,REF028,p. E3,draft,high,yes,2026-12-24,
+COR012,SU080,Alat Limestone,,SAU,correlated,REF028,p. E3,draft,high,yes,2026-12-24,The source says 'on the Arabian Peninsula'.
+COR013,SU081,Dam Formation,SU026,SAU,believed to be the equivalent,REF028,p. E4,draft,high,yes,2026-12-24,
+COR014,SU081,Hadrukh Formation,SU025,SAU,believed to be the equivalent,REF028,p. E4,draft,high,yes,2026-12-24,
+COR015,SU081,Lower Fars,,IRN,believed to be the equivalent,REF028,p. E4,draft,high,yes,2026-12-24,
+COR016,SU085,Hith Anhydrite,SU015,SAU,believed to be equivalent,REF030,p. F6,draft,high,yes,2026-12-24,
+COR017,SU092,Lower Fars,,IRN,lateral correlation,REF030,p. F5-F6,draft,high,yes,2026-12-24,Fossils similar to the Clausinellas of the Lower and Middle Fars beds of Iran.
+COR018,SU151,Mirga Mir Formation,,IRQ,equivalent (in part),REF185,p. 106,draft,high,yes,2026-12-24,Northern Iraq (Amadia area); the lower of two Lower Triassic formations correlated with the Habari.
+COR019,SU151,Beduh Formation,,IRQ,equivalent (in part),REF185,p. 106,draft,high,yes,2026-12-24,Northern Iraq (Amadia area); Olenekian.
+COR020,SU151,Humrat Ma'in Formation,,JOR,equivalent,REF185,p. 106,draft,high,yes,2026-12-24,"Scythian, after Wetzel and Morton (1958)."
+COR021,SU152,Gelikhana Formation,,IRQ,equivalent (in part),REF185,p. 107-108,draft,high,yes,2026-12-24,Northern Iraq (Amadia area); Middle Triassic.
+COR022,SU152,Kurrachina Formation,,IRQ,equivalent (in part),REF185,"p. 101, 108",draft,high,yes,2026-12-24,Northern Iraq (Amadia area). The authors correlate it only with the upper part (Member C) of the Abu Fayad on p. 101.
+COR023,SU152,Mulussa Formation,,IRQ,equivalent,REF185,p. 108,draft,high,yes,2026-12-24,Southwestern Iraq (Rutbah area).
+COR024,SU152,Hisban Limestone Formation,,JOR,equivalent,REF185,p. 108,draft,high,yes,2026-12-24,"Wadi Saiyala, Dead Sea area."
+COR025,SU156,Zor Hauran Formation,,IRQ,equivalent,REF185,p. 109,draft,high,yes,2026-12-24,"Rutbah area, southwestern Iraq."
+COR026,SU156,Zarqa gypsiferous Formation,,JOR,equivalent,REF185,p. 109,draft,high,yes,2026-12-24,"Upper Triassic by position, after Morton and Wetzel (1959). Not the Zarqa Group (SU109)."
+COR027,SU157,Jweikhate Formation,,SYR,equivalent,REF185,p. 109,draft,high,yes,2026-12-24,Coastal Chain of Syria.
+COR028,SU157,Rimeh Formation,,not known,equivalent,REF185,p. 111,draft,high,yes,2026-12-24,Hermon Mountain (Anti-Lebanon); the country of the section is not stated.
+COR029,SU178,Marrat Formation,SU009,SAU,equivalent (lower part of the Izhara),REF119,p. 677,draft,high,yes,2026-12-24,Also Marrat Formation of Bahrain. Earlier authors equated the Izhara with the lower Dhruma Formation.
+COR030,SU179,Dhruma Formation (middle and upper parts),SU010,SAU,equivalent,REF119,p. 680,draft,high,yes,2026-12-24,"After Sugden and Standring (1975) and Al-Husseini (1997); Tuwayq escarpment, central Saudi Arabia."
+COR031,SU188,Dam Formation,SU026,SAU,same formation,REF111,p. 9,draft,high,yes,2026-12-24,"Type locality Jabal al Lidam, Saudi Arabia, about 60 km west of Dhahran; about 90 m there."
+COR032,SU192,Khuff Formation,SU191,ARE,age equivalent (outcrop of the subsurface Khuff),REF178,p. 125,draft,high,yes,2026-12-24,
+COR033,SU215,Pabdeh Formation (foredeep shale),SU141,IRN,lateral facies equivalent,REF237,p. 49,draft,high,yes,2026-12-24,Toward Coastal Fars the Jahrum grades into Pabdeh shales.
+COR034,SU217,Burj Formation,SU158,SYR,equivalent (same Middle Cambrian carbonate platform),REF108,p. 415,draft,high,yes,2026-12-24,"Also Burj Formation of Jordan and Saudi Arabia, Mila Formation of northeast Iran and 'Cambrian Dolomite' of southwest Iran."
+COR035,SU217,Burj Limestone Group,SU099,JOR,equivalent (same Middle Cambrian carbonate platform),REF108,p. 415,draft,high,yes,2026-12-24,The source says Burj Formation in Jordan.
+COR036,SU218,Saq Formation,SU001,SAU,equivalent (same clastic apron),REF108,p. 418,draft,high,yes,2026-12-24,Also Disi and Umm Ishrin formations (Jordan) and Khanasar Formation (Syria).
+COR037,SU219,Swab Formation,SU159,SYR,equivalent (deeper-marine Ordovician shales),REF108,p. 418,draft,high,yes,2026-12-24,
+COR038,SU219,Zardkuh Formation,SU205,IRN,equivalent (deeper-marine Ordovician shales),REF108,p. 418-419,draft,high,yes,2026-12-24,Spelled Zardkuh in this source and Zard-Kuh in REF227.
+COR039,SU220,Qusaiba Member,SU030,SAU,equivalent (Silurian shales),REF108,p. 421,draft,high,yes,2026-12-24,"The source lists Qusaiba shale (Saudi Arabia), Mudawwara (Jordan), Sahmah (Oman), Abba (Syria), Dadas (Turkey) and Gahkum (Iran)."
+COR040,SU220,Sahmah Formation,SU065,OMN,equivalent (Silurian shales),REF108,p. 421,draft,high,yes,2026-12-24,
+COR041,SU220,Gahkum Formation,SU137,IRN,equivalent (Silurian shales),REF108,p. 421,draft,high,yes,2026-12-24,Spelled Ghakum and Gahkum in the source.
+COR042,SU221,Jubah Formation,,SAU,lateral equivalent (replaced northward by),REF108,p. 422,draft,high,yes,2026-12-24,Continental Middle and Late Devonian clastics of Saudi Arabia pass north into the mixed marine Hazro and Kayayolu formations.
+COR043,SU232,Kometan Formation (lower part),SU230,IRQ,equivalent (in part),REF152,p. 135,draft,high,yes,2026-12-24,
+COR044,SU233,Kometan Formation (middle part),SU230,IRQ,equivalent (in part),REF152,p. 135,draft,high,yes,2026-12-24,
+COR045,SU234,Kometan Formation (upper part),SU230,IRQ,equivalent (in part),REF152,p. 135,draft,high,yes,2026-12-24,
+COR046,SU231,Hartha Formation (lower part),SU235,IRQ,equivalent (in part),REF152,p. 135,draft,high,yes,2026-12-24,
+COR047,SU252,Burj Limestone Group,SU099,JOR,same unit (ranked as a group in PP 560-I),REF252,p. 81,draft,high,yes,2026-12-24,
+COR048,SU251,Amin Formation,,OMN,equivalent,REF252,p. 105,draft,high,yes,2026-12-24,"After Al-Husseini (2011, 2014); also Siq Sandstone of northwest Saudi Arabia and Lalun Formation of Iran."
+COR049,SU251,Lalun Formation,,IRN,equivalent,REF252,p. 105,draft,high,yes,2026-12-24,"After Al-Husseini (2011, 2014)."
+COR050,SU261,Saramuj Conglomerates,SU096,JOR,same unit (older name),REF260,p. 113,draft,high,yes,2026-12-24,
+COR051,SU273,Al Khlata Formation (lower parts),SU067,OMN,equivalent,REF206,p. 17,draft,high,yes,2026-12-24,
+COR052,SU272,Al Khlata Formation (lower parts),SU067,OMN,equivalent,REF206,p. 17,draft,high,yes,2026-12-24,
 COR053,SU277,Miqrat Formation,SU063,OMN,lateral equivalent (lower Mahwis),REF068,p. 441,draft,high,yes,2026-12-23,Central Oman well data.
 COR054,SU278,Mahwis Formation (upper part),SU277,OMN,equivalent,REF068,p. 443,draft,high,yes,2026-12-23,
-COR055,SU291,Shu'aiba Formation (Abu Jifan field),,SAU,equivalent (in part or completely),REF161,p. 51,draft,high,yes,2026-12-23,
-COR056,SU292,Khafji and Safaniya members of the subsurface Wasia Formation,,SAU,equivalent (by position and lithology),REF161,p. 51,draft,high,yes,2026-12-23,
-COR057,SU293,"Mauddud, Wara and lower Ahmadi members of the subsurface Wasia Formation",,SAU,possible equivalent,REF161,p. 51,draft,high,yes,2026-12-23,
-COR058,SU294,"Upper Ahmadi, Rumaila and Mishrif members of the subsurface Wasia Formation (with the Malihah)",,SAU,possible equivalent,REF161,p. 51,draft,high,yes,2026-12-23,
-COR059,SU295,"Upper Ahmadi, Rumaila and Mishrif members of the subsurface Wasia Formation (with the Qibah)",,SAU,possible equivalent,REF161,p. 51,draft,high,yes,2026-12-23,
-COR060,SU111,Judea Group,,not known,equivalent (regional),REF207,p. 37,draft,high,yes,2026-12-23,West Bank and the Negev.
-COR061,SU111,Wasia Formation,SU020,SAU,coeval,REF207,p. 37,draft,high,yes,2026-12-23,
-COR062,SU321,Ain Elbeida Formation,SU320,SYR,correlated (in part),REF238,p. 92,draft,high,yes,2026-12-23,A 13 m unit in the middle Ain Elbeida is correlated with a 22 m unit of the Blaatah.
-COR063,SU324,Upper Slenfeh and Bab Abdallah formations,SU323,SYR,comparable,REF238,p. 87,draft,high,yes,2026-12-23,Units 21 to 27 of the North Coastal Range.
-COR064,SU328,Ara Group (subsurface),SU061,OMN,same lithostratigraphic position,REF210,p. 49,draft,high,yes,2026-12-23,Ara salt and carbonate stringers of the South Oman Salt Basin.
-COR065,SU333,Haushi limestone (subsurface),SU334,OMN,equivalent (four-fold brachiopod biozonation),REF139,p. 17,draft,high,yes,2026-12-23,The paper finds the earlier direct correlation of the Saiwan with the lower Gharif member not correct.
-COR066,SU370,"Rubtayn, Badayi and Muraykhah formations",SU369,SAU,equivalent (by position and lithology),REF204,p. 69,draft,high,yes,2026-12-23,The Cherty Limestone unit of the Umm Al 'Aisah is correlated with the Muraykhah.
-COR067,SU373,Jibalah Group (lower sedimentary and volcanic part),SU366,SAU,approximately coeval,REF258,p. 17,draft,high,yes,2026-12-23,From the maximum depositional ages.
-COR068,SU021,Qahlah and Simsima formations,,ARE,correlated (biostratigraphy and sequence stratigraphy),REF120,p. 699,draft,high,yes,2026-12-23,United Arab Emirates and Oman Mountains.
-COR069,SU021,Sharwayn Formation,,YEM,correlated,REF120,p. 699,draft,high,yes,2026-12-23,Hadramawt and Dhofar.
-COR070,SU382,"Unayzah C member (lower Unayzah Formation), with the lower Juwayl",,SAU,equivalent (lower part),REF224,p. 97,draft,high,yes,2026-12-23,Subsurface of eastern and central Saudi Arabia.
-COR071,SU382,"Unayzah B member (lower Unayzah Formation), with the upper Juwayl",,SAU,equivalent (upper part),REF224,p. 97,draft,high,yes,2026-12-23,
-COR072,SU403,Lekhwair and Lower Kharaib formations (Interior Oman),,OMN,equivalent,REF122,p. 153,draft,high,yes,2026-12-23,
-COR073,SU404,Upper Kharaib to Lower Shu'aiba (Interior Oman reservoirs),,OMN,equivalent (Sequences II to IV),REF122,p. 153,draft,high,yes,2026-12-23,
-COR074,SU400,Sturtian glaciogenic successions,,not known,possible correlation,REF124,p. 17,draft,high,yes,2026-12-23,
-COR075,SU402,Marinoan glaciogenic successions,,not known,possible correlation,REF124,p. 17,draft,high,yes,2026-12-23,
-COR076,SU411,"Gap between the Ghubrah and Fiq formations, Al Jabal al-Akhdar",,OMN,fills the stratigraphic gap (unconformity),REF166,p. 45,draft,high,yes,2026-12-23,The Mirbat succession is believed to largely fill the time of the Ghubrah-Fiq unconformity.
-COR077,SU427,Khuff Formation,,not known,outcrop equivalent,REF235,p. 135,draft,high,yes,2026-12-23,
-COR078,SU430,Sudair Formation,,not known,outcrop equivalent,REF199,p. 69,draft,high,yes,2026-12-23,Northeast Oman.
-COR079,SU431,Jilh Formation,,not known,outcrop equivalent,REF217,p. 85,draft,high,yes,2026-12-23,
-COR080,SU448,Mauddud Formation (southern and central Iraq),SU134,IRQ,equivalent,REF194,p. 49,draft,high,yes,2026-12-23,
-COR081,SU476,Middle Mahil Member,SU430,OMN,outcrop equivalent,REF265,p. 116,draft,high,yes,2026-12-23,After Koehrer et al. (2010) and Pöppelreiter et al. (2011).
+COR055,SU291,Shu'aiba Formation (Abu Jifan field),,SAU,equivalent (in part or completely),REF161,p. 51,draft,high,yes,2026-12-24,
+COR056,SU292,Khafji and Safaniya members of the subsurface Wasia Formation,,SAU,equivalent (by position and lithology),REF161,p. 51,draft,high,yes,2026-12-24,
+COR057,SU293,"Mauddud, Wara and lower Ahmadi members of the subsurface Wasia Formation",,SAU,possible equivalent,REF161,p. 51,draft,high,yes,2026-12-24,
+COR058,SU294,"Upper Ahmadi, Rumaila and Mishrif members of the subsurface Wasia Formation (with the Malihah)",,SAU,possible equivalent,REF161,p. 51,draft,high,yes,2026-12-24,
+COR059,SU295,"Upper Ahmadi, Rumaila and Mishrif members of the subsurface Wasia Formation (with the Qibah)",,SAU,possible equivalent,REF161,p. 51,draft,high,yes,2026-12-24,
+COR060,SU111,Judea Group,,not known,equivalent (regional),REF207,p. 37,draft,high,yes,2026-12-24,West Bank and the Negev.
+COR061,SU111,Wasia Formation,SU020,SAU,coeval,REF207,p. 37,draft,high,yes,2026-12-24,
+COR062,SU321,Ain Elbeida Formation,SU320,SYR,correlated (in part),REF238,p. 92,draft,high,yes,2026-12-24,A 13 m unit in the middle Ain Elbeida is correlated with a 22 m unit of the Blaatah.
+COR063,SU324,Upper Slenfeh and Bab Abdallah formations,SU323,SYR,comparable,REF238,p. 87,draft,high,yes,2026-12-24,Units 21 to 27 of the North Coastal Range.
+COR064,SU328,Ara Group (subsurface),SU061,OMN,same lithostratigraphic position,REF210,p. 49,draft,high,yes,2026-12-24,Ara salt and carbonate stringers of the South Oman Salt Basin.
+COR065,SU333,Haushi limestone (subsurface),SU334,OMN,equivalent (four-fold brachiopod biozonation),REF139,p. 17,draft,high,yes,2026-12-24,The paper finds the earlier direct correlation of the Saiwan with the lower Gharif member not correct.
+COR066,SU370,"Rubtayn, Badayi and Muraykhah formations",SU369,SAU,equivalent (by position and lithology),REF204,p. 69,draft,high,yes,2026-12-24,The Cherty Limestone unit of the Umm Al 'Aisah is correlated with the Muraykhah.
+COR067,SU373,Jibalah Group (lower sedimentary and volcanic part),SU366,SAU,approximately coeval,REF258,p. 17,draft,high,yes,2026-12-24,From the maximum depositional ages.
+COR068,SU021,Qahlah and Simsima formations,,ARE,correlated (biostratigraphy and sequence stratigraphy),REF120,p. 699,draft,high,yes,2026-12-24,United Arab Emirates and Oman Mountains.
+COR069,SU021,Sharwayn Formation,,YEM,correlated,REF120,p. 699,draft,high,yes,2026-12-24,Hadramawt and Dhofar.
+COR070,SU382,"Unayzah C member (lower Unayzah Formation), with the lower Juwayl",,SAU,equivalent (lower part),REF224,p. 97,draft,high,yes,2026-12-24,Subsurface of eastern and central Saudi Arabia.
+COR071,SU382,"Unayzah B member (lower Unayzah Formation), with the upper Juwayl",,SAU,equivalent (upper part),REF224,p. 97,draft,high,yes,2026-12-24,
+COR072,SU403,Lekhwair and Lower Kharaib formations (Interior Oman),,OMN,equivalent,REF122,p. 153,draft,high,yes,2026-12-24,
+COR073,SU404,Upper Kharaib to Lower Shu'aiba (Interior Oman reservoirs),,OMN,equivalent (Sequences II to IV),REF122,p. 153,draft,high,yes,2026-12-24,
+COR074,SU400,Sturtian glaciogenic successions,,not known,possible correlation,REF124,p. 17,draft,high,yes,2026-12-24,
+COR075,SU402,Marinoan glaciogenic successions,,not known,possible correlation,REF124,p. 17,draft,high,yes,2026-12-24,
+COR076,SU411,"Gap between the Ghubrah and Fiq formations, Al Jabal al-Akhdar",,OMN,fills the stratigraphic gap (unconformity),REF166,p. 45,draft,high,yes,2026-12-24,The Mirbat succession is believed to largely fill the time of the Ghubrah-Fiq unconformity.
+COR077,SU427,Khuff Formation,,not known,outcrop equivalent,REF235,p. 135,draft,high,yes,2026-12-24,
+COR078,SU430,Sudair Formation,,not known,outcrop equivalent,REF199,p. 69,draft,high,yes,2026-12-24,Northeast Oman.
+COR079,SU431,Jilh Formation,,not known,outcrop equivalent,REF217,p. 85,draft,high,yes,2026-12-24,
+COR080,SU448,Mauddud Formation (southern and central Iraq),SU134,IRQ,equivalent,REF194,p. 49,draft,high,yes,2026-12-24,
+COR081,SU476,Middle Mahil Member,SU430,OMN,outcrop equivalent,REF265,p. 116,draft,high,yes,2026-12-24,After Koehrer et al. (2010) and Pöppelreiter et al. (2011).
