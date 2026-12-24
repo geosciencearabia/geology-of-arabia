@@ -26,7 +26,7 @@ First review run: 0 problems. The read-back of both sources found 3 sets of reco
 
 ## Still open
 
-- No open Syria stratigraphy source could be read: the Cornell eCommons PDFs of Sawaf and others 1993 (Tectonophysics) and Brew and others 1999 (GeoArabia) failed to load, and the 2001 GeoArabia synthesis was not found online. No Syria units yet.
+- No open Syria stratigraphy source could be read: the Cornell eCommons PDFs of Sawaf and others 1993 (Tectonophysics) and Brew and others 1999 (GeoArabia) failed to load, and the 2001 GeoArabia synthesis was not found online. No Syria units yet. Since then (2026-12-23) GeoArabia papers, the 2001 synthesis (REF110) among them, give 36 Syria strat_units.
 - REF036 volume and page numbers are not printed in the copy read.
 - Attala North Jafra and Khurbet East Maleh-Azraq oilfields may each be two fields; kept as printed.
 - The Rutbah uplift is recorded under Syria only, where REF036 describes it.

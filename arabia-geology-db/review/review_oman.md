@@ -53,10 +53,10 @@ No fixes were needed after the read-back.
 
 ### Still open
 
-- Karim and Haradh formations of the Nimr Group are named but not added (no description read).
+- ~~Karim and Haradh formations of the Nimr Group are named but not added (no description read).~~ Settled 2026-12-23: both added from REF068 p. 438 (SU472, SU473).
 - Barakat Member and Ghudun Formation ages are not stated in the text read.
 - The Sirab Formation member ages are not yet resolved in REF210.
-- Most other Oman GeoArabia papers are cited but not yet used for records.
+- ~~Most other Oman GeoArabia papers are cited but not yet used for records.~~ Settled 2026-12-23: 216 of the 224 cited papers now feed records; paper_status.md explains the other 8.
 
 ## Re-review, 2026-12-23
 - GeoArabia-sourced Oman rows: names and numbers checked against the papers. No number flags. The name flags are only wording, or come from REF263, whose text has no page breaks.

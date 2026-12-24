@@ -47,7 +47,7 @@ First run: 66 blank text cells, 0 broken links, 0 duplicates, 0 age conflicts, 0
 - Dukhan field (in PS002 charged_fields text, no field record): left for Qatar.
 - Hazmiyah and Dammam: named as Khuff reservoirs in REF012 but not tied to a petroleum system; not linked.
 - Other Saudi petroleum systems (e.g. Widyan Basin-Interior Platform) not yet added.
-- groundwater and geosites: no records. Arabic names only in lu_countries. strat_site_unit_id not known. Central and northern regional splits not sourced.
+- ~~groundwater and geosites: no records.~~ Now 1 groundwater and 43 geosite records for Saudi Arabia (2026-12-23). Arabic names only in lu_countries. strat_site_unit_id not known. Central and northern regional splits not sourced.
 - Records with medium confidence keep the source's own inconsistency in notes (e.g. Unayzah age, Kharj age, Hijaz-Asir end date, Manifa onshore/offshore).
 
 ## Second pass, 2026-12-23: full-text audit and GeoArabia papers
@@ -72,7 +72,7 @@ No fixes were needed after the read-back.
 
 - Afif terrane (new, REF115) and TER002 Afif province (REF005) may cover the same area; not merged.
 - Hanifa reference section: the figure caption and the text of REF160 give two longitudes; the caption value is used and the other is in notes.
-- Other Saudi GeoArabia papers are cited but not yet used for records.
+- ~~Other Saudi GeoArabia papers are cited but not yet used for records.~~ Settled 2026-12-23: 216 of the 224 cited papers now feed records; paper_status.md explains the other 8.
 
 ## Re-review, 2026-12-23
 - GeoArabia-sourced Saudi rows: every name and every number checked against the cited paper's text. One flag, RP0086, is a unit conversion from 10 Darcy to 10,000 mD, which its notes already state.

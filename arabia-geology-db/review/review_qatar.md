@@ -24,7 +24,7 @@ First review run: 0 problems. The review re-read of Table 2 confirmed every Qata
 
 ## Still open
 
-- No open stratigraphy source for Qatar was found, so no Qatar strat_units, structures or igneous records yet.
+- No open stratigraphy source for Qatar was found, so no Qatar strat_units, structures or igneous records yet. Since then (2026-12-23) GeoArabia papers give 13 Qatar strat_units.
 - REF027 lists Qatar's resources under TPS 201902 and 201903 (Rub Al Khali Basin) and 202101 and 202102 (Greater Ghawar Uplift); these systems are already in petroleum_systems (PS009, PS010, PS001, PS002) with one country_code each, so they were not duplicated.
 - Qatar Arch province (BAS022) country not set: no source read states it.
 - No Qatar geohazards, groundwater, geosites, ages, coordinates or Arabic names yet; no PDFs or outlines.

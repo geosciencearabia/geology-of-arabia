@@ -35,7 +35,7 @@ First review run: 0 problems after the age check word list was extended. The rea
 - The PP 560-I text read online ends before its economic geology section; that section is not yet used.
 - Belqa Group has no age range for the group as a whole in the source; age left not known.
 - Al Quwayrah-Al Mudawwarah zone is described but not formally named a fracture zone in the source.
-- Ajloun marble entry has a 'Valley, Karak' fragment whose meaning is unclear in the table.
+- ~~Ajloun marble entry has a 'Valley, Karak' fragment whose meaning is unclear in the table.~~ Settled 2026-12-23: read as Ajloun, Jordan Valley, Karak (MIN109).
 - Hamza and Risha fields are not linked to a petroleum system: no source read assigns them.
 - No Jordan aquifers, ages, geohazards, geosites, coordinates or Arabic names; no PDFs or outlines (downloads blocked).
 
@@ -57,7 +57,7 @@ No fixes were needed after the read-back.
 
 ### Still open
 
-- The Cretaceous-Eocene lithostratigraphy paper (REF207) is cited but not yet used: its formations need a full read.
+- ~~The Cretaceous-Eocene lithostratigraphy paper (REF207) is cited but not yet used: its formations need a full read.~~ REF207 now feeds records (strat_units, sequence_stratigraphy, regions).
 - Umm Ishrin age is given only as Cambrian (no body fossils).
 
 ## Re-review, 2026-12-23

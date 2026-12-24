@@ -28,7 +28,7 @@ First review run: 0 problems. The review re-read found 5 minerals whose emirate 
 
 ## Still open
 
-- No open stratigraphy source for the UAE was found: the British Geological Survey UAE map reports (e.g. Sweihan and Remah sheet, 2012) are sold, not open, so no UAE strat_units, structures or igneous records yet.
+- No open stratigraphy source for the UAE was found: the British Geological Survey UAE map reports (e.g. Sweihan and Remah sheet, 2012) are sold, not open, so no UAE strat_units, structures or igneous records yet. Since then (2026-12-23) GeoArabia papers give 23 strat_units and 8 structures for the UAE.
 - The three petroleum systems carry only names, province and assessment units; the summary sheets give no source, reservoir, seal, trap or timing, and name no fields.
 - Rub Al Khali Basin province (BAS019) spans several countries; country not set.
 - No UAE geohazards, groundwater, geosites, terranes, ages, coordinates or Arabic names yet; no PDFs or outlines.
@@ -53,8 +53,8 @@ No fixes were needed after the read-back.
 
 ### Still open
 
-- Jabal Hafit is described by two papers (REF093, REF170); both views are in the record. REF170 adds a third view (Late Miocene - Pliocene box fold) that is not yet recorded.
-- Sabkha, Thamama and other UAE papers are cited but not yet used for records.
+- Jabal Hafit is described by two papers (REF093, REF170); both views are in the record. REF170 adds a third view (Late Miocene - Pliocene box fold); settled 2026-12-23: recorded as STR141 from REF170 p. 115, 128, 130.
+- ~~Sabkha, Thamama and other UAE papers are cited but not yet used for records.~~ Settled 2026-12-23: 216 of the 224 cited papers now feed records; paper_status.md explains the other 8.
 
 ## Re-review, 2026-12-23
 - GeoArabia-sourced UAE rows: names and numbers checked against the papers. No number flags. Three name flags are only wording.

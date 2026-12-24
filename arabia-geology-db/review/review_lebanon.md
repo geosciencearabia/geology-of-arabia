@@ -28,7 +28,7 @@ First review run: 0 problems. The read-back of REF041 found 3 records to correct
 
 - REF041 places the Arabian-Sinai plate boundary at the Yammouneh fault and Mount Lebanon thrust but does not say which part of Lebanon is on the Arabian Plate; the 7 structures are recorded under Lebanon.
 - The Minerals Yearbook lists 5 stone quarries (Mount Lebanon and Bekaa Governorates) but does not say which plate they lie on, so none were added; it reports no commercial gas in offshore Block 4 (Levant Basin).
-- No Lebanon stratigraphic units, igneous rocks, aquifers, ages, geohazards, geosites, coordinates or Arabic names; no PDFs or outlines (downloads blocked).
+- No Lebanon stratigraphic units, igneous rocks, aquifers (since 2026-12-23 there are 2 Lebanon strat_units and 1 igneous record from GeoArabia papers), ages, geohazards, geosites, coordinates or Arabic names; no PDFs or outlines (downloads blocked).
 
 ## Second pass, 2026-12-23: full-text audit and GeoArabia papers
 
