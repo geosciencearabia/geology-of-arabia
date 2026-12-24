@@ -546,3 +546,16 @@ CL544,2026-12-23,biozones,BZ0008;BZ0009,fixed,2,Claude,BZ0008 note: no age given
 CL545,2026-12-23,reservoir_properties,RP0021;RP0022;RP0023;RP0024;RP0025,fixed,5,Claude,field link changed from the Hawiyah gas-condensate field (Jauf) to the Ghawar field: REF095 studies the Arab-D in the Hawiyah area of Ghawar (p. 355)
 CL546,2026-12-23,fossils,FOS0022;FOS0027,fixed,2,Claude,note added: the plate caption of REF103 gives a different age or quadrangle from the text; both kept
 CL547,2026-12-23,fossils,FOS0022;FOS0027,fixed,2,Claude,note added: the plate caption of REF103 gives a different age or quadrangle from the text; both kept
+CL548,2026-12-23,reservoir_properties,RP0034;RP0035,fixed,2,Claude,"page p. 607, not p. 573 (REF110); RP0035 linked to SU162 Markada sandstones, stale note removed"
+CL549,2026-12-23,sequence_stratigraphy,SEQ0645,fixed,1,Claude,age: REF147 p. 96 gives both middle Sakmarian (heading) and late Sakmarian (GTS 2004); both kept
+CL550,2026-12-23,biozones,BZ0004;BZ0005,fixed,2,Claude,"BZ0004 keeps both host-sequence ages REF143 gives (p. 173 and p. 174); BZ0005 Middle Permian was not stated in REF143, which defers to Stephenson et al. (2003)"
+CL551,2026-12-23,strat_units,SU187,fixed,1,Claude,age page: REF148 p. 38 states the studied material is late Early Aptian; p. 37 only gives a presumed marine signal
+CL552,2026-12-23,strat_units,SU445,fixed,1,Claude,"age: REF162 p. 187-189 gives probably upper Oligocene (authors cited first) and Early Miocene (Al-Eisa 1992 and later); both kept, ics_period Paleogene;Neogene"
+CL553,2026-12-23,sequence_stratigraphy,SEQ0560;SEQ0561;SEQ0562,fixed,3,Claude,notes: REF164 p. 167 gives these Ma ages as revised by Simmons et al. (2007); Ng40 is in the Injana Formation here
+CL554,2026-12-23,sequence_stratigraphy,SEQ0565;SEQ0566,fixed,2,Claude,"age: REF168 p. 41-42 dates only the T/R cycle (Callovian to basal Tithonian), not J40 (Callovian) or J50 (Oxfordian) themselves"
+CL555,2026-12-23,sequence_stratigraphy,SEQ0567;SEQ0569,fixed,2,Claude,age: REF173 does not date MFS K100/K110 or K180; ages now give the host units' ages (Kurnub Aptian-Albian p. 104; Muwaqqar Maastrichtian to Paleocene p. 120)
+CL556,2026-12-23,strat_units,SU347;SU348;SU349;SU350;SU351;SU352;SU353;SU354;SU355;SU356,fixed,10,Claude,"age: REF174 p. 168 and 171 give member stage assignments that differ from the chrono-sequence ages used; both kept; p. 171 labels the Tuwaiq T-units the other way round, noted"
+CL557,2026-12-23,regional_stratigraphy,RS276;RS277;RS278;RS279;RS280;RS281;RS282;RS283;RS284;RS285;RS286;RS287;RS288;RS289,fixed,14,Claude,order: REF174 p. 168 puts the Hisyan Member above the 'Atash Member; positions from the Hisyan up moved by one
+CL558,2026-12-23,sequence_stratigraphy,SEQ0570;SEQ0571,fixed,2,Claude,"age: REF184 p. 40, 43 date Sequence 5 at ca. 75.6-74.4 Ma and Sequence 6 from older than 74.4 to ca. 69.8 Ma across the Campanian-Maastrichtian boundary"
+CL559,2026-12-23,geochemistry,GCH0021,fixed,1,Claude,"note: REF182 p. 101 gives up to 7 wt% TOC for the Sulaiy, beside up to 8 wt% in the abstract; both kept"
+CL560,2026-12-23,strat_units,SU153;SU154;SU155,fixed,3,Claude,"age: REF185 gives member ages on p. 100 (A Anisian, B Ladinian, C Ladinian) and on p. 112 (A-B Late Anisian - Early Ladinian, C Late Ladinian); both kept"
