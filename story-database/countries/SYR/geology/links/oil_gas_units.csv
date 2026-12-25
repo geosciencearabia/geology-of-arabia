@@ -1,0 +1,12 @@
+oil_gas_id,unit_id,role
+PS-SYR-G001,SU152,reservoir
+PS-SYR-G001,SU162,reservoir
+PS-SYR-G001,SU156,seal
+PS-SYR-G002,SU167,source rock
+PS-SYR-G002,SU169,source rock
+PS-SYR-G002,SU168,source rock
+PS-SYR-G002,SU165,reservoir
+PS-SYR-G002,SU164,reservoir
+PS-SYR-G002,SU167,seal
+PS-SYR-G002,SU169,seal
+PS-SYR-G002,SU168,seal

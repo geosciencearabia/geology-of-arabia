@@ -1,0 +1,9 @@
+map_id,title_en,scale_denominator,year,publisher,covers_en,format_en,url,ref_id,source_location,notes
+GM-SAU-01,"Geological maps of the sedimentary cover, 1:250,000 quadrangles with explanatory notes",250000,,Deputy Ministry for Mineral Resources (now Saudi Geological Survey) and BRGM,"Phanerozoic cover rocks, sheets of 1.0 degree by 1.5 degrees",printed maps,,REF174,p. 146 (body),"Quadrangles named in the source: Wadi ar Rayn, Sulayyimah, Al Faydah, Darma’, Wadi al Mulayh, Buraydah, Shaqra’, Ar Riyadh, Qibah, Turubah."
+GM-SAU-02,Geologic map of northern Harrat Rahat (Professional Paper 1862 set),,2023,U.S. Geological Survey and Saudi Geological Survey,Harrat Rahat near Al Madinah,not known,https://pubs.usgs.gov/publication/pp1862,REF008,PP 1862,
+GM-SAU-03,Geologic map of the Arabian Shield with sutures and arcs,,2002,"GeoArabia, Gulf PetroLink",Arabian Shield,report figure,https://doi.org/10.2113/geoarabia0701103,REF115,"fig. 1, p. 104",
+GM-SAU-04,Geological map of the Peninsula with the quadrangles mapped in central Saudi Arabia,,2008,"GeoArabia, Gulf PetroLink",Central Saudi Arabia,report figure,https://doi.org/10.2113/geoarabia130251,REF161,"fig. 1, p. 53",
+GM-SAU-05,Geologic map of the Qasim region,,2001,"GeoArabia, Gulf PetroLink",Qasim region,report figure,https://doi.org/10.2113/geoarabia0602233,REF106,"fig. 1, p. 234",After Vaslet (1989).
+GM-SAU-06,Geological map of the western Midyan region,,1999,"GeoArabia, Gulf PetroLink","Midyan, northwest Saudi Arabia",report figure,https://doi.org/10.2113/geoarabia0404503,REF092,"fig. 4, p. 506",
+GM-SAU-07,Geologic map of the main Wajid Sandstone outcrop,,2015,"GeoArabia, Gulf PetroLink",Southwest Saudi Arabia,report figure,https://doi.org/10.2113/geoarabia200149,REF259,"fig. 2, p. 52",
+GM-SAU-08,Geology of the Dammam and Awali domes,,1999,"GeoArabia, Gulf PetroLink",Dammam and Bahrain,report figure,https://doi.org/10.2113/geoarabia0402199,REF086,"fig. 18, p. 221",

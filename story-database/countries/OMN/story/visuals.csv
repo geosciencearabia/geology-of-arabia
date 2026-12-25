@@ -1,0 +1,7 @@
+visual_id,visual_type_id,title_en,shows_en,credit_line,licence,permission_id,url,ref_id,source_location
+VI-OMN-01,GEOLOGICAL_MAP,Geological map of the Musandam Peninsula,"Rock units and thrusts, with oil and gas fields in the Gulf","Searle et al. (2014), GeoArabia, v. 19, no. 2, Gulf PetroLink",copyright of the publisher,PERMISSION_NEEDED_FROM_THE_PUBLISHER,https://doi.org/10.2113/geoarabia1902135,REF249,"fig. 3, p. 138"
+VI-OMN-02,SEISMIC_IMAGE,Murshid circular structure,3-D view of the buried structure mapped at the top of the Natih-E,"Levell et al. (2002), GeoArabia, v. 7, no. 4, Gulf PetroLink",copyright of the publisher,PERMISSION_NEEDED_FROM_THE_PUBLISHER,https://doi.org/10.2113/geoarabia0704721,REF121,"fig. 2, p. 723"
+VI-OMN-03,SATELLITE_IMAGE,Landsat image of Musandam,Coast and major faults of the peninsula,"Searle et al. (2014), GeoArabia, v. 19, no. 2, Gulf PetroLink",copyright of the publisher,PERMISSION_NEEDED_FROM_THE_PUBLISHER,https://doi.org/10.2113/geoarabia1902135,REF249,"fig. 2, p. 137"
+VI-OMN-04,FOOTAGE_TO_FILM,Moho walk and pillow lavas,"Mantle rock, gabbro and pillow lava of the ophiolite",to be filmed by the team,own work,OWN_WORK_TO_BE_FILMED_OR_DRAWN,,,
+VI-OMN-05,FOOTAGE_TO_FILM,Scratched floor at Wadi Al Khlata,Glacial striations in the desert,to be filmed by the team,own work,OWN_WORK_TO_BE_FILMED_OR_DRAWN,,,
+VI-OMN-06,FOOTAGE_TO_FILM,White carbonate veins in dark mantle rock,Veins and travertine pools,to be filmed by the team,own work,OWN_WORK_TO_BE_FILMED_OR_DRAWN,,,

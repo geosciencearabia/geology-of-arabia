@@ -1,0 +1,2 @@
+aquifer_id,name_en,name_ar,aquifer_type_id,description_en,salinity_text,thickness_text,ref_id,source_location,legacy_id,notes
+GW-IRN-01,Taurus-Zagros carbonate aquifers,طبقات طوروس - زاغروس الكربونية,AQUIFER_KARSTIC_CARBONATE,"Karstified Tertiary and older carbonates, shared with Iraq and Turkey",not known,not known,S-ESCWA-23,"p. 544-545, 552, 556",,

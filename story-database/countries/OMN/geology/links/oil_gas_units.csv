@@ -1,0 +1,37 @@
+oil_gas_id,unit_id,role
+PS-OMN-G001,SU058,source rock
+PS-OMN-G001,SU059,source rock
+PS-OMN-G001,SU067,reservoir
+PS-OMN-G001,SU068,reservoir
+PS-OMN-G001,SU073,reservoir
+PS-OMN-G001,SU071,reservoir
+PS-OMN-G001,SU064,reservoir
+PS-OMN-G001,SU063,reservoir
+PS-OMN-G001,SU060,reservoir
+PS-OMN-G001,SU005,seal
+PS-OMN-G001,SU074,seal
+PS-OMN-G001,SU072,seal
+PS-OMN-G002,SU058,source rock
+PS-OMN-G002,SU071,reservoir
+PS-OMN-G002,SU073,reservoir
+PS-OMN-G002,SU068,reservoir
+PS-OMN-G002,SU067,reservoir
+PS-OMN-G002,SU064,reservoir
+PS-OMN-G002,SU063,reservoir
+PS-OMN-G002,SU060,reservoir
+PS-OMN-G002,SU072,seal
+PS-OMN-G002,SU005,seal
+PS-OMN-G003,SU073,source rock
+PS-OMN-G003,SU073,reservoir
+PS-OMN-G003,SU071,reservoir
+PS-OMN-G003,SU074,seal
+PS-OMN-G004,SU073,source rock
+PS-OMN-G004,SU073,reservoir
+PS-OMN-G004,SU074,seal
+PS-OMN-G005,SU059,source rock
+PS-OMN-G005,SU068,reservoir
+PS-OMN-G005,SU067,reservoir
+PS-OMN-G006,SU425,source rock
+PS-OMN-G006,SU425,reservoir
+PS-OMN-G006,SU061,reservoir
+PS-OMN-G006,SU061,seal

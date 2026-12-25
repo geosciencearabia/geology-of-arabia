@@ -1,0 +1,8 @@
+id,label_en,label_ar
+OIL_FIELD,oil field,حقل نفط
+GAS_FIELD,gas field,حقل غاز
+FIELD_FLUID_NOT_GIVEN,"field, fluid not given",حقل، نوع السائل غير مذكور
+DISCOVERY,discovery,اكتشاف
+BASIN,basin,حوض
+PETROLEUM_PROVINCE,petroleum province,إقليم نفطي
+PETROLEUM_SYSTEM,petroleum system,نظام نفطي

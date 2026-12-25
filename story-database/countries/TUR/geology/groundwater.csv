@@ -1,0 +1,2 @@
+aquifer_id,name_en,name_ar,aquifer_type_id,description_en,salinity_text,thickness_text,ref_id,source_location,legacy_id,notes
+GW-TUR-01,Jezira Tertiary Limestone Aquifer System,نظام طبقة الجزيرة الجيرية المائية,AQUIFER_CARBONATE,"Karstic limestone, mainly of Middle to Late Eocene age (Midyat Formation), shared with Syria; the system covers 14,000 square km",not known,not known,S-ESCWA-24,"p. 566-569, 573",,

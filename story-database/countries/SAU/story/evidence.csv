@@ -1,0 +1,21 @@
+evidence_id,description_en,evidence_type_id,value_number,value_number_to,value_unit,value_text,method,place_id,ref_id,source_location,notes
+EC-SAU-01,"Bidah tonalite, the oldest dated rock of the Asir terrane",ISOTOPIC_DATE,901,,Ma,901 ± 37 Ma,Rb-Sr,,REF115,p. 113,Reported by the source from Marzouki et al. (1982).
+EC-SAU-02,"Belts of ocean-floor rock (ophiolites) along the sutures: Bi’r Umq 838-828 Ma, Yanbu 782-706 Ma, Halaban 680 Ma",OPHIOLITE,,,,838-828; 782-706; 680 Ma,U-Pb and other dating compiled in the source,,REF115,p. 112,
+EC-SAU-03,Zircons in a granodiorite at Jabal Khida,ISOTOPIC_DATE,1630,,Ma,1630 Ma,U-Pb zircon,,S-STAC1986,p. 15,
+EC-SAU-04,"Detrital zircons in the Hashim Formation are no older than 596 ± 10 Ma, so the Thalbah Basin opened after that",ISOTOPIC_DATE,596,,Ma,≤ 596 ± 10 Ma,U-Pb detrital zircon,,REF258,"p. 21, 29","Dating by Bezenjani et al. (2014), as cited in the source."
+EC-SAU-05,Black shale with the graptolite Didymograptus murchisoni low in the Hanadir Member,FOSSIL,,,,Didymograptus murchisoni Zone,fossil zone,PL-SAU-G007,REF106,p. 237,
+EC-SAU-06,Granite boulders up to 5 feet (1.5 m) across in siltstone at Khashm Khatmah and Jabal Umm Ghiran,GLACIAL_FEATURE,1.5,,m,5 feet (1.5 m),field observation,PL-SAU-12,REF224,p. 98-99,"First recorded by Henry and Bramkamp in 1950, as cited in the source."
+EC-SAU-07,Pebbles dropped from floating ice bend the thin layers below them in Unayzah B cores,GLACIAL_FEATURE,,,,not given,drill core,,REF224,p. 125,
+EC-SAU-08,A glacial channel cut down into the Ra’an Member at Jal As-Saqiyah,UNCONFORMITY,,,,not given,field observation,PL-SAU-G038,REF106,p. 246,
+EC-SAU-09,"Fusulinids, other foraminifera and ostracods date the Khuff members from Middle Permian to Early Triassic",FOSSIL,,,,Capitanian to Early Triassic,fossils,,REF131,"p. 80, 118, 121",
+EC-SAU-10,The worm tube Spirorbis phlyctaena marks the Early Triassic Upper Khartam Member,FOSSIL,,,,Early Triassic,fossils,PL-SAU-G004,REF131,"p. 121, 127-128",
+EC-SAU-11,Quartz grains with possible shock marks from the Saqqar structure,SEISMIC_OR_GRAVITY_DATA,34,,km,34 km in diameter,seismic reflection; thin sections,,REF240,"p. 21-22, 26",
+EC-SAU-12,Halite of the Yanbu Formation dated at 22-23 Ma,ISOTOPIC_DATE,22,23,Ma,22–23 Ma,strontium isotopes in anhydrite,,S-HUGH2005,p. 79,"Dating by Cocker and Hughes (1993), as cited in the source."
+EC-SAU-13,"Basalt drilled near Jeddah is dated at 33-34 Ma, among the first signs of rifting",VOLCANIC_ROCK,33,34,Ma,33–34 Ma,drill samples,,REF254,p. 167,As cited in the source from Hughes and Johnson (2005).
+EC-SAU-14,74 ages from 22 dripstones in seven central Arabian caves,ISOTOPIC_DATE,74,,ages,74 radiogenic ages,U-Th and U-Pb,PL-SAU-10,S-MARK2025,Recurrent humid episodes,
+EC-SAU-15,"Lake beds at Khall Amayshan 4 dated at 412 ± 87 ka, 337 ± 39 ka, 306 ± 47 ka and 143 ± 10 ka",ISOTOPIC_DATE,412,,ka,412 ± 87 ka (oldest),luminescence,PL-SAU-08,S-GROU2021,Main text,
+EC-SAU-16,Seven human footprints with 43 elephant and 107 camel prints on one lake floor,FOSSIL,7,,human footprints,seven; elephant n = 43; camel n = 107,field survey,PL-SAU-09,S-STEW2020,"p. 2-3, Fossil and footprint evidence",
+EC-SAU-17,"Rudists, ammonites and nannofossils give a Maastrichtian age for the lower Aruma Formation",FOSSIL,,,,Maastrichtian,fossils,PL-SAU-G023,REF120,"p. 701, 713-714",
+EC-SAU-18,An 8 km stretch of old river channel south of Riyadh was cut off by the grabens,LANDFORM,8,,km,8-kilometer long section,field and image study,,REF079,p. 521,
+EC-SAU-19,The oldest shell-rich shoreline beds near Dosariyah date the return of the sea at 6878-6559 cal. BP,ISOTOPIC_DATE,6559,6878,cal. BP,6878–6559 cal. BP,radiocarbon,PL-SAU-15,S-PARK2020,p. 15,
+EC-SAU-20,"Bauxite 5.25 m thick in the Az Zabirah section, between dated marine beds",ROCK_TYPE,5.25,,m,5.25 m thick,drill hole,PL-SAU-G041,REF161,p. 55,

@@ -1,0 +1,21 @@
+country_code,event_id,story_order,local_expression_en,ref_id,source_location
+IRQ,EV-ARB-05,1,Middle Cambrian carbonates extended into Iraq from seismic data,S-HADI2007,"p. 67, 83"
+IRQ,EV-IRQ-01,2,Khabour Formation,S-HADI2007,p. 66
+IRQ,EV-ARB-08,3,"Akkas hot shale, 65 m thick in the Akkas-1 well",REF071,"p. 237-238, 240"
+IRQ,EV-IRQ-02,4,"Pirispiki and Chalki, north Iraq",S-HADI2007,"p. 66, 87, 95"
+IRQ,EV-ARB-09,5,Gaps in the Upper Paleozoic of the Western Desert,REF071,"p. 235, 237, 239"
+IRQ,EV-ARB-12,6,Chia Zairi Formation,S-HADI2007,"p. 68, 119"
+IRQ,EV-ARB-16,7,Sargelu and Naokelekan formations,REF109,"p. 461, 464, 495"
+IRQ,EV-ARB-17,8,Gotnia evaporites,REF109,p. 465
+IRQ,EV-ARB-18,9,Zubair Formation,REF109,p. 472
+IRQ,EV-ARB-20,10,Nahr Umr Formation,REF109,p. 474
+IRQ,EV-IRQ-04,11,"Yamama source rock, southern Iraq",REF226,"p. 181, 187, 190"
+IRQ,EV-IRQ-03,12,Mawat and Penjwin,REF220,"p. 116, 119, 145"
+IRQ,EV-ARB-22,13,"Akashat, western Iraq",REF228,"p. 68, 70, 78"
+IRQ,EV-IRQ-05,14,Fatha Formation,REF164,"p. 141 (Introduction), 143, 167"
+IRQ,EV-IRQ-06,15,From the Zagros Thrust Front to the suture,REF220,p. 117-120
+IRQ,EV-ARB-32,16,Head of the Gulf,S-LOKI2015,manuscript p. 2-3
+IRQ,EV-IRQ-07,17,Nasiriyah to Amarah,S-MILL2019,p. 26
+IRQ,EV-IRQ-08,18,Abu Tbeirah,S-FORT2022,"p. 4-5, 15"
+IRQ,EV-IRQ-09,19,"Baba Gurgur, Kirkuk",REF267,p. 182
+IRQ,EV-IRQ-10,20,"Northwest Lurestan, at the border of Iraq and Iran",S-TAVA2018,"p. 821 (section 1), 822"

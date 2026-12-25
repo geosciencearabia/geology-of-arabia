@@ -1,0 +1,7 @@
+aquifer_id,name_en,name_ar,aquifer_type_id,description_en,salinity_text,thickness_text,ref_id,source_location,legacy_id,notes
+GW-BHR-G001,Zone C aquifer,not known,AQUIFER_KIND_NOT_GIVEN,Fresh-water zone in the Rus Formation.,not known,not known,REF028,p. E3,AQ001,
+GW-BHR-G002,Zone B aquifer,not known,AQUIFER_KIND_NOT_GIVEN,In the Brown crystalline limestone member of the Dammam Formation.,not known,not known,REF028,p. E3,AQ002,
+GW-BHR-G003,Zone A aquifer,not known,AQUIFER_KIND_NOT_GIVEN,In the White limestone member of the Dammam Formation.,not known,not known,REF028,p. E3-E4,AQ003,
+GW-BHR-01,Khobar aquifer,طبقة الخبر المائية,AQUIFER_CARBONATE,Highly productive part of the Dammam Formation; the Dammam gets an estimated 83 to 90 million cubic metres a year of side flow from eastern Saudi Arabia,not known,20-45 m on average,S-ESCWA-15,"p. 393, 396, 400",,
+GW-BHR-02,Alat Limestone aquifer,طبقة العلات المائية,AQUIFER_CARBONATE,Upper water-bearing carbonate of the Dammam Formation; missing over the crest of the dome,not known,15-25 m on average,S-ESCWA-15,p. 393,,
+GW-BHR-03,Rus-Umm er Radhuma aquifer,طبقة الرس - أم الرضمة المائية,AQUIFER_CARBONATE,One connected aquifer in central Bahrain; the lower part of the Umm er Radhuma is saline. About 54.3 million cubic metres were pumped a year by 2010,not known,not known,S-ESCWA-15,"p. 395 (Table 2), 400",,

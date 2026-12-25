@@ -1,0 +1,4 @@
+hazard_id,name_en,name_ar,hazard_type_id,date_text,year_ce,magnitude,magnitude_type,description_en,latitude,longitude,coordinate_basis_id,coordinate_ref_id,ref_id,source_location,legacy_id,notes
+HZ-SAU-G001,"1256 C.E. eruption, northern Harrat Rahat",not known,VOLCANIC_ERUPTION,1256 C.E. (654 A.H.),1256,,,0.5 km3 of basalt from vents near the north end of the field; lava flow 22-23 km long reaching within 8 km of the Al Madinah city centre,,,NOT_KNOWN,,REF008,p. 2,HAZ001,Vent coordinates not given in the source.
+HZ-SAU-G002,"2009 failed eruption, Harrat Lunayyir",not known,VOLCANIC_UNREST,2009,2009,,,magma approached close to the surface and ruptured the ground,,,NOT_KNOWN,,REF008,"p. 4-5, 10",HAZ002,
+HZ-SAU-G003,"Karst and sinkholes, Eastern Province",not known,KARST_AND_SINKHOLES,not applicable,,,,Karst and sinkholes in the limestone formations; most of the karst formed during wetter (pluvial) episodes of the Quaternary.,,,NOT_KNOWN,,REF083,p. 86-87,HAZ004,

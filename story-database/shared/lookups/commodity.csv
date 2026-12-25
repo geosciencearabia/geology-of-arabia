@@ -1,0 +1,31 @@
+id,label_en,label_ar
+BAUXITE,bauxite,بوكسيت
+COPPER,copper,نحاس
+GOLD,gold,ذهب
+PHOSPHATE_ROCK,phosphate rock,صخر الفوسفات
+MAGNESITE,magnesite,مغنيزيت
+CRUDE_PETROLEUM,crude petroleum,نفط خام
+NATURAL_GAS,natural gas,غاز طبيعي
+SALT,salt,ملح
+GYPSUM,gypsum,جبس
+HEMATITE,hematite,هيماتيت
+ILMENITE,ilmenite,إلمنيت
+LIMESTONE,limestone,حجر جيري
+CHROMITE,chromite,كروميت
+MANGANESE,manganese,منجنيز
+KAOLIN,kaolin,كاولين
+IRON_OXIDE_PIGMENT_LATERITE,iron oxide pigment (laterite),صبغة أكسيد الحديد (لاتريت)
+MARBLE,marble,رخام
+SILICA_GLASS,"silica, glass",سيليكا الزجاج
+SAND,sand,رمل
+CALCIUM_CARBONATE,calcium carbonate,كربونات الكالسيوم
+FELDSPAR,feldspar,فلسبار
+OIL_SHALE,oil shale,صخر زيتي
+PUMICE_POZZOLANIC_MATERIAL,pumice (pozzolanic material),خفاف (مادة بوزولانية)
+BASALT,basalt,بازلت
+ZEOLITES,zeolites,زيوليت
+TRAVERTINE,travertine,ترافرتين
+GRANITE,granite,جرانيت
+SULFUR,sulfur,كبريت
+ASPHALT_NATURAL,asphalt (natural),أسفلت طبيعي
+PUMICE_AND_RELATED_MATERIALS_VOLCANIC_TUFF,"pumice and related materials, volcanic tuff",خفاف ومواد مشابهة، طف بركاني

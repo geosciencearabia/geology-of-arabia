@@ -1,0 +1,5 @@
+place_id,name_en,name_ar,place_type_id,latitude,longitude,coordinate_basis_id,coordinate_ref_id,what_to_see_en,ref_id,source_location,legacy_geosite_id,notes
+PL-TUR-01,Göbekli Tepe,غوبكلي تبه,ARCHAEOLOGICAL_SITE,,,NOT_KNOWN,,"Stone pillars on a limestone plateau about 770 m above the sea, 12 km northeast of Şanlıurfa",S-KNIT2019,Introduction; 2,,
+PL-TUR-02,Karacadağ,كاراجا داغ,VOLCANO_OR_LAVA_FIELD,,,NOT_KNOWN,,"Shield volcano about 25 km long, running north to south",S-EKIC2019,p. 720,,
+PL-TUR-03,Start point of the 6 February 2023 earthquake,نقطة بداية زلزال 6 فبراير 2023,FAULT_SCARP_OR_TRACE,37.218,37.007,PRINTED_IN_THE_SOURCE,S-XULI2023,"Where the break began, 7.5 km down",S-XULI2023,Methods,,
+PL-TUR-04,Bitlis thrust zone,نطاق دسر بتليس,MOUNTAIN,,,NOT_KNOWN,,Zone about 800 km long where the Bitlis Massif was pushed over younger beds,S-OKAY2010,p. 36-37,,

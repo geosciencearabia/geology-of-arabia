@@ -1,0 +1,10 @@
+evidence_id,description_en,evidence_type_id,value_number,value_number_to,value_unit,value_text,method,place_id,ref_id,source_location,notes
+EC-YEM-01,Diamictite beds and dropstones that become smaller upward in the Akbarah Formation,GLACIAL_FEATURE,,,,not given,field observation,PL-YEM-G001,REF206,p. 17 (body),
+EC-YEM-02,Spores and pollen date the Akbarah Formation and lower Kuhlan Formation as late Carboniferous,FOSSIL,,,,late Carboniferous,palynology,PL-YEM-G001,REF206,p. 22,
+EC-YEM-03,Eleven parallel trackways of a sauropod herd and one bipedal ornithopod trackway,FOSSIL,11,1,trackways,eleven sauropod; one ornithopod,mapping of the track surface,PL-YEM-01,S-SCHU2008,Results,First number: sauropod trackways; second: ornithopod trackways.
+EC-YEM-04,Lam Member shale at least 500 m thick with 2.2 percent organic carbon on average,GEOCHEMISTRY,2.2,,% TOC,average TOC of 2.2%,rock analysis,,REF221,"p. 167, 183",
+EC-YEM-05,Thin shales inside the Sabatayn salt hold up to 11 percent organic carbon,GEOCHEMISTRY,11,,% TOC,up to 11%,rock analysis,,REF221,p. 183,
+EC-YEM-06,Ash layers in the Indian Ocean match two ash-flow rocks of Yemen,VOLCANIC_ROCK,29.47,,Ma,29.4 Ma and 29.47 Ma,argon dating and chemistry,,S-UKST2003,"p. 312, 319, 323-324",
+EC-YEM-07,Radar images show north-south cracks filled by magma about 10 km and 12 km long under Sholan and Jadid,SATELLITE_MEASUREMENT,10,12,km,roughly 10 km; roughly 12 km,InSAR,PL-YEM-02,S-XU2015,Results,
+EC-YEM-08,Socotra granites dated to roughly 840-780 Ma,ISOTOPIC_DATE,780,840,Ma,840–780 Ma,radiometric dating,PL-YEM-06,S-DENE2012,p. 16-17 (manuscript),
+EC-YEM-09,Cenomanian limestone lies directly on Proterozoic granite on Socotra,UNCONFORMITY,,,,Cenomanian on Proterozoic,field mapping,,REF203,p. 18,

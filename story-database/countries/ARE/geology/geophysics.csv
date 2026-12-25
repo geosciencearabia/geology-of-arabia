@@ -1,0 +1,3 @@
+geophysics_id,title_en,geophysics_type_id,method_en,result_en,value_number,value_number_to,value_unit,area_en,ref_id,source_location
+GP-ARE-01,Ophiolite imaging in the UAE,SEISMIC_REFRACTION_OR_CRUSTAL_PROFILE,"22 marine seismic reflection lines, two land refraction transects, gravity","Ophiolite body more than 15 km thick, dipping east, cut offshore by a normal fault",15,,km,Northern Emirates and Gulf of Oman,S-ALI2020,p. 2
+GP-ARE-02,"Foreland basin seismic, gravity and wells",SEISMIC_REFLECTION,"Seismic reflection, Bouguer gravity and well data","Crust stretched from about 210 Ma, then bent by the load of the ophiolite",,,,Abu Dhabi to Al Ain,REF171,"p. 21, 27, 38"

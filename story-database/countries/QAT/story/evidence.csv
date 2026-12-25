@@ -1,0 +1,6 @@
+evidence_id,description_en,evidence_type_id,value_number,value_number_to,value_unit,value_text,method,place_id,ref_id,source_location,notes
+EC-QAT-01,Black limestone with up to 0.93% organic carbon in the Hanifa Formation,GEOCHEMISTRY,0.93,,% organic carbon,mean 0.60%; maximum 0.93%,organic carbon analysis,,REF119,p. 691-692,
+EC-QAT-02,Heavy carbon in late calcite cement,GEOCHEMISTRY,8.9,,per mil δ13C,+8.9‰,stable isotopes,,REF148,p. 43,
+EC-QAT-03,172 places with sea-cow bones inside 0.76 square kilometres,FOSSIL,172,,localities,172 localities; 0.76 km²,field survey,PL-QAT-01,S-PYEN2025,"Results, Locality and geological context",
+EC-QAT-04,Strontium in the Dam Formation matches sea water of about 22 to 18.9 Ma,ISOTOPIC_DATE,18.9,22,Ma,approximately 22 to 18.9 Ma,strontium isotopes,PL-QAT-G001,REF155,"p. 65, 69",
+EC-QAT-05,Algal stromatolites and gypsum in the upper Dam Formation,SEDIMENTARY_STRUCTURE,,,,algal stromatolite facies,field study,PL-QAT-G001,REF111,"p. 9 (body), 12, 25",

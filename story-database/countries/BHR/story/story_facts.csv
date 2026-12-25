@@ -1,0 +1,8 @@
+fact_id,fact_en,fact_ar,fact_kind_id,credit_id,original_source,ref_id,source_location,notes
+SF-BHR-01,Bahrain Island is the visible top of a dome pushed up by deep salt.,جزيرة البحرين هي القمة الظاهرة لقبة دفعها ملح عميق إلى أعلى.,WHAT_HAPPENED,OWN_RESULT_OR_SYNTHESIS,,REF086,"p. 201, 220, 223",
+SF-BHR-02,"Jabal ad Dukhan, the highest point of Bahrain, is only 134 metres high.",جبل الدخان أعلى نقطة في البحرين، وارتفاعه 134 مترا فقط.,HOW_BIG,OWN_RESULT_OR_SYNTHESIS,,S-POST2002,p. 657,
+SF-BHR-03,The dome has grown by only a few metres in each million years.,نمت القبة بضعة أمتار فقط في كل مليون سنة.,HOW_BIG,OWN_RESULT_OR_SYNTHESIS,,REF086,"p. 221, 223",
+SF-BHR-04,"In June 1932 the well at Awali struck oil, the first oil field found in the Gulf region.",في يونيو 1932 عثر بئر عوالي على النفط، وهو أول حقل نفط يكتشف في منطقة الخليج.,WHEN,OWN_RESULT_OR_SYNTHESIS,,S-POST2002,p. 660,"June 1932 is from REF028, p. E1."
+SF-BHR-05,Khuff gas was first found in the Awali field in 1949.,اكتشف غاز الخف أول مرة في حقل عوالي عام 1949.,RESOURCE,OWN_RESULT_OR_SYNTHESIS,,REF108,p. 434,
+SF-BHR-06,"The groundwater of Bahrain and Qatar is among the oldest measured in the region, where ages reach 20,000 to 30,000 years.",المياه الجوفية في البحرين وقطر من أقدم ما قيس في المنطقة، حيث تصل الأعمار إلى 20 ألف إلى 30 ألف سنة.,HOW_WE_KNOW,OWN_RESULT_OR_SYNTHESIS,,S-RAUS2024,Groundwater dynamics,
+SF-BHR-07,All the land springs of Bahrain have dried up.,جفت كل الينابيع البرية في البحرين.,WHY_IT_MATTERS_TODAY,OWN_RESULT_OR_SYNTHESIS,,S-RAUS2024,"Water budget, Spring discharge",

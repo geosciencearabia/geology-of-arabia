@@ -1,0 +1,11 @@
+fact_id,fact_en,fact_ar,fact_kind_id,credit_id,original_source,ref_id,source_location,notes
+SF-ARE-01,Some islands of Abu Dhabi are the tops of salt domes.,بعض جزر أبوظبي هي قمم قباب ملحية.,WHAT_HAPPENED,OWN_RESULT_OR_SYNTHESIS,,S-THOM2015,p. 7,
+SF-ARE-02,The salt carried up blocks of basement rock from about 10 kilometres down.,حمل الملح كتلا من صخور القاعدة من عمق نحو 10 كيلومترات.,HOW_BIG,OWN_RESULT_OR_SYNTHESIS,,S-THOM2015,p. 8,
+SF-ARE-03,The volcanic blocks on Sir Bani Yas are about 560 million years old.,عمر الكتل البركانية في صير بني ياس نحو 560 مليون سنة.,WHEN,OWN_RESULT_OR_SYNTHESIS,,S-THOM2015,p. 18,
+SF-ARE-04,Ras Al Khaimah has rafts of sea floor with trilobites from the Ordovician.,في رأس الخيمة كتل من قاع بحر أوردوفيشي فيها ثلاثيات الفصوص.,LIFE,OWN_RESULT_OR_SYNTHESIS,,REF209,p. 129,
+SF-ARE-05,Under the mountains of the Emirates the slab of old ocean floor is more than 15 kilometres thick.,تحت جبال الإمارات يزيد سمك قطعة قاع المحيط القديم على 15 كيلومترا.,HOW_BIG,OWN_RESULT_OR_SYNTHESIS,,S-ALI2020,p. 2,
+SF-ARE-06,"Jabal Hafit shows layer upon layer of old sea floor, from the Eocene to the Miocene.",يعرض جبل حفيت طبقات متتالية من قاع بحر قديم، من الإيوسين إلى الميوسين.,WHAT_HAPPENED,OWN_RESULT_OR_SYNTHESIS,,REF170,p. 128,
+SF-ARE-07,During a past warm period the sea stood about 5 to 6 metres higher along the coast of Abu Dhabi.,في فترة دافئة سابقة كان البحر أعلى بنحو 5 إلى 6 أمتار على ساحل أبوظبي.,CLIMATE,REPORTED_FROM_EARLIER_WORK,reported from earlier work,REF116,p. 454,
+SF-ARE-08,"Marawah Island took its present shape over about the last 4,500 years.","أخذت جزيرة مروح شكلها الحالي خلال نحو 4,500 سنة الأخيرة.",WHEN,OWN_RESULT_OR_SYNTHESIS,,REF116,p. 454-456,
+SF-ARE-09,"About 7,000 years ago the sea along Abu Dhabi rose above its present level.","قبل نحو 7,000 سنة ارتفع البحر عند أبوظبي فوق مستواه الحالي.",CLIMATE,OWN_RESULT_OR_SYNTHESIS,,S-LOKI2015,"manuscript p. 9, 17, 19",
+SF-ARE-10,In 1964 eight aflaj in the Al Ain area still gave about 300 litres of water a second; by the early 1980s many were dry.,في 1964 كانت ثمانية أفلاج في منطقة العين تعطي نحو 300 لتر في الثانية، وبحلول أوائل الثمانينيات جف كثير منها.,WHY_IT_MATTERS_TODAY,OWN_RESULT_OR_SYNTHESIS,,S-EGGL2020,p. 26,

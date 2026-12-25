@@ -1,0 +1,18 @@
+id,label_en,label_ar
+ISOTOPIC_DATE,isotopic date,عمر نظائري
+FOSSIL,fossil,أحفورة
+ROCK_TYPE,rock type,نوع صخر
+SEDIMENTARY_STRUCTURE,sedimentary structure,بنية رسوبية
+FAULT_OR_FOLD,fault or fold,صدع أو طية
+UNCONFORMITY,unconformity,سطح عدم توافق
+GLACIAL_FEATURE,glacial feature,ظاهرة جليدية
+OPHIOLITE,ophiolite,أفيوليت
+VOLCANIC_ROCK,volcanic rock,صخر بركاني
+GEOCHEMISTRY,geochemistry,جيوكيمياء
+SEISMIC_OR_GRAVITY_DATA,seismic or gravity data,بيانات زلزالية أو جاذبية
+WELL_DATA,well data,بيانات آبار
+SATELLITE_MEASUREMENT,satellite measurement,قياس بالأقمار الصناعية
+HISTORICAL_ACCOUNT,historical account,رواية تاريخية
+INSTRUMENT_RECORD,instrument record,سجل أجهزة
+THICKNESS,thickness,سماكة
+LANDFORM,landform,شكل أرضي

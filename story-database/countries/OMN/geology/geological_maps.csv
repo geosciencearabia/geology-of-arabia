@@ -1,0 +1,6 @@
+map_id,title_en,scale_denominator,year,publisher,covers_en,format_en,url,ref_id,source_location,notes
+GM-OMN-01,Geological map of the Musandam Peninsula,,,Compiled by Searle et al. (2014) from several earlier maps,"Musandam, Oman and Ras al Khaimah",report figure,https://doi.org/10.2113/geoarabia1902135,REF249,"fig. 3, p. 138",
+GM-OMN-02,Geological and structural map of the Oman Mountains,,2006,"GeoArabia, Gulf PetroLink",Oman Mountains,report figure,https://doi.org/10.2113/geoarabia110417,REF144,"fig. 1, p. 18","After the 1:1,000,000 geological map of Oman (Béchennec et al. 1993)."
+GM-OMN-03,Geological map of the Oman Mountains with three cross-sections,,2007,"GeoArabia, Gulf PetroLink",Oman Mountains,report figure,https://doi.org/10.2113/geoarabia120299,REF151,"fig. 1, p. 100",After Glennie et al. (1974).
+GM-OMN-04,Geological map of the Huqf area,,1999,"GeoArabia, Gulf PetroLink",Huqf,report figure,https://doi.org/10.2113/geoarabia0404467,REF091,"fig. 13, p. 483",After Gorin et al. (1982).
+GM-OMN-05,Geological map of the Mirbat Group outcrop,,2008,"GeoArabia, Gulf PetroLink","Mirbat, Dhofar",report figure,https://doi.org/10.2113/geoarabia130445,REF166,"fig. 3, p. 51",

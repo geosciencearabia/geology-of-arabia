@@ -1,0 +1,9 @@
+fact_id,fact_en,fact_ar,fact_kind_id,credit_id,original_source,ref_id,source_location,notes
+SF-TUR-01,The last ocean between Arabia and Anatolia had gone by about 20 million years ago.,اختفى آخر محيط بين الجزيرة العربية والأناضول قبل نحو 20 مليون سنة.,WHEN,OWN_RESULT_OR_SYNTHESIS,,S-OKAY2010,p. 37,
+SF-TUR-02,"The Bitlis thrust zone, the northern border of the plate, is about 800 kilometres long.",يبلغ طول نطاق دسر بتليس، الحد الشمالي للصفيحة، نحو 800 كيلومتر.,HOW_BIG,OWN_RESULT_OR_SYNTHESIS,,S-OKAY2010,p. 36,
+SF-TUR-03,"Karacadağ was most active between 2 and 1 million years ago, but its first lavas are at least 17 million years old.",كان كاراجا داغ أنشط ما يكون بين مليونين ومليون سنة مضت، لكن أولى حممه عمرها 17 مليون سنة على الأقل.,WHEN,OWN_RESULT_OR_SYNTHESIS,,S-EKIC2019,"p. 720, 728, 730",
+SF-TUR-04,"The builders of Göbekli Tepe worked about 11,500 to 10,000 years ago.","عمل بناة غوبكلي تبه قبل نحو 11,500 إلى 10,000 سنة.",WHEN,REPORTED_FROM_EARLIER_WORK,reported from earlier work,S-KNIT2019,Introduction,
+SF-TUR-05,The East Anatolian Fault became one long fault about 5 million years ago.,أصبح صدع شرق الأناضول صدعا واحدا طويلا قبل نحو 5 ملايين سنة.,WHEN,OWN_RESULT_OR_SYNTHESIS,,S-WHIT2023,p. 676,
+SF-TUR-06,On 6 February 2023 about 368 kilometres of faults broke in one earthquake.,في 6 فبراير 2023 انكسر نحو 368 كيلومترا من الصدوع في زلزال واحد.,HOW_BIG,OWN_RESULT_OR_SYNTHESIS,,S-XULI2023,Introduction,
+SF-TUR-07,In one place the two sides of the fault jumped 9.2 metres past each other.,في أحد المواضع قفز جانبا الصدع 9.2 أمتار أحدهما بمحاذاة الآخر.,HOW_BIG,OWN_RESULT_OR_SYNTHESIS,,S-XULI2023,Rupture kinematics,
+SF-TUR-08,The second earthquake came only nine hours after the first.,جاء الزلزال الثاني بعد تسع ساعات فقط من الأول.,WHEN,OWN_RESULT_OR_SYNTHESIS,,S-XULI2023,Introduction,

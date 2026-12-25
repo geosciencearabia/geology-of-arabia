@@ -1,0 +1,16 @@
+oil_gas_id,unit_id,role
+PS-SAU-G001,SU030,source rock
+PS-SAU-G001,SU031,reservoir
+PS-SAU-G001,SU003,reservoir
+PS-SAU-G001,SU005,reservoir
+PS-SAU-G001,SU005,seal
+PS-SAU-G002,SU011,source rock
+PS-SAU-G002,SU012,source rock
+PS-SAU-G002,SU014,reservoir
+PS-SAU-G002,SU014,seal
+PS-SAU-G002,SU015,seal
+PS-SAU-G003,SU030,source rock
+PS-SAU-G003,SU031,reservoir
+PS-SAU-G004,SU029,source rock
+PS-SAU-G004,SU031,reservoir
+PS-SAU-G004,SU003,reservoir

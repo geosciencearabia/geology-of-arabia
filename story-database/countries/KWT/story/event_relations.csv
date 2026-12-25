@@ -1,0 +1,3 @@
+event_id,relation_id,related_event_id
+EV-KWT-02,IS_PART_OF,EV-ARB-20
+EV-ARB-28,CAUSES,EV-KWT-04

@@ -1,0 +1,6 @@
+hazard_id,name_en,name_ar,hazard_type_id,date_text,year_ce,magnitude,magnitude_type,description_en,latitude,longitude,coordinate_basis_id,coordinate_ref_id,ref_id,source_location,legacy_id,notes
+HZ-IRN-01,Ghir earthquake,زلزال قير,EARTHQUAKE,10 April 1972,1972,6.7,Mw,About 9 km deep,,,NOT_KNOWN,,S-NISS2011,p. 13,,
+HZ-IRN-02,Khurgu earthquake,زلزال خورگو,EARTHQUAKE,21 March 1977,1977,6.7,Mw,"Southeast Zagros, about 12 km deep",,,NOT_KNOWN,,S-NISS2011,p. 13,,
+HZ-IRN-03,Qeshm earthquake,زلزال قشم,EARTHQUAKE,27 November 2005,2005,5.8,Mw,"Fault slip between 2.8 and 8.5 km depth; the largest shock of the sequence, Mw 5.9, came on 10 September 2008",26.839,55.93,PRINTED_IN_THE_SOURCE,S-NISS2010,S-NISS2010,"p. 186, 188, 190; Table 1",,"Offshore or on Qeshm Island, as located in the source."
+HZ-IRN-04,Ezgeleh-Sarpolzahab earthquake,زلزال أزغله - سربل ذهاب,EARTHQUAKE,12 November 2017,2017,7.3,Mw,About 12 to 20 km deep; about 3 to 9 m of slip and 65 to 90 cm of uplift in different studies; more than 600 people died,,,NOT_KNOWN,,S-NISS2019,"p. 2125, 2133, 2146",,
+HZ-IRN-05,Seymareh landslide,انهيار سيمره,LANDSLIDE,"about 10,000 years ago",,,,44 cubic kilometres of rock,,,NOT_KNOWN,,S-DELC2019,"sections 5.2-5.3, 6",,

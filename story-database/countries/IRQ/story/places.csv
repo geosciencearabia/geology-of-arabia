@@ -1,0 +1,6 @@
+place_id,name_en,name_ar,place_type_id,latitude,longitude,coordinate_basis_id,coordinate_ref_id,what_to_see_en,ref_id,source_location,legacy_geosite_id,notes
+PL-IRQ-01,"Baba Gurgur, Kirkuk",بابا كركر، كركوك,SPRING_OR_SEEP,35.46806,44.39222,CENTRE_OF_A_NAMED_TOWN_NEARBY,S-GEON,Natural gas seep called the Eternal Fire,REF267,p. 182,,The point is Kirkuk city.
+PL-IRQ-02,Shalaii Cave,كهف شلي,CAVE_OR_SINKHOLE,35.146,45.296,PRINTED_IN_THE_SOURCE,S-FLEI2025,"Stalagmite that grew from about 10,560 years ago, with one break",S-FLEI2025,"p. 3, 6",,
+PL-IRQ-03,Abu Tbeirah,أبو طبيرة,ARCHAEOLOGICAL_SITE,,,NOT_KNOWN,,"Sumerian town on an old Euphrates channel, 7 km south of Nasiriyah",S-FORT2022,p. 4-5,,
+PL-IRQ-04,Mawat ophiolite,أفيوليت ماوات,OUTCROP,,,NOT_KNOWN,,"Banded gabbro and mantle rocks of an old ocean floor, over about 250 sq km",REF220,"p. 119, 135",,
+PL-IRQ-05,Southern marshes (Ahwar),الأهوار,LAKE_OR_LAKE_BED,,,NOT_KNOWN,,Shallow lakes and reed beds fed by the two rivers,S-MILL2019,"p. 22, 30",,

@@ -1,0 +1,5 @@
+evidence_id,description_en,evidence_type_id,value_number,value_number_to,value_unit,value_text,method,place_id,ref_id,source_location,notes
+EC-SYR-01,"Up to 2,300 m of marly limestone inside the graben",THICKNESS,2300,,m,"up to 2,300 m",wells and seismic,,REF110,p. 602,
+EC-SYR-02,A hole in the rock record of about 110 million years,UNCONFORMITY,110,,million years,110 million year hiatus,well logs and fossils,,REF149,"p. 15 (Introduction), 17",
+EC-SYR-03,Skeleton of a long-necked marine reptile,FOSSIL,,,,partial skeleton of an elasmosaurid plesiosaur,fossil study,PL-SYR-01,S-ALHA2024,manuscript p. 4-5,
+EC-SYR-04,Aqueduct walls shifted 13.6 m to the left,FAULT_OR_FOLD,13.6,,m,total left-lateral displacement of 13.6,survey and trenching,PL-SYR-04,S-MEGH2003,p. 7 (author copy),

@@ -1,0 +1,8 @@
+evidence_id,description_en,evidence_type_id,value_number,value_number_to,value_unit,value_text,method,place_id,ref_id,source_location,notes
+EC-IRQ-01,Silurian black shale 65 m thick in the Akkas-1 well,WELL_DATA,65,,m,65 meters thick,well study,,REF071,"p. 237-238, 240",
+EC-IRQ-02,"Deep-sea radiolarite, melange and mantle rock stacked on the plate edge",OPHIOLITE,,,,stacks of thrust megasheets,field study,PL-IRQ-04,REF220,"p. 116, 119",
+EC-IRQ-03,"Cycles of mudrock, limestone, gypsum and salt",ROCK_TYPE,,,,numerous shallowing-upward cycles,field and well study,,REF164,"p. 141 (Introduction), 143",
+EC-IRQ-04,Beds of the Late Miocene-Pliocene Bakhtiari Formation stand steep or upside down,FAULT_OR_FOLD,,,,steep to overturned beds,field mapping,,S-CSON2012,"p. 91, 101",
+EC-IRQ-05,"A seismic line of almost 500 km shows the layers dipping gently northeast, toward the Zagros",SEISMIC_OR_GRAVITY_DATA,500,,km line length,nearly 500 km,regional seismic line,,REF146,"p. 77 (Introduction), 83",
+EC-IRQ-06,"Old river mouth, marsh and channel mud in a 6 m core",ROCK_TYPE,6,,m,a depth of about 6 m,hand-auger core,PL-IRQ-03,S-MILL2019,p. 31-33,
+EC-IRQ-07,Satellite radar shows about 90 cm of uplift after the 2017 shock,SATELLITE_MEASUREMENT,90,,cm,ca. 90 cm,radar interferometry,,S-TAVA2018,"p. 821 (section 1), 822",

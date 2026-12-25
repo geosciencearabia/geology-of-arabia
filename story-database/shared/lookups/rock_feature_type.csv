@@ -1,0 +1,10 @@
+id,label_en,label_ar
+OPHIOLITE,ophiolite,أفيوليت
+VOLCANIC_FIELD,volcanic field,حقل بركاني
+VOLCANO,volcano,بركان
+VOLCANIC_MAP_UNIT,volcanic map unit,وحدة خرائطية بركانية
+VOLCANIC_ROCKS,volcanic rocks,صخور بركانية
+GNEISS_DOME_OR_BELT,gneiss dome or belt,قبة أو حزام نايس
+PLUTON_OR_BATHOLITH,pluton or batholith,جسم جوفي أو باثوليث
+MINOR_INTRUSIONS,minor intrusions,متداخلات صغيرة
+TERRANE,terrane,كتلة تكتونية (تيرين)

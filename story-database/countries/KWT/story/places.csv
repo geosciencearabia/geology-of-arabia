@@ -1,0 +1,5 @@
+place_id,name_en,name_ar,place_type_id,latitude,longitude,coordinate_basis_id,coordinate_ref_id,what_to_see_en,ref_id,source_location,legacy_geosite_id,notes
+PL-KWT-01,Jal Az-Zor escarpment,جال الزور,OUTCROP,,,NOT_KNOWN,,Cliff of Miocene sand and mud north of Kuwait Bay,S-ALRE2023,p. 5,,
+PL-KWT-02,Ahmadi Quarry,محجر الأحمدي,OUTCROP,29.039778,48.076667,PRINTED_IN_THE_SOURCE,S-ALRE2023,Oldest rock at the surface of Kuwait,S-ALRE2023,"section 1.1, 1.5",,"Printed as 29°02′23.2""N, 48°04′36.0""E, near Ahmadi City."
+PL-KWT-03,Enjefa Beach,شاطئ أنجفة,COAST,,,NOT_KNOWN,,"Late Holocene shore deposits, about 900 m long and 3 m thick",S-ALRE2023,1.7,,
+PL-KWT-04,Al-Khiran ridges,حيود الخيران,COAST,,,NOT_KNOWN,,"Hardened coastal ridges in parallel lines, partly made of ooids",S-ALRE2023,1.6,,

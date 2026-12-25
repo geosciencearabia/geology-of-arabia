@@ -1,0 +1,3 @@
+geophysics_id,title_en,geophysics_type_id,method_en,result_en,value_number,value_number_to,value_unit,area_en,ref_id,source_location
+GP-YEM-01,Seismic and well data of the Marib-Shabwa Basin,SEISMIC_REFLECTION,Seismic lines and wells of 1992 to 1995,Four rock packages mapped; salt ridges sit above the crests of fault blocks,,,,"Block 4, central Marib-Shabwa Basin",REF081,"p. 11, 14, 16, 26"
+GP-YEM-02,Radar measurement of the Zubair eruptions,RADAR_INTERFEROMETRY_INSAR,Satellite radar,Magma sheets about 10 km and 12 km long,10,12,km,Zubair islands,S-XU2015,Results

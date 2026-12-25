@@ -1,0 +1,5 @@
+evidence_id,description_en,evidence_type_id,value_number,value_number_to,value_unit,value_text,method,place_id,ref_id,source_location,notes
+EC-BHR-01,Growth rate of the dome in the Late Cretaceous,THICKNESS,9,,m per million years,9 meters per million years,subsurface thickness of layers,,REF086,p. 220-223,
+EC-BHR-02,Miocene beds rest directly on the Rus Formation at Jabal ad Dukhan,UNCONFORMITY,,,,unconformably overlies the Rus Formation,field mapping,PL-BHR-01,S-POST2002,p. 660,
+EC-BHR-03,The rimrock around the centre of the island shows the shape of the dome,LANDFORM,,,,clearly discernible in the rimrock,mapping,PL-BHR-02,S-POST2002,"p. 660, 666",
+EC-BHR-04,The springs once gave 2.8 cubic metres of water a second,HISTORICAL_ACCOUNT,2.8,,m3/s,2.8 m3/s (88.3 MCM/a),discharge records,,S-RAUS2024,"Water budget, Spring discharge",

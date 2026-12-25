@@ -1,0 +1,4 @@
+map_id,title_en,scale_denominator,year,publisher,covers_en,format_en,url,ref_id,source_location,notes
+GM-IRQ-01,Surface geological map of Kurdistan,,2015,"GeoArabia, Gulf PetroLink",Kurdistan Region of Iraq,report figure,https://doi.org/10.2113/geoarabia2002181,REF267,"fig. 4, p. 186",After Sissakian (1997).
+GM-IRQ-02,Geologic map of the Zagros suture traverses,,2012,"GeoArabia, Gulf PetroLink",Northeast Iraq,report figure,https://doi.org/10.2113/geoarabia1704109,REF220,"fig. 5, p. 113",After Ma’ala (2008).
+GM-IRQ-03,Schematic geologic map around the Aqra and Bekhme anticlines,,2012,"GeoArabia, Gulf PetroLink",Kurdistan Region of Iraq,report figure,,S-CSON2012,"fig. 2, p. 84","After Sissakian (1997), changed by the authors."

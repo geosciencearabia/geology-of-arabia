@@ -1,0 +1,10 @@
+fact_id,fact_en,fact_ar,fact_kind_id,credit_id,original_source,ref_id,source_location,notes
+SF-SYR-01,The mountains of Palmyra stand where a deep trough once lay.,تقف جبال تدمر حيث كان يوما حوض عميق.,WHAT_HAPPENED,OWN_RESULT_OR_SYNTHESIS,,REF110,"p. 597, 605",
+SF-SYR-02,One ridge in eastern Syria left no rock record for about 110 million years.,لم يترك حيد في شرق سوريا سجلا صخريا لنحو 110 ملايين سنة.,HOW_BIG,OWN_RESULT_OR_SYNTHESIS,,REF149,"p. 15 (Introduction), 16-17",
+SF-SYR-03,A long-necked sea reptile found in the Palmyrides is likely the oldest and most complete plesiosaur skeleton of the Middle East.,زاحف بحري طويل العنق وجد في التدمرية قد يكون أقدم وأكمل هيكل بليزوصور في الشرق الأوسط.,LIFE,OWN_RESULT_OR_SYNTHESIS,,S-ALHA2024,"manuscript p. 4, 14-15",
+SF-SYR-04,"Eastern Syria began to split apart in the Late Cretaceous, then stopped.",بدأ شرق سوريا ينشق في أواخر الطباشيري ثم توقف.,WHAT_HAPPENED,OWN_RESULT_OR_SYNTHESIS,,REF110,p. 602-604,
+SF-SYR-05,A Roman aqueduct near Missyaf has been pulled 13.6 metres apart by earthquakes.,باعدت الزلازل بين جزأي قناة رومانية قرب مصياف 13.6 مترا.,HOW_WE_KNOW,OWN_RESULT_OR_SYNTHESIS,,S-MEGH2003,"p. 7, 9-10 (author copy)",
+SF-SYR-06,That offset gives a slip rate of about 6.8 to 7 millimetres a year.,تعطي هذه الإزاحة معدل انزلاق يتراوح بين 6.8 و7 مليمترات في السنة.,HAZARD,OWN_RESULT_OR_SYNTHESIS,,S-MEGH2003,p. 10 (author copy),"A later study of the same site gives 4.9 to 6.3 mm a year (Sbeinati thesis 2010, figure 15 caption, not used as a source row)."
+SF-SYR-07,The Missyaf part of the fault has been quiet since 1170.,ظل جزء مصياف من الصدع هادئا منذ 1170.,HAZARD,OWN_RESULT_OR_SYNTHESIS,,S-MEGH2003,p. 11 (author copy),"Quiet as of 2003, the year of the paper."
+SF-SYR-08,"The earthquakes of 6 February 2023 killed at least 50,000 people in Turkey and Syria.",قتلت زلازل 6 فبراير 2023 ما لا يقل عن 50 ألف شخص في تركيا وسوريا.,HAZARD,REPORTED_FROM_EARLIER_WORK,reported from earlier work,S-XULI2023,Introduction,
+SF-SYR-09,Figeh Spring gives up to two thirds of the water of Damascus.,تعطي عين الفيجة ما يصل إلى ثلثي ماء دمشق.,RESOURCE,OWN_RESULT_OR_SYNTHESIS,,S-ESCWA-18,p. 453,

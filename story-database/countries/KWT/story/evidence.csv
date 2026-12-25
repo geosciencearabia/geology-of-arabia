@@ -1,0 +1,5 @@
+evidence_id,description_en,evidence_type_id,value_number,value_number_to,value_unit,value_text,method,place_id,ref_id,source_location,notes
+EC-KWT-01,Burgan sand is about 275 m thick in the north and 380 m in the south,THICKNESS,275,380,m,about 275 m in the north; about 380 m in the south,wells,,S-NAQP2023,6.3.1.4.3,
+EC-KWT-02,The Burgan dome covers some 500 square kilometres,SEISMIC_OR_GRAVITY_DATA,500,,sq km,some 500 km2,wells and seismic,,REF046,p. 250,
+EC-KWT-03,"Shell beds with snails, clams and oysters at Jal Az-Zor",FOSSIL,,,,"abundant gastropods, bivalves, and occasional oyster shells",field study,PL-KWT-01,S-ALRE2023,1.3.1,
+EC-KWT-04,Eocene limestone stands at the surface in the Ahmadi Quarry,ROCK_TYPE,,,,Middle Eocene Dammam Formation,field mapping,PL-KWT-02,S-ALRE2023,section 1.1,

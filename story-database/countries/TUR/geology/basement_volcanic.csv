@@ -1,0 +1,3 @@
+feature_id,name_en,name_ar,feature_type_id,type_as_printed,description_en,age_text,start_ma,end_ma,latitude,longitude,coordinate_basis_id,coordinate_ref_id,ref_id,source_location,legacy_id,notes
+BV-TUR-G001,Kocali Complex,not known,OPHIOLITE,ophiolites and submarine lavas,emplaced from the Taurus fold belt into the foredeep (with Karadur Complex platform carbonates),not known,,,,,NOT_KNOWN,,REF109,p. 479,IGN031,Senonian to Danian time slice.
+BV-TUR-01,Karacadağ Volcanic Complex,مجمع كاراجا داغ البركاني,VOLCANO,shield volcano,"North-south shield volcano about 25 km long, built in three phases",at least 17 Ma to 0.29 ± 0.13 Ma,17,0.29,,,NOT_KNOWN,,S-EKIC2019,"p. 720, 727-730",,

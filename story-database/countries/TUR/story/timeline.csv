@@ -1,0 +1,13 @@
+country_code,event_id,story_order,local_expression_en,ref_id,source_location
+TUR,EV-ARB-05,1,"Koruk Formation, southeast Turkey",REF108,p. 412
+TUR,EV-ARB-06,2,Bedinan Formation,REF108,p. 412
+TUR,EV-ARB-08,3,Dadaş Formation,REF108,p. 412
+TUR,EV-ARB-15,4,Cudi Group limestones,REF109,p. 457
+TUR,EV-TUR-01,5,Mardin and Adıyaman,REF040,p. 46
+TUR,EV-TUR-02,6,"Kastel trench, Koçali Complex",REF109,p. 479
+TUR,EV-TUR-03,7,Bitlis thrust zone,S-OKAY2010,p. 36-37
+TUR,EV-TUR-04,8,Karacadağ,S-EKIC2019,p. 720
+TUR,EV-TUR-05,9,East Anatolian Fault,S-WHIT2023,p. 676
+TUR,EV-TUR-06,10,"Göbekli Tepe, Şanlıurfa",S-KNIT2019,section 2
+TUR,EV-ARB-33,11,Northern edge of the plate,S-WHIT2023,"p. 674, 676"
+TUR,EV-TUR-07,12,Kahramanmaraş to Hatay,S-XULI2023,Introduction

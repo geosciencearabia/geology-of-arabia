@@ -1,0 +1,7 @@
+visual_id,visual_type_id,title_en,shows_en,credit_line,licence,permission_id,url,ref_id,source_location
+VI-ARE-01,DIAGRAM,Ophiolite under the Emirates in section,"Topographic profile and geological cross-section through the ophiolite, with the interpretation of the authors","Ali et al. (2020), Nature Communications",CC BY 4.0,OPEN_LICENCE_CREDIT_NEEDED,https://doi.org/10.1038/s41467-020-16521-0,S-ALI2020,fig. 6
+VI-ARE-02,SATELLITE_IMAGE,Landsat image of Jebel Hafit,The long fold beside Al Ain,"Noweir (2000), GeoArabia, v. 5, no. 2, Gulf PetroLink",copyright of the publisher,PERMISSION_NEEDED_FROM_THE_PUBLISHER,https://doi.org/10.2113/geoarabia0502215,REF093,"fig. 1, p. 216"
+VI-ARE-03,SEISMIC_IMAGE,Foreland basin of the Emirates on a seismic profile,Interpreted seismic profile of the foreland basin and the older rifted margin below it,"Ali and Watts (2009), GeoArabia, v. 14, no. 2, Gulf PetroLink",copyright of the publisher,PERMISSION_NEEDED_FROM_THE_PUBLISHER,https://doi.org/10.2113/geoarabia140217,REF171,"fig. 4b, p. 25"
+VI-ARE-04,FOOTAGE_TO_FILM,Salt dome island,Coloured blocks and salt on Sir Bani Yas,to be filmed by the team,own work,OWN_WORK_TO_BE_FILMED_OR_DRAWN,,,
+VI-ARE-05,FOOTAGE_TO_FILM,Jabal Hafit,Tilted limestone and Nummulites,to be filmed by the team,own work,OWN_WORK_TO_BE_FILMED_OR_DRAWN,,,
+VI-ARE-06,FOOTAGE_TO_FILM,Sabkha and barrier islands,"Living mats, sabkha and island rock cores",to be filmed by the team,own work,OWN_WORK_TO_BE_FILMED_OR_DRAWN,,,

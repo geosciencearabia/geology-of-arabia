@@ -1,0 +1,2 @@
+aquifer_id,name_en,name_ar,aquifer_type_id,description_en,salinity_text,thickness_text,ref_id,source_location,legacy_id,notes
+GW-ARE-01,Surficial aquifer of eastern Abu Dhabi,الطبقة المائية السطحية في شرق أبوظبي,AQUIFER_ALLUVIUM,Main water-producing aquifer of the area; regionally unconfined; recharged at the mountain front; pumping has dried it in some places,"less than 1,500 mg/L next to the mountain front",not known,S-EGGL2020,"p. 1 (Introduction), 10, 20, 25",,

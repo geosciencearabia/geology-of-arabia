@@ -1,0 +1,5 @@
+oil_gas_id,name_en,name_ar,feature_type_id,type_as_printed,description_en,discovery_year,ref_id,source_location,legacy_id,notes
+OG-JOR-G001,Risha gasfield,حقل الريشة,GAS_FIELD,gasfield,not known,,REF033,"Table 2, p. 55.8",FLD110,No coordinates in the source. Operator: National Petroleum Co. (NPC).
+OG-JOR-G002,Hamza oilfield,حقل حمزة,OIL_FIELD,oilfield,not known,,REF033,"Table 2, p. 55.8",FLD111,No coordinates in the source. Operator: National Petroleum Co. (NPC).
+OG-JOR-G003,Al Jafr Basin,not known,BASIN,sedimentary basin,not known,,REF032,p. 14-15,BAS047,Outline not added.
+OG-JOR-G004,Al Azraq-Wadi as Sirhan Basin,not known,BASIN,sedimentary basin,not known,,REF032,p. 14,BAS048,Outline not added.

@@ -1,0 +1,2 @@
+aquifer_id,name_en,name_ar,aquifer_type_id,description_en,salinity_text,thickness_text,ref_id,source_location,legacy_id,notes
+GW-LBN-01,Anjar-Chamsine springs aquifer,طبقة ينابيع عنجر - شمسين,AQUIFER_KARSTIC_CARBONATE,"Cenomanian-Turonian limestone of the Anti-Lebanon, shared with Syria (49% of the catchment in Lebanon); 89.42 million cubic metres a year",not known,not known,S-ESCWA-18,p. 447-449,,

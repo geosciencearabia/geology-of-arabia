@@ -1,0 +1,3 @@
+event_id,relation_id,related_event_id
+EV-QAT-01,IS_PART_OF,EV-ARB-16
+EV-QAT-03,IS_PART_OF,EV-QAT-04

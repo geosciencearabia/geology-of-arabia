@@ -1,0 +1,12 @@
+country_code,event_id,story_order,local_expression_en,ref_id,source_location
+LBN,EV-ARB-15,1,Rifted margin of the Levant,REF109,p. 457-463
+LBN,EV-LBN-01,2,Kesrouane Formation,REF109,p. 463
+LBN,EV-LBN-02,3,"Lebanon, where the Kesrouane limestone ended",REF109,p. 463
+LBN,EV-LBN-03,4,Sandstone of the Grès du Liban at Akkar El-Atiqa,S-AZAR2025,"p. 50 (Introduction), 52"
+LBN,EV-LBN-04,5,"Haqel, Hjoula and Sahel Aalma",S-ROWE2024,p. 609
+LBN,EV-LBN-05,6,Mount Lebanon and Anti-Lebanon,REF041,"p. 2, 7"
+LBN,EV-ARB-29,7,"Yammouneh, Roum, Serghaya and Rachaya faults",S-GOME2007,p. 289-290
+LBN,EV-LBN-06,8,Deep basin offshore Lebanon,S-SEMB2009,p. 51-52
+LBN,EV-LBN-07,9,"Kanaan Cave, 15 km northeast of Beirut",S-NEHM2015,p. 1788
+LBN,EV-LBN-08,10,Coast from Tripoli to the south,S-SALM2024,p. 8906-8908
+LBN,EV-LBN-09,11,Yammouneh Fault,S-SALM2024,p. 8910

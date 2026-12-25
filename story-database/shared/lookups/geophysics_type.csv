@@ -1,0 +1,8 @@
+id,label_en,label_ar
+SEISMIC_REFRACTION_OR_CRUSTAL_PROFILE,seismic refraction or crustal profile,مقطع زلزالي للقشرة
+SEISMIC_REFLECTION,seismic reflection,انعكاس زلزالي
+GRAVITY,gravity,جاذبية
+AEROMAGNETIC_SURVEY,aeromagnetic survey,مسح مغناطيسي جوي
+RADAR_INTERFEROMETRY_INSAR,radar interferometry (InSAR),تداخل راداري
+SEISMIC_TOMOGRAPHY_AND_EARTH_IMAGING,seismic tomography and earth imaging,تصوير زلزالي
+EARTHQUAKE_RECORDING,earthquake recording,تسجيل زلازل

@@ -1,0 +1,15 @@
+oil_gas_id,unit_id,role
+PS-YEM-G001,SU046,source rock
+PS-YEM-G001,SU047,source rock
+PS-YEM-G001,SU045,reservoir
+PS-YEM-G001,SU049,reservoir
+PS-YEM-G001,SU053,reservoir
+PS-YEM-G001,SU050,seal
+PS-YEM-G001,SU053,seal
+PS-YEM-G002,SU046,source rock
+PS-YEM-G002,SU056,source rock
+PS-YEM-G002,SU055,source rock
+PS-YEM-G002,SU057,source rock
+PS-YEM-G002,SU053,reservoir
+PS-YEM-G004,SU048,source rock
+PS-YEM-G004,SU049,source rock

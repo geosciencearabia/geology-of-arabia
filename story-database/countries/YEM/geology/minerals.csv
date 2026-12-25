@@ -1,0 +1,9 @@
+mineral_id,name_en,name_ar,commodity_as_printed,description_en,operator_as_printed,admin_region,ref_id,source_location,legacy_id,notes
+MN-YEM-G001,Safir,not known,"salt (with a salt dome, fig. 6)","Site producing or holding salt (with a salt dome, fig. 6), as listed in the source.",not known,not known,REF013,p. B12,MIN017,No coordinates in the source. Occurrence; not stated as a mine.
+MN-YEM-G002,Safir,not known,gypsum,"Site producing or holding gypsum, as listed in the source.",not known,not known,REF013,p. B12,MIN018,No coordinates in the source. Occurrence.
+MN-YEM-G003,"Al Harf, southwest of Sa'dah",not known,gypsum lenses,"Site producing or holding gypsum lenses, as listed in the source.",not known,not known,REF013,p. B11,MIN019,No coordinates in the source. Occurrence.
+MN-YEM-G004,"near Majd, about 30 km northwest of Sa'dah",not known,hematite,"Site producing or holding hematite, as listed in the source.",not known,not known,REF013,p. B21,MIN020,No coordinates in the source. Occurrence.
+MN-YEM-G005,"Wadi Akwam basin, northeast of Sa'dah",not known,ilmenite,"Site producing or holding ilmenite, as listed in the source.",not known,not known,REF013,p. B21,MIN021,No coordinates in the source. Occurrence.
+MN-YEM-G006,five salt mines near Salif,not known,"salt, crude (rock)","Site producing or holding salt, crude (rock), as listed in the source.",not known,not known,REF017,"Table 2, p. 67.5",MIN022,No coordinates in the source.
+MN-YEM-G007,Al-Ma'abir quarries,not known,limestone,"Site producing or holding limestone, as listed in the source.",Naine Minerals and Resources Pte. Ltd.,Hadramawt Governorate,REF017,"Table 2, p. 67.5",MIN023,No coordinates in the source.
+MN-YEM-G008,Yathmoon quarries,not known,limestone,"Site producing or holding limestone, as listed in the source.",Naine Minerals and Resources Pte. Ltd.,Hadramawt Governorate,REF017,"Table 2, p. 67.5",MIN024,No coordinates in the source.

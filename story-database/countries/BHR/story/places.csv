@@ -1,0 +1,4 @@
+place_id,name_en,name_ar,place_type_id,latitude,longitude,coordinate_basis_id,coordinate_ref_id,what_to_see_en,ref_id,source_location,legacy_geosite_id,notes
+PL-BHR-G001,Horse Racing Club outcrop (Rus Formation),not known,OUTCROP,26.072497,50.521969,PRINTED_IN_THE_SOURCE,REF268,outcrop section,REF268,"accepted manuscript, p. 2",GS033,"Along the northern edge of the doubly plunging Awali anticline; printed as 26° 4'20.99""N, 50°31'19.09""E and converted to decimal degrees."
+PL-BHR-01,Jabal ad Dukhan,جبل الدخان,MOUNTAIN,,,NOT_KNOWN,,"Highest point of Bahrain, 134 m, in the middle of the dome",S-POST2002,"p. 657-658, 660",,
+PL-BHR-02,Rimrock escarpment around the interior basin,الجرف المحيط بالحوض الداخلي,OUTCROP,,,NOT_KNOWN,,A ring of limestone cliffs that shows the shape of the dome,S-POST2002,p. 666,,

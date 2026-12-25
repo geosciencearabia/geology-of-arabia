@@ -1,0 +1,20 @@
+country_code,event_id,story_order,local_expression_en,ref_id,source_location
+JOR,EV-ARB-01,1,"Aqaba Complex, the northern tip of the Shield",REF260,"p. 102, 109-110"
+JOR,EV-JOR-01,2,"Araba Complex, Safi to Petra",REF260,"p. 100-101, 113 (body text)"
+JOR,EV-JOR-02,3,"Ram Group, Wadi Rum and Petra",REF252,"p. 82 (body), 84, 88"
+JOR,EV-ARB-05,4,"Burj Formation, Dead Sea and Feinan",REF252,"p. 103, 112, 124, 127"
+JOR,EV-ARB-06,5,Marine sandstone and shale of the southern desert,REF108,p. 418
+JOR,EV-ARB-07,6,Glacial valleys in southern Jordan,REF108,p. 420
+JOR,EV-ARB-08,7,Mudawwara shale,REF108,p. 421
+JOR,EV-JOR-03,8,"Umm Irna Formation, eastern Dead Sea shore",REF231,"p. 18, 36, 39, 54-55"
+JOR,EV-ARB-15,9,Passive continental margin of central and south Jordan,REF207,"p. 30, 32"
+JOR,EV-JOR-04,10,Ajlun Group,REF207,"p. 33, 37, 75"
+JOR,EV-ARB-22,11,Al Hisa and Eshidiyya,REF228,"p. 67 (body), 73"
+JOR,EV-JOR-05,12,Muwaqqar Formation,REF207,p. 33
+JOR,EV-JOR-06,13,"Jebel Waqf as Suwwan, eastern Jordan",REF240,p. 19
+JOR,EV-JOR-07,14,"Harrat Al-Shaam in Jordan, about 12,000 sq km",S-ALFU2023,p. 287
+JOR,EV-ARB-29,15,"Wadi Araba, Dead Sea and Jordan Valley",S-KLIN2015,p. 314-315
+JOR,EV-JOR-08,16,Dead Sea basin,S-KIRO2017,p. 214
+JOR,EV-JOR-09,17,Wadi Araba,S-KLIN2015,"p. 315, 317, 323"
+JOR,EV-JOR-11,18,Azraq,S-RAMS1990,Section B
+JOR,EV-JOR-10,19,Ghor Al-Haditha,S-WATS2019,4.3

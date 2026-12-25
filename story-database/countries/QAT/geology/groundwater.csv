@@ -1,0 +1,2 @@
+aquifer_id,name_en,name_ar,aquifer_type_id,description_en,salinity_text,thickness_text,ref_id,source_location,legacy_id,notes
+GW-QAT-01,Freshwater lenses of the Qatar Peninsula,عدسات الماء العذب في شبه جزيرة قطر,AQUIFER_KARSTIC_CARBONATE,Rain enters through the wide outcrops of the Dammam Formation and floats on salty fossil water,not known,not known,S-RAUS2024,Hydrochemistry and groundwater quality,,

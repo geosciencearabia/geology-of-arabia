@@ -1,0 +1,6 @@
+evidence_id,description_en,evidence_type_id,value_number,value_number_to,value_unit,value_text,method,place_id,ref_id,source_location,notes
+EC-TUR-01,Apatite grains that cooled between 18 and 13 million years ago,ISOTOPIC_DATE,13,18,Ma,between 18 and 13 Ma,apatite fission track,PL-TUR-04,S-OKAY2010,p. 36,
+EC-TUR-02,Youngest dated lava of Karacadağ,ISOTOPIC_DATE,0.29,,Ma,0.29 ± 0.13 Ma,argon-argon,PL-TUR-02,S-EKIC2019,p. 727,
+EC-TUR-03,Oceanic rocks lying in a young trench,OPHIOLITE,,,,ophiolites and submarine lavas,regional mapping,,REF109,p. 479,
+EC-TUR-04,Up to 9.2 m of slip on the Pazarcık segment,INSTRUMENT_RECORD,9.2,,m,9.2 m,"model from seismic, GPS and satellite data",PL-TUR-03,S-XULI2023,Rupture kinematics,
+EC-TUR-05,Mantle north of the suture is as fast as that of Arabia,SEISMIC_OR_GRAVITY_DATA,100,,km,100 ± 50 km,seismic wave speeds,,S-WHIT2023,p. 675-676,

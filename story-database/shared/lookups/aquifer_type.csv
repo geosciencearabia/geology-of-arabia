@@ -1,0 +1,9 @@
+id,label_en,label_ar
+AQUIFER_SANDSTONE,"aquifer, sandstone",طبقة مائية، حجر رملي
+AQUIFER_CARBONATE,"aquifer, carbonate",طبقة مائية، كربونات
+AQUIFER_KARSTIC_CARBONATE,"aquifer, karstic carbonate",طبقة مائية، كربونات متكهفة
+AQUIFER_ALLUVIUM,"aquifer, alluvium",طبقة مائية، رواسب أودية
+AQUIFER_STAGNANT,"aquifer, stagnant",طبقة مائية راكدة
+AQUIFER_MIXED_ROCKS,"aquifer, mixed rocks",طبقة مائية، صخور مختلطة
+AQUIFER_KIND_NOT_GIVEN,"aquifer, kind not given",طبقة مائية، نوعها غير مذكور
+AQUITARD,aquitard,طبقة شبه كتيمة

@@ -1,0 +1,5 @@
+structure_id,name_en,name_ar,structure_type_id,type_as_printed,description_en,length_km,slip_rate_mm_yr,slip_rate_min_mm_yr,slip_rate_max_mm_yr,latitude,longitude,coordinate_basis_id,coordinate_ref_id,outline_wkt,outline_ref_id,ref_id,source_location,legacy_id,notes
+SR-YEM-G001,'Amran graben,not known,RIFT_OR_GRABEN,graben,shown in figure 14,,,,,,,NOT_KNOWN,,,,REF013,p. B19,STR007,
+SR-YEM-G002,Sa'dah graben,not known,RIFT_OR_GRABEN,graben,named,,,,,,,NOT_KNOWN,,,,REF013,p. B6,STR008,
+SR-YEM-G003,Al Jawf depression,not known,RIFT_OR_GRABEN,graben,described as a graben,,,,,,,NOT_KNOWN,,,,REF013,p. B19,STR009,
+SR-YEM-G004,Kawkaban fault,not known,FAULT_SENSE_NOT_GIVEN,fault,named,,,,,,,NOT_KNOWN,,,,REF013,p. B21,STR010,

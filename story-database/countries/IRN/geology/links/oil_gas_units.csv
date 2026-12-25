@@ -1,0 +1,12 @@
+oil_gas_id,unit_id,role
+PS-IRN-G001,SU137,source rock
+PS-IRN-G001,SU138,source rock
+PS-IRN-G001,SU011,source rock
+PS-IRN-G001,SU139,source rock
+PS-IRN-G001,SU012,source rock
+PS-IRN-G001,SU140,source rock
+PS-IRN-G001,SU141,source rock
+PS-IRN-G001,SU146,source rock
+PS-IRN-G001,SU148,source rock
+PS-IRN-G001,SU142,reservoir
+PS-IRN-G001,SU143,seal

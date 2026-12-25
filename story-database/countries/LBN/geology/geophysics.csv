@@ -1,0 +1,3 @@
+geophysics_id,title_en,geophysics_type_id,method_en,result_en,value_number,value_number_to,value_unit,area_en,ref_id,source_location
+GP-LBN-01,2-D and 3-D seismic surveys offshore Lebanon and Cyprus,SEISMIC_REFLECTION,"6,770 km of 2-D lines and two 3-D surveys (1,500 and 1,300 sq km)",Salt up to 1 km thick over folded and faulted rock with possible signs of gas,,,,Levantine Basin,S-SEMB2009,p. 51-52
+GP-LBN-02,Regional seismic study of the Levantine Basin,SEISMIC_REFLECTION,"More than 20,000 km of 2-D lines","Up to 10,000 m of Mesozoic and Cenozoic rock above a rifted floor",10000,,m,Offshore Lebanon and Syria,S-ROBE2007,"p. 99 (Introduction), 101"

@@ -1,0 +1,6 @@
+visual_id,visual_type_id,title_en,shows_en,credit_line,licence,permission_id,url,ref_id,source_location
+VI-SYR-01,GEOLOGICAL_MAP,Tectonic Map of Syria,"Faults, folds, outcrops, relief and earthquakes","Brew et al. (2001), GeoArabia, v. 6, no. 4, Gulf PetroLink",copyright of the publisher,PERMISSION_NEEDED_FROM_THE_PUBLISHER,https://doi.org/10.2113/geoarabia0604573,REF110,"fig. 15, folded poster between p. 596 and 597"
+VI-SYR-02,ANCIENT_MAP_PLATE_POSITIONS,Steps in the plate history of Syria,Plate drawings from the Precambrian to today,"Brew et al. (2001), GeoArabia, v. 6, no. 4, Gulf PetroLink",copyright of the publisher,PERMISSION_NEEDED_FROM_THE_PUBLISHER,https://doi.org/10.2113/geoarabia0604573,REF110,"fig. 16, folded poster between p. 596 and 597"
+VI-SYR-03,FOSSIL_PHOTO,Elasmosaur of the Palmyrides,Vertebrae in several views,"Alhalabi et al. (2024), Cretaceous Research, Elsevier",copyright of the publisher,PERMISSION_NEEDED_FROM_THE_PUBLISHER,https://doi.org/10.1016/j.cretres.2024.105871,S-ALHA2024,"fig. 4, p. 25 (manuscript)"
+VI-SYR-04,FOOTAGE_TO_FILM,Palmyra and its ridges,Folded limestone behind the ruins,to be filmed by the team,own work,OWN_WORK_TO_BE_FILMED_OR_DRAWN,,,
+VI-SYR-05,FOOTAGE_TO_FILM,Broken aqueduct,Al Harif near Missyaf,to be filmed by the team,own work,OWN_WORK_TO_BE_FILMED_OR_DRAWN,,,

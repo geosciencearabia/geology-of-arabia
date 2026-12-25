@@ -1,0 +1,5 @@
+aquifer_id,name_en,name_ar,aquifer_type_id,description_en,salinity_text,thickness_text,ref_id,source_location,legacy_id,notes
+GW-YEM-01,Tawilah sandstone aquifer,طبقة الطويلة المائية,AQUIFER_SANDSTONE,"Sandstone of Late Cretaceous to early Tertiary age, exposed north of Sana’a; sandstone is among the good aquifers of the country",not known,not known,S-GROL1984,"p. P3, P12",,
+GW-YEM-02,Alluvium of the Tihama plain,رواسب سهل تهامة,AQUIFER_ALLUVIUM,Wells are very successful in the south-central Tihama; pumping without control has led to local overdevelopment,not known,not known,S-GROL1984,p. P4,,
+GW-YEM-03,Wajid Aquifer System,نظام طبقة الوجيد المائية,AQUIFER_SANDSTONE,Shared with Saudi Arabia; very low to low recharge,not known,not known,S-ESCWA-OV,p. 284-285,,
+GW-YEM-04,Tawila-Mahra (Cretaceous Sands) aquifer,طبقة الطويلة - المهرة المائية,AQUIFER_SANDSTONE,"Southern part of the Wasia-Biyadh-Aruma system, shared with Saudi Arabia",not known,not known,S-ESCWA-OV,"p. 284, 286",,

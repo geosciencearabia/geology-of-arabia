@@ -1,0 +1,3 @@
+geophysics_id,title_en,geophysics_type_id,method_en,result_en,value_number,value_number_to,value_unit,area_en,ref_id,source_location
+GP-IRN-01,Earthquake depths in the Zagros,EARTHQUAKE_RECORDING,Local seismic networks,"Small earthquakes happen in the basement, down to about 20 km and in places 30 km",20,30,km,Zagros Folded Belt,S-NISS2011,p. 8
+GP-IRN-02,Crust thickness of the Zagros,SEISMIC_REFRACTION_OR_CRUSTAL_PROFILE,Review of seismic studies,Arabian crust about 45 km thick below the folded belt,45,,km,Zagros Folded Belt,S-MOUT2011,p. 726

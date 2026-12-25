@@ -1,0 +1,22 @@
+id,label_en,label_ar
+SUTURE,suture,درز
+STRIKE_SLIP_FAULT,strike-slip fault,صدع مضربي
+NORMAL_FAULT,normal fault,صدع عادي
+THRUST_OR_REVERSE_FAULT,thrust or reverse fault,صدع دسري أو معكوس
+FAULT_SENSE_NOT_GIVEN,"fault, sense not given",صدع، نوعه غير مذكور
+TRANSFORM_FAULT,transform fault,صدع محول
+SPREADING_RIDGE,spreading ridge,حيد انتشار
+RIFT_OR_GRABEN,rift or graben,خسيف
+INVERTED_RIFT,inverted rift,خسيف منقلب
+ANTICLINE,anticline,طية محدبة
+SYNCLINE,syncline,طية مقعرة
+FOLD_KIND_NOT_GIVEN,"fold, kind not given",طية، نوعها غير مذكور
+FOLD_AND_THRUST_BELT,fold and thrust belt,حزام طي ودسر
+THRUST_SHEET_OR_BELT,thrust sheet or belt,غطاء أو حزام دسري
+TECTONIC_WINDOW,tectonic window,نافذة تكتونية
+ARCH_OR_HIGH,arch or high,قوس أو مرتفع
+BASIN,basin,حوض
+SALT_STRUCTURE,salt structure,تركيب ملحي
+BURIED_CIRCULAR_STRUCTURE,buried circular structure,تركيب دائري مدفون
+FRACTURE_ZONE_OR_SYSTEM,fracture zone or system,نطاق أو نظام كسور
+TECTONIC_BLOCK_OR_PROVINCE,tectonic block or province,كتلة أو إقليم تكتوني

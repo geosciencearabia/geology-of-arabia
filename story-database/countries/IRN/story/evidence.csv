@@ -1,0 +1,6 @@
+evidence_id,description_en,evidence_type_id,value_number,value_number_to,value_unit,value_text,method,place_id,ref_id,source_location,notes
+EC-IRN-01,Hormuz salt has come up through 12 to 15 km of younger rock,LANDFORM,12,15,km of rock crossed,12–15 km thick sedimentary overburden,field and map study,PL-IRN-02,S-GUTI2025,p. 2,
+EC-IRN-02,Ophiolite rocks dated around 95 to 85 Ma,ISOTOPIC_DATE,85,93.2,Ma,85 ± 5 Ma; 92.1 ± 1.7 Ma and 93.2 ± 2.5 Ma,K-Ar and Ar-Ar,,S-AGAR2011,p. 699,"Few such dates exist, the source says."
+EC-IRN-03,Beds of the vanished lake at two heights above the landslide dam,ROCK_TYPE,560,590,m above sea level,560 and 590 m a.s.l.,luminescence dating of lake beds,PL-IRN-03,S-DELC2019,4,
+EC-IRN-04,GPS: shortening from about 9 mm a year in the southeast to 4 in the northwest,SATELLITE_MEASUREMENT,4,9,mm per year,∼9 mm/yr in the SE to ∼4 mm/yr in the NW,GPS,,S-NISS2011,p. 3,
+EC-IRN-05,Fifteen metres of unbroken mud across the great extinction,ROCK_TYPE,15,,m,15 m stratigraphic interval,fossil and chemical study,PL-IRN-G001,REF247,"p. 89 (Introduction), 95",

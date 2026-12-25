@@ -1,0 +1,6 @@
+hazard_id,name_en,name_ar,hazard_type_id,date_text,year_ce,magnitude,magnitude_type,description_en,latitude,longitude,coordinate_basis_id,coordinate_ref_id,ref_id,source_location,legacy_id,notes
+HZ-YEM-01,Dhamar earthquake,زلزال ذمار,EARTHQUAKE,13 December 1982,1982,6.3,M,"Struck the Dhamar highlands; unverified reports of 2,800 deaths",14.7,44.37,PRINTED_IN_THE_SOURCE,S-ALRU2021,S-ALRU2021,Section 3.2,,"The text prints 12 December, the caption of figure 5 prints 13 December."
+HZ-YEM-02,"Sholan eruption, Zubair islands",ثوران شولان، جزر الزبير,VOLCANIC_ERUPTION,December 2011 to 12 January 2012,2011,,,Built an island with 0.25 sq km above water,15.05,42.18,VOLCANO_CATALOGUE,S-GVP,S-XU2015,Results,,Offshore.
+HZ-YEM-03,"Jadid eruption, Zubair islands",ثوران جديد، جزر الزبير,VOLCANIC_ERUPTION,28 September to 20 November 2013,2013,,,Built a nearly round island about 0.9 km across,15.05,42.18,VOLCANO_CATALOGUE,S-GVP,S-XU2015,Results,,Offshore.
+HZ-YEM-04,Sa’dah earthquake,زلزال صعدة,EARTHQUAKE,11 January 1941,1941,5.8,M,Called the first damaging earthquake of modern times in Yemen,,,NOT_KNOWN,,S-ALRU2021,Section 3; 3.1,,
+HZ-YEM-05,Flood that broke the Ma’rib dam,سيل هدم سد مأرب,FLASH_FLOOD,about 575 CE,575,,,Great floods breached the dam on Wadi Adhanah,,,NOT_KNOWN,,S-GROL1984,p. P16,,

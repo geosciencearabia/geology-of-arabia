@@ -1,0 +1,4 @@
+hazard_id,name_en,name_ar,hazard_type_id,date_text,year_ce,magnitude,magnitude_type,description_en,latitude,longitude,coordinate_basis_id,coordinate_ref_id,ref_id,source_location,legacy_id,notes
+HZ-JOR-01,1458 earthquake,زلزال 1458,EARTHQUAKE,16 November 1458,1458,,,Between M 6 and M 7; last large break seen in the trench north of Aqaba,29.812889,35.073972,PRINTED_IN_THE_SOURCE,S-KLIN2015,S-KLIN2015,p. 320,,"The point is the trench site, not the epicentre."
+HZ-JOR-02,1212 earthquake,زلزال 1212,EARTHQUAKE,1 May 1212,1212,7.5,estimate,Magnitude estimated at about 7.5,29.812889,35.073972,PRINTED_IN_THE_SOURCE,S-KLIN2015,S-KLIN2015,p. 320,,"The point is the trench site, not the epicentre."
+HZ-JOR-03,Sinkholes of the Dead Sea shore,دحول شاطئ البحر الميت,KARST_AND_SINKHOLES,since the 1980s,,,,"At least about 1,150 sinkholes, 1 to 70 m wide, at Ghor Al-Haditha",,,NOT_KNOWN,,S-WATS2019,2; 4.3,,

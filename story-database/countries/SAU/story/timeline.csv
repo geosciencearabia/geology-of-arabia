@@ -1,0 +1,39 @@
+country_code,event_id,story_order,local_expression_en,ref_id,source_location
+SAU,EV-SAU-01,1,"Jabal Khida, inside the Afif terrane",S-STAC1986,p. 15
+SAU,EV-ARB-01,2,"Arcs of Asir, Jiddah, Hijaz and Midyan joined; oldest dated rock 901 ± 37 Ma",REF115,"p. 113, 115"
+SAU,EV-SAU-02,3,"Nabitah belt, then the Amar suture near 45 degrees east",REF099,p. 529-531
+SAU,EV-SAU-04,4,"Mahd adh Dhahab, about 275 km northeast of Jeddah",S-DOEB1984,p. 2
+SAU,EV-SAU-03,5,"Murdama basin, eastern Afif terrane",S-JOHN2013,Section 7
+SAU,EV-ARB-02,6,"Rika, Qazaz and Halaban fault zones, with the Jibalah basins",REF258,"p. 39-40, 42"
+SAU,EV-ARB-03,7,Hormuz salt between the great anticlines of the east,REF099,p. 538-539
+SAU,EV-ARB-04,8,Siq and Saq sandstones on the worn Shield,REF115,p. 118
+SAU,EV-ARB-06,9,Hanadir shale of the Qasim region,REF106,"p. 233 (body), 237-238"
+SAU,EV-ARB-07,10,Zarqa and Sarah formations cut into the Qasim Formation,REF106,"p. 236, 239, 247"
+SAU,EV-ARB-08,11,Qusaiba shale,REF108,p. 421
+SAU,EV-SAU-05,12,Outcrops of the north and the subsurface of the east,REF082,p. 53-54 (body text)
+SAU,EV-ARB-09,13,Ghawar and other blocks rise; central Arabia is eroded,REF108,p. 427
+SAU,EV-SAU-06,14,Nafud Basin,REF240,p. 17 (body)
+SAU,EV-ARB-10,15,"Juwayl Member in the Wajid region, lower Unayzah in the subsurface",REF224,"p. 100, 102, 119"
+SAU,EV-ARB-11,16,The Neo-Tethys opens along the Oman-Zagros line,REF108,p. 425
+SAU,EV-ARB-12,17,"Khuff outcrop belt about 1,200 km long",REF131,"p. 79 (body), 127"
+SAU,EV-ARB-13,18,Boundary inside the Khartam Member,REF131,"p. 80, 121, 128"
+SAU,EV-ARB-14,19,"Sudair, Jilh and Minjur",REF211,p. 17 (body)
+SAU,EV-ARB-16,20,"Marrat, Dhruma, Tuwaiq Mountain and Hanifa",REF174,p. 171-172
+SAU,EV-ARB-17,21,Arab Formation and Hith Anhydrite,REF174,p. 176-177
+SAU,EV-ARB-18,22,Biyadh Sandstone,REF109,p. 472
+SAU,EV-ARB-19,23,Shuaiba limestone at Shaybah,REF109,p. 474
+SAU,EV-SAU-07,24,"Az Zabirah, Qibah quadrangle",REF161,"p. 55, 61"
+SAU,EV-ARB-22,25,Al Jalamid and Umm Wu’al,REF228,"p. 68, 76-77"
+SAU,EV-SAU-08,26,"Al Aramah plateau, north to Al Jawf",REF120,p. 699 (body)
+SAU,EV-ARB-23,27,"Umm er Radhuma, Rus and Dammam",REF109,p. 481-484
+SAU,EV-ARB-26,28,Red Sea region from the Midyan Peninsula to the Jizan coastal plain,REF092,"p. 507, 512"
+SAU,EV-ARB-27,29,Red Sea off the west coast,S-AUGU2021,Extent and age of seafloor spreading
+SAU,EV-ARB-30,30,"Harrats Rahat, Khaybar, Lunayyir, Kishb and others",REF008,"p. 2-3, 6, 9"
+SAU,EV-ARB-31,31,Cave deposits of the As Sulb plateau; lakes in the Nafud,S-MARK2025,Methods
+SAU,EV-SAU-09,32,Nisah and Awsat grabens south of Riyadh,REF079,"p. 510, 521"
+SAU,EV-SAU-10,33,Harrat Kishb,S-MOUF2013,p. 255
+SAU,EV-SAU-11,34,Rub al Khali,S-PREU2009,p. 627
+SAU,EV-ARB-32,35,Gulf coast near Jubail,S-PARK2020,p. 2-3
+SAU,EV-SAU-12,36,Southeast of Al Madinah,REF009,p. 1-2
+SAU,EV-ARB-33,37,The Red Sea widens by about 8 to 13 mm a year,S-AUGU2021,Extent and age of seafloor spreading
+SAU,EV-SAU-13,38,Harrat Lunayyir volcanic field,REF008,p. 4-5

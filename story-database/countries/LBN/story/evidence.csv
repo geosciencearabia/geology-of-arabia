@@ -1,0 +1,7 @@
+evidence_id,description_en,evidence_type_id,value_number,value_number_to,value_unit,value_text,method,place_id,ref_id,source_location,notes
+EC-LBN-01,Amber pieces with insects at 31 outcrops,FOSSIL,31,,outcrops,31st amber outcrop with biological inclusions,field survey,PL-LBN-01,S-AZAR2025,p. 50 (Introduction),
+EC-LBN-02,Squid and octopus relatives with soft parts turned to phosphate,FOSSIL,,,,authigenic mineralization and phosphatization of the soft tissues,imaging of fossils,PL-LBN-02,S-ROWE2024,p. 609,
+EC-LBN-03,"Fans of river gravel 25,000 years old cut by the Yammouneh Fault",FAULT_OR_FOLD,5.1,,mm per year,5.1 ± 1.3 mm·a−1,offset landforms,PL-LBN-07,REF041,p. 2,
+EC-LBN-04,Salt layer seen on seismic lines,SEISMIC_OR_GRAVITY_DATA,1,,km,up to one kilometer thick,seismic survey,,S-SEMB2009,p. 52,
+EC-LBN-05,Stalagmite dated from 127.2 to 85.4 thousand years,ISOTOPIC_DATE,85.4,127.2,ka,127.2 ± 1.3 to 85.4 ± 0.8 ka,uranium-thorium,PL-LBN-05,S-NEHM2015,p. 1790,
+EC-LBN-06,Sea-cut terraces raised by about 80 cm along 100 km of coast,LANDFORM,80,,cm,approximately 80 cm along 100 km,field survey and carbon-14,PL-LBN-06,S-SALM2024,p. 8906-8908,

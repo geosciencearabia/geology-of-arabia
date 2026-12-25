@@ -1,0 +1,6 @@
+visual_id,visual_type_id,title_en,shows_en,credit_line,licence,permission_id,url,ref_id,source_location
+VI-IRQ-01,SEISMIC_IMAGE,Megaseismic Line 7 across Iraq,A slice of nearly 500 km from near the Saudi border to near the Iranian border,"Mohammed (2006), GeoArabia, v. 11, no. 4, Gulf PetroLink",copyright of the publisher,PERMISSION_NEEDED_FROM_THE_PUBLISHER,https://doi.org/10.2113/geoarabia110477,REF146,"fig. 7-8, p. 86-87"
+VI-IRQ-02,GEOLOGICAL_MAP,Geological map of the Zagros Suture Zone in Kurdistan,General geological map with the four traverses studied,"Al-Qayim et al. (2012), GeoArabia, v. 17, no. 4, Gulf PetroLink",copyright of the publisher,PERMISSION_NEEDED_FROM_THE_PUBLISHER,https://doi.org/10.2113/geoarabia1704109,REF220,"fig. 5, p. 113"
+VI-IRQ-03,SATELLITE_IMAGE,Radar image of the 2017 earthquake,Elevation map of the Lurestan region with earthquakes and the Sentinel-1 radar interferogram,"Tavani et al. (2018), Solid Earth",CC BY 4.0,OPEN_LICENCE_CREDIT_NEEDED,https://doi.org/10.5194/se-9-821-2018,S-TAVA2018,"fig. 2, p. 822"
+VI-IRQ-04,FOOTAGE_TO_FILM,Baba Gurgur,Flames from the ground at Kirkuk,to be filmed by the team,own work,OWN_WORK_TO_BE_FILMED_OR_DRAWN,,,
+VI-IRQ-05,FOOTAGE_TO_FILM,The marshes,"Reeds, water and boats",to be filmed by the team,own work,OWN_WORK_TO_BE_FILMED_OR_DRAWN,,,

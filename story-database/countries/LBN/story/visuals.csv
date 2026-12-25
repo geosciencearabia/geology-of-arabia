@@ -1,0 +1,7 @@
+visual_id,visual_type_id,title_en,shows_en,credit_line,licence,permission_id,url,ref_id,source_location
+VI-LBN-01,DIAGRAM,3-D model of the Lebanon bend,Faults of Mount Lebanon and Anti-Lebanon seen toward the north,"Fedorik et al. (2022), Scientific Reports",CC BY 4.0,OPEN_LICENCE_CREDIT_NEEDED,https://doi.org/10.1038/s41598-022-24718-0,REF041,"fig. 2, p. 4"
+VI-LBN-02,FOSSIL_PHOTO,Fossil squid relative Dorateuthis syriaca,Shapes of the inner shell (gladius) of the animal,"Rowe et al. (2024), Acta Palaeontologica Polonica",CC BY 4.0,OPEN_LICENCE_CREDIT_NEEDED,https://doi.org/10.4202/app.01160.2024,S-ROWE2024,"fig. 4, p. 616"
+VI-LBN-03,SEISMIC_IMAGE,Seismic section offshore Lebanon,Depth section about 40 km wide with possible oil and gas traps,"Roberts and Peace (2007), GeoArabia, v. 12, no. 3, Gulf PetroLink",copyright of the publisher,PERMISSION_NEEDED_FROM_THE_PUBLISHER,https://doi.org/10.2113/geoarabia120399,S-ROBE2007,"fig. 7, p. 109"
+VI-LBN-04,FOSSIL_PHOTO,Amber of Akkar El-Atiqa,Amber pieces and a scelionid wasp,"Azar et al. (2025), Mesozoic",CC BY-NC 4.0; no commercial use without permission,OPEN_LICENCE_CREDIT_NEEDED,https://doi.org/10.11646/mesozoic.2.1.7,S-AZAR2025,"fig. 4, p. 53"
+VI-LBN-05,FOOTAGE_TO_FILM,Raised shore,Wave-cut platforms above today’s sea,to be filmed by the team,own work,OWN_WORK_TO_BE_FILMED_OR_DRAWN,,,
+VI-LBN-06,FOOTAGE_TO_FILM,Two ranges and a valley,"Mount Lebanon, Beqaa and Anti-Lebanon from the air",to be filmed by the team,own work,OWN_WORK_TO_BE_FILMED_OR_DRAWN,,,

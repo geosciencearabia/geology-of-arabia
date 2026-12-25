@@ -1,0 +1,4 @@
+mineral_id,name_en,name_ar,commodity_as_printed,description_en,operator_as_printed,admin_region,ref_id,source_location,legacy_id,notes
+MN-IRQ-G001,Mines at Akashat,مناجم عكاشات,phosphate rock,"Site producing or holding phosphate rock, as listed in the source.",General Company for Phosphate,Al Anbar Governorate,REF035,"Table 2, p. 53.8",MIN115,No coordinates in the source.
+MN-IRQ-G002,Mine at Qaiyarah,not known,sulfur,"Site producing or holding sulfur, as listed in the source.",Mishraq Sulphur State Co. (MSSC),Ninawa Governorate,REF035,"Table 2, p. 53.8",MIN116,No coordinates in the source. Footnote 2: no production has been reported since 2015.
+MN-IRQ-G003,Salt pans in Samawah and Jazira,not known,salt,"Site producing or holding salt, as listed in the source.",Artisanal,Al Muthanna Governorate,REF035,"Table 2, p. 53.8",MIN117,No coordinates in the source.

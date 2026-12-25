@@ -1,0 +1,9 @@
+id,label_en,label_ar
+EARTHQUAKE,earthquake,زلزال
+EARTHQUAKES_ZONE,"earthquakes, zone",نطاق زلازل
+VOLCANIC_ERUPTION,volcanic eruption,ثوران بركاني
+VOLCANIC_UNREST,volcanic unrest,اضطراب بركاني
+KARST_AND_SINKHOLES,karst and sinkholes,تكهف ودحول
+FLASH_FLOOD,flash flood,سيل
+LANDSLIDE,landslide,انزلاق أرضي
+TSUNAMI,tsunami,تسونامي

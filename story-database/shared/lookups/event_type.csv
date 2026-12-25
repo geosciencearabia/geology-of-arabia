@@ -1,0 +1,34 @@
+id,label_en,label_ar
+MOUNTAIN_BUILDING,mountain building,بناء جبال
+CONTINENT_ASSEMBLY,continent assembly,تجمع قارات
+FAULTING,faulting,تصدع
+RIFTING,rifting,تصدع خسفي
+OCEAN_OPENING,ocean opening,انفتاح محيط
+OCEAN_CLOSING,ocean closing,انغلاق محيط
+OPHIOLITE_EMPLACEMENT,ophiolite emplacement,تموضع الأفيوليت
+UPLIFT_AND_EROSION,uplift and erosion,رفع وتعرية
+FOLDING,folding,طي
+SEA_FLOODING,sea flooding,غمر بحري
+RIVER_AND_DELTA_BUILDING,river and delta building,بناء أنهار ودلتا
+PLATFORM_BUILDING,platform building,بناء رصيف جيري
+EVAPORITE_DEPOSITION,evaporite deposition,ترسيب المتبخرات
+SOURCE_ROCK_DEPOSITION,source rock deposition,ترسيب صخر المصدر
+PHOSPHATE_DEPOSITION,phosphate deposition,ترسيب الفوسفات
+GLACIATION,glaciation,تجلد
+MASS_EXTINCTION,mass extinction,انقراض جماعي
+VOLCANISM,volcanism,نشاط بركاني
+MAGMATISM_AND_METAMORPHISM,magmatism and metamorphism,نشاط صهاري وتحول
+SALT_MOVEMENT,salt movement,حركة الملح
+EARTHQUAKE,earthquake,زلزال
+CLIMATE_CHANGE,climate change,تغير مناخي
+SEA_LEVEL_CHANGE,sea-level change,تغير مستوى البحر
+DUNE_BUILDING,dune building,بناء الكثبان
+METEORITE_IMPACT,meteorite impact,اصطدام نيزكي
+MINERALISATION,mineralisation,تمعدن
+OIL_AND_GAS_FORMATION,oil and gas formation,تكون النفط والغاز
+CONTINENTAL_SEDIMENTATION,continental sedimentation,ترسيب قاري
+PLATE_MOTION_TODAY,plate motion today,حركة الصفيحة اليوم
+LIFE_AND_FOSSILS,life and fossils,حياة وأحافير
+BASIN_SINKING,basin sinking,هبوط حوض
+KARST_AND_LANDSCAPE_CHANGE,karst and landscape change,تكهف وتغير في التضاريس
+HUMAN_HISTORY,human history,حدث في تاريخ الإنسان

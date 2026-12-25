@@ -1,0 +1,5 @@
+visual_id,visual_type_id,title_en,shows_en,credit_line,licence,permission_id,url,ref_id,source_location
+VI-TUR-01,DIAGRAM,Slip on the faults of 6 February 2023,3-D view of the slip along the faults,"Xu et al. (2023), Communications Earth and Environment",CC BY 4.0,OPEN_LICENCE_CREDIT_NEEDED,https://doi.org/10.1038/s43247-023-01030-x,S-XULI2023,fig. 2
+VI-TUR-02,GEOLOGICAL_MAP,Map of the Karacadağ volcano,Lava phases and the places of the dated samples,"Ekici and Macpherson (2019), Turkish Journal of Earth Sciences",CC BY 4.0,OPEN_LICENCE_CREDIT_NEEDED,https://doi.org/10.3906/yer-1902-25,S-EKIC2019,"fig. 3, p. 722"
+VI-TUR-03,FOOTAGE_TO_FILM,Göbekli Tepe and its quarry stone,Pillars and the limestone plateau,to be filmed by the team,own work,OWN_WORK_TO_BE_FILMED_OR_DRAWN,,,
+VI-TUR-04,FOOTAGE_TO_FILM,Fault trace of 2023,Shifted roads and fields,to be filmed by the team,own work,OWN_WORK_TO_BE_FILMED_OR_DRAWN,,,

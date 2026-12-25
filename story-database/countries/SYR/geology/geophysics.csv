@@ -1,0 +1,3 @@
+geophysics_id,title_en,geophysics_type_id,method_en,result_en,value_number,value_number_to,value_unit,area_en,ref_id,source_location
+GP-SYR-01,Bouguer gravity map of Syria,GRAVITY,Gravity map of 1975 and models along two lines,"Gravity changes from one side of the Palmyrides to the other, and along them",,,,Syria,REF110,p. 592
+GP-SYR-02,Seismic lines and wells of the Syria project,SEISMIC_REFLECTION,"18,000 km of seismic lines and more than 400 wells",Used to map the depth and thickness of the rock packages of Syria,18000,,km,Syria,REF110,p. 582

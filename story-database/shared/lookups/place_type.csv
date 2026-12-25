@@ -1,0 +1,19 @@
+id,label_en,label_ar
+OUTCROP,outcrop,مكشف صخري
+MOUNTAIN,mountain,جبل
+VALLEY,valley,واد
+VOLCANO_OR_LAVA_FIELD,volcano or lava field,بركان أو حرة
+CRATER,crater,فوهة
+TYPE_OR_REFERENCE_SECTION,type or reference section,قطاع نموذجي أو مرجعي
+FOSSIL_LOCALITY,fossil locality,موقع أحافير
+BOREHOLE,borehole,بئر
+ISLAND,island,جزيرة
+CAVE_OR_SINKHOLE,cave or sinkhole,كهف أو دحل
+LAKE_OR_LAKE_BED,lake or lake bed,بحيرة أو قاع بحيرة
+COAST,coast,ساحل
+MINE,mine,منجم
+OIL_OR_GAS_FIELD,oil or gas field,حقل نفط أو غاز
+FAULT_SCARP_OR_TRACE,fault scarp or trace,أثر صدع
+SPRING_OR_SEEP,spring or seep,عين أو نز
+SALT_DOME,salt dome,قبة ملحية
+ARCHAEOLOGICAL_SITE,archaeological site,موقع أثري

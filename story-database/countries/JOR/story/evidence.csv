@@ -1,0 +1,9 @@
+evidence_id,description_en,evidence_type_id,value_number,value_number_to,value_unit,value_text,method,place_id,ref_id,source_location,notes
+EC-JOR-01,Boulder conglomerate between two old erosion surfaces,ROCK_TYPE,,,,polymict conglomerates (Saramuj Formation),field study,PL-JOR-G001,REF260,"p. 103, 117, 121, 138",
+EC-JOR-02,Trilobites in the Burj limestone,FOSSIL,,,,Kingaspis campbelli and Redlichops faunules,fossil identification,,REF252,"p. 120, 127",
+EC-JOR-03,Sandstone rests on a flat surface cut in granite,UNCONFORMITY,530,,Ma,ca. 530 Ma,field mapping,PL-JOR-01,REF252,"p. 88-89, 93, 127",
+EC-JOR-04,"Leaves of Dicroidium, the most common plant of the beds",FOSSIL,,,,By far the most abundant and ubiquitous foliage type,fossil identification,PL-JOR-03,S-KERP2021,p. 144,
+EC-JOR-05,Round structure 5.5 km across,LANDFORM,5.5,,km,5.5 km diameter,field study,PL-JOR-07,REF240,p. 19,The article reports this from Salameh et al. (2008).
+EC-JOR-06,Layers cut by nine old earthquakes in a trench,FAULT_OR_FOLD,9,,earthquakes,E1 to E9,trench study with carbon-14 dates,PL-JOR-04,S-KLIN2015,"p. 317, 320-325",
+EC-JOR-07,Thirty metres of salt in a drill core below the Dead Sea,ROCK_TYPE,30,,m,∼30 m of salt over 85 m of core length,drilling,,S-KIRO2017,p. 214,
+EC-JOR-08,Spring flow at Azraq fell from about 13.2 to 1.96 million cubic metres a year (1980 to 1989),INSTRUMENT_RECORD,1.96,13.2,million m3 per year,about 13.2 MCM (1980); 1.96 MCM (1989),spring measurements,PL-JOR-05,S-RAMS1990,Section B,

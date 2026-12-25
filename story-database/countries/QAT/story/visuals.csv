@@ -1,0 +1,5 @@
+visual_id,visual_type_id,title_en,shows_en,credit_line,licence,permission_id,url,ref_id,source_location
+VI-QAT-01,FOSSIL_PHOTO,Sea-cow bones of Al Maszhabiya,Rock layers and bones of the site,"Pyenson et al. (2025), PeerJ",CC0 1.0,PUBLIC_DOMAIN,https://doi.org/10.7717/peerj.20030,S-PYEN2025,fig. 2
+VI-QAT-02,SATELLITE_IMAGE,Aerial view of Jebel Al-Nakhash,Aerial photograph and height map with the three sections measured,"Al-Saad and Ibrahim (2002), GeoArabia, v. 7, no. 1, Gulf PetroLink",copyright of the publisher,PERMISSION_NEEDED_FROM_THE_PUBLISHER,https://doi.org/10.2113/geoarabia07019,REF111,"fig. 2, p. 11"
+VI-QAT-03,FOOTAGE_TO_FILM,Inside a sinkhole,Light falling into Musfer or Mudhlem,to be filmed by the team,own work,OWN_WORK_TO_BE_FILMED_OR_DRAWN,,,
+VI-QAT-04,FOOTAGE_TO_FILM,The sea-cow bonebed,Survey of the bonebed,to be filmed by the team,own work,OWN_WORK_TO_BE_FILMED_OR_DRAWN,,,

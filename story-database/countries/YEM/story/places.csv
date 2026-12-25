@@ -1,0 +1,10 @@
+place_id,name_en,name_ar,place_type_id,latitude,longitude,coordinate_basis_id,coordinate_ref_id,what_to_see_en,ref_id,source_location,legacy_geosite_id,notes
+PL-YEM-G001,"Kuhlan Formation type section, Kuhlan village",not known,TYPE_OR_REFERENCE_SECTION,,,NOT_KNOWN,,type section,REF206,p. 17 (body),GS032,"Close to Kuhlan village, about 70 km northwest of Sana'a; underlain by the Akbarah Formation. No coordinates in the text."
+PL-YEM-01,Madar dinosaur tracks,آثار أقدام الديناصورات في مدر,FOSSIL_LOCALITY,15.780278,44.240278,PRINTED_IN_THE_SOURCE,S-SCHU2008,Eleven sauropod trackways and one ornithopod trackway on limestone,S-SCHU2008,Locality; Identification of the trackmakers,,"Printed as 15°46′49″N, 44°14′25″E."
+PL-YEM-02,Zubair islands,جزر الزبير,ISLAND,15.05,42.18,VOLCANO_CATALOGUE,S-GVP,"Volcanic islands, two of them born since 2011",S-XU2015,Introduction,,Offshore island group.
+PL-YEM-03,Jabal at Tair,جبل الطير,VOLCANO_OR_LAVA_FIELD,15.55,41.83,VOLCANO_CATALOGUE,S-GVP,Volcanic island in the Red Sea; last eruption listed 2008,S-GVP,volcano table,,Offshore island.
+PL-YEM-04,Dhamar-Rada volcanic field,حقل ذمار - رداع البركاني,VOLCANO_OR_LAVA_FIELD,14.57,44.67,VOLCANO_CATALOGUE,S-GVP,Most recent volcanic field of Yemen; sulphur vents noted,REF013,p. B18,,
+PL-YEM-05,Arhab volcanic field,حقل أرحب البركاني,VOLCANO_OR_LAVA_FIELD,15.6025,44.0978,VOLCANO_CATALOGUE,S-GVP,Volcanic field; last eruption listed about 500 CE,S-GVP,volcano table,,
+PL-YEM-06,"Haggier mountains, Socotra",جبال حجهر، سقطرى,MOUNTAIN,,,NOT_KNOWN,,"Granite peaks 1,500 m high",S-DENE2012,p. 4 (manuscript),,
+PL-YEM-07,Ma’rib dam,سد مأرب,ARCHAEOLOGICAL_SITE,,,NOT_KNOWN,,"Remains of a dam built more than 2,000 years ago across Wadi Adhanah",S-GROL1984,p. P16,,
+PL-YEM-08,Wadi Hadhramaut,وادي حضرموت,VALLEY,16.05694,48.99889,CENTRE_OF_A_NAMED_TOWN_NEARBY,S-GEON,"Valley cut through about 1,000 feet of nearly flat rock, down to Cretaceous beds",REF014,p. C13,,The point is the town of Tarim in the valley.

@@ -1,0 +1,12 @@
+country_code,event_id,story_order,local_expression_en,ref_id,source_location
+BHR,EV-ARB-03,1,Hormuz salt below the island,REF086,"p. 201, 223"
+BHR,EV-ARB-08,2,"Silurian shale, source of deep oil and gas",REF108,"p. 421, 433, 437"
+BHR,EV-ARB-12,3,"Khuff, gas reservoir of Awali",REF108,p. 434
+BHR,EV-ARB-17,4,Arab Formation,REF109,p. 465
+BHR,EV-BHR-01,5,Awali dome,REF086,p. 220-223
+BHR,EV-ARB-20,6,"Middle Cretaceous rock, where the discovery well found oil",REF028,p. E1
+BHR,EV-ARB-23,7,"Rus and Dammam, the bedrock of the island",REF028,p. E1-E3
+BHR,EV-BHR-02,8,"Centre of Bahrain Island, inside the rimrock",REF028,p. E4
+BHR,EV-ARB-32,9,The Gulf floor dries and floods around the island,S-LOKI2015,manuscript p. 3
+BHR,EV-BHR-03,10,Bahrain Island,S-POST2002,p. 660
+BHR,EV-BHR-04,11,Land springs of Bahrain,S-RAUS2024,Groundwater dynamics

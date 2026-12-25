@@ -1,0 +1,10 @@
+fact_id,fact_en,fact_ar,fact_kind_id,credit_id,original_source,ref_id,source_location,notes
+SF-KWT-01,The oldest rock you can stand on in Kuwait is Middle Eocene limestone at the Ahmadi Quarry.,أقدم صخر يمكن الوقوف عليه في الكويت حجر جيري من الإيوسين الأوسط في محجر الأحمدي.,HOW_WE_KNOW,OWN_RESULT_OR_SYNTHESIS,,S-ALRE2023,section 1.1,
+SF-KWT-02,The Burgan field is a dome of about 500 square kilometres.,حقل برقان قبة مساحتها نحو 500 كيلومتر مربع.,HOW_BIG,OWN_RESULT_OR_SYNTHESIS,,REF046,p. 250,
+SF-KWT-03,The sand that holds the oil at Burgan was laid down in the Albian by rivers and along a tidal shore.,الرمل الذي يحمل نفط برقان رسبته الأنهار وساحل مدي في الألبي.,WHAT_HAPPENED,OWN_RESULT_OR_SYNTHESIS,,REF105,"p. 194-195, 198",
+SF-KWT-04,"The first well, at Bahra in 1936, was disappointing; the great find came at Burgan in 1938.",كانت البئر الأولى في بحرة عام 1936 مخيبة، ثم جاء الاكتشاف الكبير في برقان عام 1938.,WHEN,OWN_RESULT_OR_SYNTHESIS,,S-NAQP2023,6.1,
+SF-KWT-05,Kuwait holds proven crude oil reserves of about 100 billion barrels.,تملك الكويت احتياطيا مؤكدا من النفط الخام يقارب 100 مليار برميل.,RESOURCE,REPORTED_FROM_EARLIER_WORK,reported from earlier work,S-NAQP2023,6.1,
+SF-KWT-06,"Jal Az-Zor rises to 135 metres above the sea, the most prominent rock face in the country.",يرتفع جال الزور إلى 135 مترا فوق البحر، وهو أبرز جدار صخري في البلاد.,HOW_BIG,OWN_RESULT_OR_SYNTHESIS,,S-ALRE2023,p. 5; 1.3,
+SF-KWT-07,"About 10,000 years ago the sea floor off Kuwait lay open to the air.","قبل نحو 10,000 سنة كان قاع البحر المقابل للكويت مكشوفا للهواء.",CLIMATE,REPORTED_FROM_EARLIER_WORK,reported from earlier work,S-KARA2023,4.3,
+SF-KWT-08,"The fresh water of Raudhatain was found by accident in the early 1960s, floating on salty water.",اكتشف ماء الروضتين العذب بالمصادفة في أوائل الستينيات وهو يطفو فوق ماء مالح.,RESOURCE,OWN_RESULT_OR_SYNTHESIS,,S-MISA2023,9.5,
+SF-KWT-09,In November 2019 a rare run of 56 small earthquakes shook the northern oil fields in two days.,في نوفمبر 2019 هزت سلسلة نادرة من 56 زلزالا صغيرا الحقول الشمالية خلال يومين.,HAZARD,OWN_RESULT_OR_SYNTHESIS,,S-KSEI2023,7.4.1,

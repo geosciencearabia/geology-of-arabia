@@ -1,0 +1,7 @@
+visual_id,visual_type_id,title_en,shows_en,credit_line,licence,permission_id,url,ref_id,source_location
+VI-JOR-01,OUTCROP_PHOTO,Ram Unconformity in Wadi Rum,Sandstone cliffs on granite,"Powell et al. (2014), GeoArabia, v. 19, no. 3, Gulf PetroLink",copyright of the publisher,PERMISSION_NEEDED_FROM_THE_PUBLISHER,https://doi.org/10.2113/geoarabia190381,REF252,"plate 1, p. 88"
+VI-JOR-02,FOSSIL_PHOTO,Late Permian leaves of the Umm Irna Formation,"Fronds, seed organs and leaf skins of Dicroidium","Kerp et al. (2021), Journal of Palaeosciences, v. 70, Birbal Sahni Institute of Palaeosciences",copyright of the publisher,PERMISSION_NEEDED_FROM_THE_PUBLISHER,https://jpsonline.co.in/index.php/jop/article/view/12,S-KERP2021,"plates 5-8, p. 145-149"
+VI-JOR-03,SATELLITE_IMAGE,Sinkholes at Ghor Al-Haditha through the years,"Sinkholes coloured by the year they were first seen, on a satellite image of 2017","Watson et al. (2019), Solid Earth",CC BY 4.0,OPEN_LICENCE_CREDIT_NEEDED,https://doi.org/10.5194/se-10-1451-2019,S-WATS2019,fig. 4
+VI-JOR-04,FOOTAGE_TO_FILM,Wadi Rum and Petra,"Granite floor, red cliffs, carved sandstone",to be filmed by the team,own work,OWN_WORK_TO_BE_FILMED_OR_DRAWN,,,
+VI-JOR-05,FOOTAGE_TO_FILM,The basalt desert,Basalt fields near Azraq and Safawi,to be filmed by the team,own work,OWN_WORK_TO_BE_FILMED_OR_DRAWN,,,
+VI-JOR-06,FOOTAGE_TO_FILM,Dead Sea shore,"Salt, terraces and sinkholes",to be filmed by the team,own work,OWN_WORK_TO_BE_FILMED_OR_DRAWN,,,

@@ -1,0 +1,3 @@
+aquifer_id,name_en,name_ar,aquifer_type_id,description_en,salinity_text,thickness_text,ref_id,source_location,legacy_id,notes
+GW-SYR-01,Figeh Springs aquifer,طبقة ينابيع الفيجة,AQUIFER_KARSTIC_CARBONATE,"Cenomanian-Turonian limestone of the Anti-Lebanon, 84% of the catchment in Syria; about 243 million cubic metres a year",200-600 mg/L,not known,S-ESCWA-18,p. 453-455,,
+GW-SYR-02,Barada Spring aquifer,طبقة نبع بردى,AQUIFER_KARSTIC_CARBONATE,Largest spring of the Jurassic aquifer of the Anti-Lebanon,not known,not known,S-ESCWA-18,p. 450-451,,

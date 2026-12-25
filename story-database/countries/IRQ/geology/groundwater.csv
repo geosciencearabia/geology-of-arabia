@@ -1,0 +1,3 @@
+aquifer_id,name_en,name_ar,aquifer_type_id,description_en,salinity_text,thickness_text,ref_id,source_location,legacy_id,notes
+GW-IRQ-01,"Umm er Radhuma-Dammam aquifer, Widyan-Salman part",طبقة أم الرضمة - الدمام، قسم وديان - السلمان,AQUIFER_KARSTIC_CARBONATE,"Shared by Iraq, Kuwait and Saudi Arabia; non-renewable",not known,not known,S-ESCWA-16,"p. 406, 410, 412",,
+GW-IRQ-02,Dibdibba Delta Basin aquifer,طبقة حوض دلتا الدبدبة المائية,AQUIFER_MIXED_ROCKS,"Clastic Neogene formations shared by Iraq, Kuwait and Saudi Arabia",not known,not known,S-ESCWA-26,"p. 592, 596, 604",,"Table 1 lists the rock as fractured or karstic, while the text calls the formations clastic."

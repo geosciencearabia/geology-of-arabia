@@ -1,0 +1,5 @@
+geophysics_id,title_en,geophysics_type_id,method_en,result_en,value_number,value_number_to,value_unit,area_en,ref_id,source_location
+GP-SAU-01,Seismic refraction profile across the Shield,SEISMIC_REFRACTION_OR_CRUSTAL_PROFILE,"Line about 1,000 km long from near Riyadh to the Farasan Islands",Crust 38 km thick in the southwest and 43 km in the northeast of the Shield; 17.5 km at the coast and 8 km offshore,38,43,km,Arabian Shield and southern Red Sea margin,S-GETT1983,"p. 11, 25, 39"
+GP-SAU-02,Aeromagnetic surveys of the Shield,AEROMAGNETIC_SURVEY,Flights from 1962 to 1983,"Magnetic map used to trace terranes, sutures and Najd faults",,,,Arabian Shield,REF115,p. 106-107
+GP-SAU-03,Seismic images of the Midyan rift basins,SEISMIC_REFLECTION,Reflection seismic lines tied to outcrops,A break in deposition about 21 Ma and later strike-slip faulting,,,,Midyan Peninsula and northern Red Sea,REF254,"p. 170-171, 173, 177"
+GP-SAU-04,Seismic images of five buried circular structures,SEISMIC_REFLECTION,Reflection seismic data from oil exploration,Structures 5 to 34 km across,5,34,km,Nafud and Rub al Khali basins,REF240,"p. 17 (body), 21, 26, 30, 33, 37"

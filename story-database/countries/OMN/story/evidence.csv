@@ -1,0 +1,11 @@
+evidence_id,description_en,evidence_type_id,value_number,value_number_to,value_unit,value_text,method,place_id,ref_id,source_location,notes
+EC-OMN-01,"Scratches in Precambrian dolomite below the Al Khlata Formation, trending northeast-southwest",GLACIAL_FEATURE,,,,northeast-southwest,field observation,PL-OMN-G003,REF048,"p. 395, 397",
+EC-OMN-02,Sandstone with volcanic ash in the Ghubrah Formation dated at about 713 Ma,ISOTOPIC_DATE,713,,Ma,approximately 713 Ma,U-Pb zircon,PL-OMN-11,S-BOWR2007,"p. 1105 (Table 1), 1109-1110",
+EC-OMN-03,Two dates on organic-rich rock from wells: 578.2 ± 5.9 Ma and 562.7 ± 3.8 Ma,ISOTOPIC_DATE,562.7,578.2,Ma,562.7 ± 3.8 Ma; 578.2 ± 5.9 Ma,Re-Os,,S-ROON2020,Re-Os Geochronology,
+EC-OMN-04,"Ash beds in the Ara Group at about 543, 542 and 541 Ma",ISOTOPIC_DATE,541,543,Ma,"about 543 Ma, 542 Ma, and 541 Ma",U-Pb zircon,,S-BOWR2007,"p. 1105 (Table 1), 1116",
+EC-OMN-05,Potassium-rich dark rocks in the Huqf dated at 461 ± 2.4 Ma,ISOTOPIC_DATE,461,,Ma,461 ± 2.4 Ma,argon-argon step heating,,REF091,"p. 484, 486",
+EC-OMN-06,Gabbro and tonalite of the ophiolite: 96.4-95.4 Ma for the first lavas; 95.4-94.7 Ma for the second,ISOTOPIC_DATE,94.7,96.4,Ma,96.4–95.4 Ma; 95.4–94.7 Ma,U-Pb zircon,,REF249,"p. 141, 167",
+EC-OMN-07,Garnet-bearing eclogite formed at 2.0-2.5 GPa,ROCK_TYPE,2,2.5,GPa,∼2.0–2.5 GPa; 60–80 km,mineral chemistry,PL-OMN-01,S-GARB2021,p. 20,
+EC-OMN-08,Pieces of Ara carbonate in the salt domes were buried 5 to 11 km deep before the salt carried them up,GEOCHEMISTRY,5,11,km,between 5 and 11 km (average 7 km),rock maturity,,REF177,"p. 112, 114",
+EC-OMN-09,Tsunami blocks of up to 40 tonnes at Fins,LANDFORM,40,,tonnes,up to 40 tonnes,field survey,PL-OMN-06,S-HAID2024,section 3.1,"Shell ages from the blocks run from 250 ± 160 to 4595 ± 185 cal. BP, so they record older tsunamis too."
+EC-OMN-10,Seismic image of a round basin with a central peak and raised rim,SEISMIC_OR_GRAVITY_DATA,2.5,,km,2.5 km,3-D seismic,PL-OMN-07,REF121,"p. 721 (body), 723-725",

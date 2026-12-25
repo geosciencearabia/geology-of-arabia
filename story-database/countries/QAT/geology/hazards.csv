@@ -1,0 +1,2 @@
+hazard_id,name_en,name_ar,hazard_type_id,date_text,year_ce,magnitude,magnitude_type,description_en,latitude,longitude,coordinate_basis_id,coordinate_ref_id,ref_id,source_location,legacy_id,notes
+HZ-QAT-01,Sinkholes and depressions of Qatar,دحول ومنخفضات قطر,KARST_AND_SINKHOLES,present state,,,,"9,736 shallow depressions and several deep sinkholes, mostly south of 25°20’ N",,,NOT_KNOWN,,S-SADI2002,"p. 132-133, 135",,

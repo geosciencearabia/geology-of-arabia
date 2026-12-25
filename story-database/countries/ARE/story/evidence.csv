@@ -1,0 +1,8 @@
+evidence_id,description_en,evidence_type_id,value_number,value_number_to,value_unit,value_text,method,place_id,ref_id,source_location,notes
+EC-ARE-01,Volcanic blocks in salt domes dated between 560 and 546 Ma,ISOTOPIC_DATE,546,560,Ma,557 ± 3/12; 560 ± 2/12; 546 ± 22/25; 560 ± 3/12 Ma,U-Pb zircon,PL-ARE-01,S-THOM2015,p. 18-20,
+EC-ARE-02,Trilobites and conodonts of late Early Ordovician age in the lower member,FOSSIL,,,,Floian to early Dapingian,fossil identification,PL-ARE-07,REF209,"p. 127 (body), 132-133",
+EC-ARE-03,"The ophiolite is a dense, fast body more than 15 km thick that dips east",SEISMIC_OR_GRAVITY_DATA,15,,km,>15 km,"seismic refraction, gravity and magnetics",,S-ALI2020,p. 2,
+EC-ARE-04,Up to 4.3 km of deep-sea mudstone in the foreland basin,THICKNESS,4.3,,km,up to 4.3 km,seismic profiles and wells,,REF171,p. 21,
+EC-ARE-05,"Late Eocene Nummulites in the upper part of the Dammam Formation, Al Ain area",FOSSIL,,,,Priabonian,fossil identification,PL-ARE-06,S-BOUK2005,p. 491-492,
+EC-ARE-06,Old shore deposits on Marawah show the sea once stood about 5 to 7 m higher,LANDFORM,5,7,m,approximately 5 to 7 m above its present level,field mapping,PL-ARE-G001,REF116,"p. 454, 456",
+EC-ARE-07,"Buried microbial mat in the Abu Dhabi sabkha: 7,103-6,887 years old, 20 cm above today’s sea",ISOTOPIC_DATE,6887,7103,cal years BP,7103-6887 cal yr BP,carbon-14,,S-LOKI2015,"manuscript p. 9, 17",

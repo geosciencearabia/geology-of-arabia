@@ -1,0 +1,6 @@
+place_id,name_en,name_ar,place_type_id,latitude,longitude,coordinate_basis_id,coordinate_ref_id,what_to_see_en,ref_id,source_location,legacy_geosite_id,notes
+PL-QAT-G001,Jebel Al-Nakhash,جبل النخش,OUTCROP,,,NOT_KNOWN,,outcrop (best exposure of the Miocene Dam Formation in Qatar),REF111,"p. 9 (body), 11, 14",GS001,Isolated benched hills 15-80 m high near the south end of the Dukhan oilfield; three measured sections. No coordinates in the source.
+PL-QAT-01,Al Maszhabiya bonebed,موقع المزحبية الأحفوري,FOSSIL_LOCALITY,24.760083,50.910056,PRINTED_IN_THE_SOURCE,S-PYEN2025,Bed of sea-cow bones about half a metre thick,S-PYEN2025,"Results, Locality and geological context",,"Printed as 24°45’36.3”N, 50°54’36.2”E."
+PL-QAT-02,Mudhlem sinkhole,دحل المظلم,CAVE_OR_SINKHOLE,,,NOT_KNOWN,,Deep collapse hole with sand and brackish water,S-SADI2002,p. 135,,
+PL-QAT-03,Musfer sinkhole,دحل المسفر,CAVE_OR_SINKHOLE,,,NOT_KNOWN,,Narrow opening to a hole at least 100 m deep,S-SADI2002,p. 135,,
+PL-QAT-04,Duhail sinkhole,دحل الدحيل,CAVE_OR_SINKHOLE,,,NOT_KNOWN,,Round opening 40 m wide,S-SADI2002,p. 135,,

@@ -1,0 +1,19 @@
+country_code,event_id,story_order,local_expression_en,ref_id,source_location
+YEM,EV-ARB-01,1,Highly metamorphosed basement with large bodies of granite,REF013,p. B5
+YEM,EV-YEM-01,2,"Haggier mountains, Socotra",S-DENE2012,p. 3-4 (manuscript)
+YEM,EV-ARB-04,3,Wajid Sandstone on the basement in the north,REF013,p. B6
+YEM,EV-ARB-10,4,"Akbarah Formation near Kuhlan, with dropped stones",REF206,p. 17 (body)
+YEM,EV-YEM-02,5,Kohlan and Shuqra formations,REF081,p. 21-22
+YEM,EV-YEM-05,6,"Madar, Arhab, 47 km north of Sana’a",S-SCHU2008,Locality
+YEM,EV-YEM-03,7,Marib-Shabwa Basin,REF081,"p. 9 (body), 11, 14"
+YEM,EV-YEM-04,8,Sabatayn salt basin,REF081,p. 28-30
+YEM,EV-YEM-06,9,Qishn Formation and salt ridges,REF081,"p. 26-27, 31-32"
+YEM,EV-ARB-23,10,Umm er Radhuma limestone,REF221,"p. 163-164, 178"
+YEM,EV-ARB-25,11,The Gulf of Aden opens between Arabia and Somalia,S-DENE2012,p. 3 (manuscript)
+YEM,EV-ARB-24,12,Yemen Volcanics,S-UKST2003,p. 313
+YEM,EV-YEM-07,13,Highlands from the escarpment to Sana’a,S-UKST2003,p. 313-314
+YEM,EV-ARB-26,14,Tihama plain and its faulted border with the mountains,REF013,p. B18-B19
+YEM,EV-ARB-27,15,Southern Red Sea ridge,S-XU2015,Introduction
+YEM,EV-ARB-30,16,"Sana’a-Amran, Marib-Sirwah and Dhamar-Rada volcanic fields",REF013,p. B17-B18
+YEM,EV-YEM-08,17,Dhamar,S-ALRU2021,Section 3.2
+YEM,EV-YEM-09,18,Zubair islands,S-XU2015,Results

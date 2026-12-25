@@ -1,0 +1,8 @@
+place_id,name_en,name_ar,place_type_id,latitude,longitude,coordinate_basis_id,coordinate_ref_id,what_to_see_en,ref_id,source_location,legacy_geosite_id,notes
+PL-LBN-01,Akkar El-Atiqa amber outcrop,مكشف كهرمان عكار العتيقة,FOSSIL_LOCALITY,34.519389,36.242944,PRINTED_IN_THE_SOURCE,S-AZAR2025,Early Barremian amber with an insect inside,S-AZAR2025,"p. 50, 53, 56",,"Printed as 34°31'09.8""N, 36°14'34.6""E, 891 m above sea level."
+PL-LBN-02,Haqel fish beds,طبقات الأسماك في حاقل,FOSSIL_LOCALITY,,,NOT_KNOWN,,Limestone slabs full of small fish,S-ROWE2024,p. 609,,
+PL-LBN-03,Hjoula fish beds,طبقات الأسماك في حجولا,FOSSIL_LOCALITY,,,NOT_KNOWN,,"Limestone richer in bitumen than at Haqel, in which crustaceans dominate",S-ROWE2024,p. 609,,
+PL-LBN-04,Mount Lebanon,جبل لبنان,MOUNTAIN,,,NOT_KNOWN,,"The highest ground along the Dead Sea Fault, 3,088 m",REF041,p. 2,,
+PL-LBN-05,Kanaan Cave,كهف كنعان,CAVE_OR_SINKHOLE,33.906944,35.606944,PRINTED_IN_THE_SOURCE,S-NEHM2015,"Cave 98 m above sea level, 15 km northeast of Beirut",S-NEHM2015,p. 1788,,"Printed as 33°54′25.00″ N, 35°36′25.00″ E."
+PL-LBN-06,Raised shore platforms,المصاطب الساحلية المرفوعة,COAST,,,NOT_KNOWN,,Terraces cut by the sea and lifted by about 80 cm,S-SALM2024,"p. 8898, 8906",,
+PL-LBN-07,Beqaa Valley,سهل البقاع,VALLEY,,,NOT_KNOWN,,Long basin between Mount Lebanon and Anti-Lebanon,REF041,p. 2,,
